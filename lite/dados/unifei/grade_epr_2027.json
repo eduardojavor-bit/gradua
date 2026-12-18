@@ -1,0 +1,1050 @@
+{
+ "curso": "Engenharia de Produção (Itajubá)",
+ "versao": "EPR 2027",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0112027 (ENGENHARIA DE PRODUÇÃO - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2027.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Carga a completar: 313 h-a que faltam para a carga mínima de 3987 h-a sem componente no SIGAA (confirmar com a coordenação), sem aula, no último período. Atividades Complementares: 55 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "DES005",
+   "nome": "Desenho Técnico Básico",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EP1002",
+   "nome": "Introdução à Engenharia de Produção",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP1004",
+   "nome": "Gerenciamento Ambiental e Sustentabilidade",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP1005",
+   "nome": "Administração e Organização do Trabalho",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP1006",
+   "nome": "Prosa de Engenharia",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG04",
+   "nome": "Mapeamento de Processos",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 26,
+   "pratica": 0,
+   "extensao": 6
+  },
+  {
+   "sigla": "IEPG20",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET014",
+   "nome": "Comunicação Oral para Fins Acadêmicos",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "DES006",
+   "nome": "Desenho Técnico Auxiliado por Computador",
+   "creditos": 48,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "DES005",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EP2001",
+   "nome": "Planilhas Eletrônicas I",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EP2002",
+   "nome": "Programação I",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "IEPG01",
+   "nome": "Empreendedorismo e Inovação",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "IEPG02",
+   "nome": "Metodologia de Pesquisa",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME303",
+   "nome": "Mecânica Vetorial-Estática",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP3001",
+   "nome": "Projeto e Medida do Trabalho",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP3003",
+   "nome": "Programação II",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FAB001P",
+   "nome": "Laboratório de Metrologia",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FAB001T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FAB001T",
+   "nome": "Metrologia",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "DES006",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FAB001P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM001P",
+   "nome": "Laboratório de Fenômenos de Transporte I",
+   "creditos": 8,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "IEM001T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "IEM001T",
+   "nome": "Fenômenos de Transporte I",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG05",
+   "nome": "Finanças para Executivos",
+   "creditos": 48,
+   "periodo": 3
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MCM006",
+   "nome": "Estruturas e Propriedades dos Materiais",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI202",
+   "nome": "Química Geral",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI212",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI212",
+   "nome": "Química Geral Experimental",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI202",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EME405T",
+   "nome": "Resistência dos Materiais",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME303",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "IEM405P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FAB002",
+   "nome": "Tecnologia de Fabricação I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME303",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MCM006",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM002P",
+   "nome": "Laboratório de Fenômenos de Transporte II",
+   "creditos": 8,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "IEM002T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "IEM002T",
+   "nome": "Fenômenos de Transporte II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "IEM001T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM405P",
+   "nome": "Resistência dos Materiais Experimental",
+   "creditos": 8,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME405T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "IEPG03",
+   "nome": "Estatística e Probabilidade",
+   "creditos": 48,
+   "periodo": 4
+  },
+  {
+   "sigla": "IEPG08",
+   "nome": "Gestão de Projetos",
+   "creditos": 48,
+   "periodo": 4
+  },
+  {
+   "sigla": "IEPG13",
+   "nome": "Custos Empresariais",
+   "creditos": 48,
+   "periodo": 4
+  },
+  {
+   "sigla": "MCM003P",
+   "nome": "Materiais para Construção Mecânica Experimental",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MCM003T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "MCM003T",
+   "nome": "Materiais para Construção Mecânica",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MCM006",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MCM003P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EEB100P",
+   "nome": "Eletricidade Básica Experimental",
+   "creditos": 16,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EEB100T",
+   "nome": "Eletricidade Básica",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP5001",
+   "nome": "Confiabilidade",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEPG03",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP5002",
+   "nome": "Processo de Desenvolvimento de Produtos",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 28,
+   "pratica": 0,
+   "extensao": 4
+  },
+  {
+   "sigla": "EP5004",
+   "nome": "Sequenciamento da Produção",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FAB003",
+   "nome": "Tecnologia de Fabricação II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MCM003T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MCM003P",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 60,
+   "pratica": 4
+  },
+  {
+   "sigla": "IEPG06",
+   "nome": "Estatística Aplicada",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEPG03",
+     "tipo": "PRE2"
+    }
+   ]
+  },
+  {
+   "sigla": "IEPG09",
+   "nome": "Planejamento e Controle da Produção",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEPG04",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 5
+  },
+  {
+   "sigla": "IEPG17",
+   "nome": "Machine Learning 1",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEPG03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EP3003",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP6001",
+   "nome": "Projeto de Fábrica",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP6002",
+   "nome": "Engenharia do Produto",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EP5002",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EP6003",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP6003",
+   "nome": "Engenharia do Produto Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EP5002",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EP6002",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 6,
+   "pratica": 8,
+   "extensao": 2
+  },
+  {
+   "sigla": "EP6004",
+   "nome": "Engenharia da Qualidade",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEPG03",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 39,
+   "pratica": 9
+  },
+  {
+   "sigla": "FAB004P",
+   "nome": "Tecnologia de Fabricação Experimental III",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FAB004T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FAB004T",
+   "nome": "Tecnologia de Fabricação III",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "MCM003T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FAB004P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM004P",
+   "nome": "Sistemas Hidropneumáticos Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEM004T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "IEM004T",
+   "nome": "Sistemas Hidropneumáticos",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEM004P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM006P",
+   "nome": "Sistemas Térmicos e Energéticos Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEM006T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "IEM006T",
+   "nome": "Sistemas Térmicos e Energéticos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEM006P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG07",
+   "nome": "Gestão da Qualidade",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG12",
+   "nome": "Pesquisa Operacional",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG21",
+   "nome": "Ciências Humanas e Sociais",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP7001",
+   "nome": "Projeto e Análise de Experimentos",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IEPG06",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 39,
+   "pratica": 9
+  },
+  {
+   "sigla": "EP7002",
+   "nome": "Criação de Negócios",
+   "creditos": 48,
+   "periodo": 7
+  },
+  {
+   "sigla": "EP7003",
+   "nome": "Controle Estatístico da Qualidade",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IEPG03",
+     "tipo": "PRE2"
+    }
+   ]
+  },
+  {
+   "sigla": "EP7004",
+   "nome": "Ergonomia Industrial",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 24,
+   "pratica": 0,
+   "extensao": 8
+  },
+  {
+   "sigla": "EP7005",
+   "nome": "Gestão da Manutenção",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP7006",
+   "nome": "Higiene e Segurança do Trabalho",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESTSUPERV-011-160",
+   "nome": "Estágio Supervisionado - 174H",
+   "creditos": 174,
+   "periodo": 7,
+   "semAula": true
+  },
+  {
+   "sigla": "FAB005P",
+   "nome": "Tecnologia de Fabricação Experimental IV",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FAB005T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FAB005T",
+   "nome": "Tecnologia de Fabricação IV",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FAB004T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FAB005P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG15",
+   "nome": "Logística e Gestão da Cadeia de Suprimentos",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 28,
+   "pratica": 0,
+   "extensao": 4
+  },
+  {
+   "sigla": "IEPG16",
+   "nome": "Sistemas de Informação",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 23,
+   "pratica": 16,
+   "extensao": 9
+  },
+  {
+   "sigla": "EP8001",
+   "nome": "Logística de Distribuição e Transportes",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "IEPG15",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP8002",
+   "nome": "Produção e Serviços Enxutos I",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EP7005",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 24,
+   "pratica": 0,
+   "extensao": 8
+  },
+  {
+   "sigla": "EP8003",
+   "nome": "Simulação de Processos I",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EP3001",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 12,
+   "pratica": 24,
+   "extensao": 12
+  },
+  {
+   "sigla": "EP8004",
+   "nome": "Projeto Quase Lá",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EP8005",
+   "nome": "Prosa de Engenharia II",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FAB006",
+   "nome": "Automação da Manufatura",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "FAB002",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FAB003",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FAB005T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG11",
+   "nome": "Gestão de Operações de Serviços",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "IEPG09",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG14",
+   "nome": "Comportamento Organizacional I",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1-EPR-44HA",
+   "nome": "Trabalho de Conclusão de Curso 1 - Epr",
+   "creditos": 44,
+   "periodo": 9
+  },
+  {
+   "sigla": "TCC2-EPR-65HA",
+   "nome": "Trabalho de Conclusão de Curso 2 - Epr",
+   "creditos": 65,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "TCC1-EPR-44HA",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "CARGA",
+   "nome": "Carga a completar",
+   "creditos": 313,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 55,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

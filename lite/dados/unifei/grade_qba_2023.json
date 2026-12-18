@@ -1,0 +1,526 @@
+{
+ "curso": "Química Bacharelado",
+ "versao": "QBA 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1152023 (QUÍMICA BACHARELADO - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 64 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 294 h-a, o que falta para a carga mínima de 2858 h-a (16 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 100 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI011",
+   "nome": "Metodologia Científica para Química",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI016B",
+   "nome": "Química Geral",
+   "creditos": 96,
+   "periodo": 1,
+   "teorica": 80,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "QUI017",
+   "nome": "Química Geral Experimental",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "QUI016B",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI023",
+   "nome": "Química Inorgânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI016B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI024",
+   "nome": "Química Analítica Qualitativa",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI025",
+   "nome": "Química Analitica Qualitativa Experimental",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI024",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT013",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI026",
+   "nome": "Química Analítica Quantitativa",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI024",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI027",
+   "nome": "Química Analítica Quantitativa Experimental",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI025",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI026",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI032",
+   "nome": "Físico-Química I",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI016B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI037",
+   "nome": "Físico-Química Experimental I",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS410",
+   "nome": "Física III",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00C",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI028",
+   "nome": "Química Inorgânica II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI023",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI029",
+   "nome": "Química Inorgânica Experimental I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016B",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI017",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI023",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI035",
+   "nome": "Química Orgânica I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI038",
+   "nome": "Química Orgânica Experimental",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI052",
+   "nome": "Físico-Química II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI053",
+   "nome": "Química Inorgânica III",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI023",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI054",
+   "nome": "Química Inorgânica Experimental II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI053",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI055",
+   "nome": "Química Orgânica II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI057",
+   "nome": "Físico-Química Experimental II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI052",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI058",
+   "nome": "Química Orgânica Experimental II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI055",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI061",
+   "nome": "Bioquímica Experimental",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "QUI065",
+   "nome": "Química Orgânica III",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI055",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI070",
+   "nome": "Métodos Físicos de Análise",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI055",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI073",
+   "nome": "Bioquímica",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI083",
+   "nome": "Físico-Química III",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI071",
+   "nome": "Química Analítica Instrumental",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI026",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI072",
+   "nome": "Química Analítica Instrumental Experimental",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI027",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI071",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "TCC1QBA2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 80,
+   "periodo": 7
+  },
+  {
+   "sigla": "TCC2QBA2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 112,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 294,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 100,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

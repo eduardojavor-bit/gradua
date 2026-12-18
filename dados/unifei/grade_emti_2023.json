@@ -1,0 +1,1006 @@
+{
+ "curso": "Engenharia de Materiais (Itabira)",
+ "versao": "EMTI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0212023 (ENGENHARIA DE MATERIAIS - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 592 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 408 h-a, o que falta para a carga mínima de 4084 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 70 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2201",
+   "nome": "Integração em Engenharia de Materiais",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2202",
+   "nome": "Introdução a Engenharia de Materiais",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2203",
+   "nome": "Química Geral",
+   "creditos": 32,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "HUMI015",
+   "nome": "Ciência, Tecnologia e Sociedade",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI13",
+   "nome": "Técnicas de Oratória e de Apresentação de Trabalhos Técnicos",
+   "creditos": 32,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "HUMI14",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI14",
+   "nome": "Técnicas de Oratória e de Apresentação de Trabalhos Técnicos (Prática)",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "HUMI13",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2203",
+   "nome": "Desenho Auxiliado por Computador",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2205",
+   "nome": "Estrutura dos Materiais Sólidos",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2206",
+   "nome": "Laboratório de Estrutura dos Materiais Sólidos",
+   "creditos": 16,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMTI2205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2207",
+   "nome": "Ciência e Tecnologia dos Materiais I",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMTI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2208",
+   "nome": "Termodinâmica Química",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIP003",
+   "nome": "Metrologia",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EPRIP004",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIP004",
+   "nome": "Laboratório de Metrologia",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EPRIP003",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2203",
+   "nome": "Língua Inglesa",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2306",
+   "nome": "Cálculo III",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI06",
+   "nome": "Mecânica Estática",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI07",
+   "nome": "Fenômenos de Transporte",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2302",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI08",
+   "nome": "Laboratório de Fenômenos de Transporte",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2209",
+   "nome": "Ciência e Tecnologia dos Materiais II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2271",
+   "nome": "Gestão Empreendedora e Financeira",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2203",
+   "nome": "Princípios de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2304",
+   "nome": "Fundamentos de Eletromagnetismo",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2202",
+   "nome": "Eletricidade Aplicada I",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2241",
+   "nome": "Resistência dos Materiais I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI06",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2210",
+   "nome": "Ensaio de Materiais",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2211",
+   "nome": "Laboratório de Ensaio de Materiais",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2212",
+   "nome": "Fundamentos de Difração de Raios-X",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2205",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2213",
+   "nome": "Laboratório de Fundamentos de Difração de Raios X",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2205",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2212",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2214",
+   "nome": "Química Orgânica Aplicada a Polímeros",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2215",
+   "nome": "Planejamento de Experimentos",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MATI2304",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2216",
+   "nome": "Microscopia e Microanálise",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2217",
+   "nome": "Laboratório de Microscopia e Microanálise",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMTI2216",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2305",
+   "nome": "Fundamentos de Óptica e Física Moderna",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2218",
+   "nome": "Fundamentos de Materiais Metálicos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2219",
+   "nome": "Fundamentos de Materiais Cerâmicos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2220",
+   "nome": "Fundamentos de Materiais Poliméricos",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2222",
+   "nome": "Fundamentos de Materiais Compósitos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2223",
+   "nome": "Laboratório de Fundamentos de Materiais Compósitos",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMTI2222",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2224",
+   "nome": "Corrosão e Degradação dos Materiais",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2306",
+   "nome": "Laboratório de Física B",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FISI2305",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2225",
+   "nome": "Fundamentos de Reologia",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2226",
+   "nome": "Laboratório de Fundamentos de Reologia",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMTI2225",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2227",
+   "nome": "Ferramentas e Gestão da Qualidade Total",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMTI2206",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2208",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2228",
+   "nome": "Ciência e Tecnologia dos Materiais Avançados",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMTI2219",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2229",
+   "nome": "Técnicas de Caracterização Térmicas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2230",
+   "nome": "Laboratório de Técnicas de Caracterização Térmicas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMTI2229",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2272",
+   "nome": "Operações Unitárias",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2231",
+   "nome": "Projeto e Seleção de Materiais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMTI2210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2232",
+   "nome": "Laboratório de Projeto e Seleção de Materiais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMTI2231",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2233",
+   "nome": "Tecnologias de Reciclagem de Materiais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI02",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI04",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2221",
+   "nome": "Introdução aos Biomateriais",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMTI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMTI2209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1EMTI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTEMTI2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 214,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EMTI2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "OPT3",
+   "nome": "Optativa 3",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT4",
+   "nome": "Optativa 4",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "OPT5",
+   "nome": "Optativa 5",
+   "creditos": 64,
+   "periodo": 6
+  },
+  {
+   "sigla": "OPT6",
+   "nome": "Optativa 6",
+   "creditos": 64,
+   "periodo": 5
+  },
+  {
+   "sigla": "OPT7",
+   "nome": "Optativa 7",
+   "creditos": 64,
+   "periodo": 4
+  },
+  {
+   "sigla": "OPT8",
+   "nome": "Optativa 8",
+   "creditos": 64,
+   "periodo": 3
+  },
+  {
+   "sigla": "OPT9",
+   "nome": "Optativa 9",
+   "creditos": 64,
+   "periodo": 2
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 10",
+   "creditos": 16,
+   "periodo": 1
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 408,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 70,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

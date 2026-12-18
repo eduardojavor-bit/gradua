@@ -1,0 +1,683 @@
+{
+  "planos": [
+    {
+      "sigla": "AT02",
+      "nome": "Atividade Complementar II",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software",
+      "composicao": "Aprovado com pelo menos 20 horas de atividades complementares eletivas (divulgadas por e-mail e no Portal).",
+      "horasMinimas": 20.0,
+      "trecho": "\"A aprovação nesta componente curricular ocorre se o aluno cumprir, no mínimo, 20 horas de atividades complementares eletivas.\""
+    },
+    {
+      "sigla": "EST1",
+      "nome": "Estágio Supervisionado",
+      "semestre": "2026",
+      "origem": "NESP",
+      "composicao": "NP1 = NP2 = 30% da nota da empresa + 70% da nota do relatório de estágio, cada uma de 0 a 100. Não tem NP3: aprova com NFA de 50 ou mais. Relatório reprovado pelo professor avaliador vale zero (conta só a nota da empresa). Quem é funcionário ou dono de empresa da área (equivalência) é avaliado só pelo relatório.",
+      "formato": {
+        "id": "EST1-NESP",
+        "grupos": [
+          {
+            "rotulo": "NP1 = NP2",
+            "itens": [
+              {
+                "id": "EMPRESA",
+                "rotulo": "Empresa",
+                "fator": 0.3,
+                "descricao": "Avaliação da empresa, 30%"
+              },
+              {
+                "id": "RELATORIO",
+                "rotulo": "Relatório",
+                "fator": 0.7,
+                "descricao": "Relatório de estágio, 70%"
+              }
+            ]
+          }
+        ],
+        "regra": "SEM_NP3"
+      },
+      "fonte": "Manual do Estagiário do NESP (item 4.4.2)",
+      "trecho": "36.0 Beta: Manual do Estagiário (NESP, inatel.br/estudante/estagio), 4.4.2: \"A avaliação do aluno na disciplina Estágio Supervisionado será composta pela soma da avaliação realizada pela Empresa Concedente, com nota máxima igual a 30 (trinta) [...] e a avaliação do Relatório de Estágio [...] com nota máxima igual a 70\"; \"NFA= (NP1+NP2)/2 e a NP1=NP2= Nota da Empresa Concedente * 0,3 + Nota do Relatório de Estágio * 0,7\". Sem NP3 no manual; aprovado com NFA ≥ 50 (Art. 113; decisão do dono do projeto, 2026-11-13). O relatório vale 0 a 100 (normas 10, conteúdo técnico 50, clareza 20, apresentação 20); reprovado, a nota do relatório é zero."
+    },
+    {
+      "sigla": "C06",
+      "nome": "Programação Orientada a Objetos com Java",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma B",
+      "composicao": "NP1 = 70% da prova + 30% da lista de exercícios. NP2 = trabalho prático com defesa oral. A NP3 é uma prova prática sobre todo o conteúdo. Lista e trabalho não têm substitutiva.",
+      "formato": {
+        "id": "C06-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "P1",
+                "rotulo": "Prova",
+                "fator": 0.7,
+                "descricao": "Prova, 70%"
+              },
+              {
+                "id": "LE1",
+                "rotulo": "Lista",
+                "fator": 0.3,
+                "descricao": "Lista de exercícios, 30%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "TP2",
+                "rotulo": "Trabalho",
+                "descricao": "Trabalho prático com defesa oral"
+              }
+            ]
+          }
+        ]
+      },
+      "trecho": "\"NP1: Prova (0.7) + Lista de Exercícios (0.3)\", \"NP2: Entrega de um trabalho prático com defesa oral.\", \"NP3 – Prova prática com cobertura de todo conteúdo da disciplina\"; regra padrão. \"Não haverá avaliação substitutiva para as Listas de Exercícios e Trabalho Prático.\""
+    },
+    {
+      "sigla": "C07",
+      "nome": "Banco de Dados",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma B",
+      "composicao": "Teoria: NP1 = 70% da PT1 (prova) + 30% da SE1 (séries de exercícios); NP2 = PT2 e SE2, do mesmo jeito; NPT = (NP1 + NP2) ÷ 2. Laboratório: NPL = 50% dos relatórios práticos + 50% do projeto final. Passa direto com NPT e NPL de 60 ou mais (NFA = 70% da NPT + 30% da NPL); com qualquer uma abaixo de 30, reprova. Senão faz a NP3, que entra nas duas: (NPT + NP3) ÷ 2 e (NPL + NP3) ÷ 2 precisam ser 50 ou mais. Os exercícios práticos não têm substitutiva.",
+      "formato": {
+        "id": "C07-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "PT1",
+                "rotulo": "PT1",
+                "fator": 0.7,
+                "descricao": "Prova, 70%"
+              },
+              {
+                "id": "SE1",
+                "rotulo": "SE1",
+                "fator": 0.3,
+                "descricao": "Séries de exercícios, 30%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "PT2",
+                "rotulo": "PT2",
+                "fator": 0.7,
+                "descricao": "Prova, 70%"
+              },
+              {
+                "id": "SE2",
+                "rotulo": "SE2",
+                "fator": 0.3,
+                "descricao": "Séries de exercícios, 30%"
+              }
+            ]
+          }
+        ],
+        "regra": "TEORIA_E_LABORATORIO",
+        "laboratorio": {
+          "rotulo": "NPL (laboratório)",
+          "itens": [
+            {
+              "id": "RP",
+              "rotulo": "RP",
+              "fator": 0.5,
+              "descricao": "Relatórios práticos, 50%"
+            },
+            {
+              "id": "PF",
+              "rotulo": "PF",
+              "fator": 0.5,
+              "descricao": "Projeto final, 50%"
+            }
+          ]
+        },
+        "pesoTeoria": 0.7,
+        "pesoLaboratorio": 0.3
+      },
+      "trecho": "\"A NP1 será formada pela prova PT1 com peso 70% e séries de exercícios SE1 com peso 30%\" (NP2 igual, PT2 e SE2); \"A NPL será formada por relatórios práticos RP com peso 50% e um projeto final PF com peso 50%\"; NPT = (NP1 + NP2) / 2 e a regra de teoria e laboratório (a do Q01), teoria 70% e laboratório 30%."
+    },
+    {
+      "sigla": "E01",
+      "nome": "Circuitos Elétricos em Corrente Contínua",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma A",
+      "composicao": "NP1 = 1ª prova teórica e NP2 = 2ª prova teórica. A NP3 cobre todo o conteúdo.",
+      "trecho": "\"NPA = (NP1 + NP2) / 2, onde NP1 é a nota da primeira prova teórica e NP2 é a nota da segunda prova teórica.\""
+    },
+    {
+      "sigla": "E04",
+      "nome": "Eletrônica Analógica para Projetos de Fontes de Alimentação",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação, turma C",
+      "composicao": "NP1 e NP2 de 100 pontos cada. A NP3 cobre todo o conteúdo.",
+      "trecho": "\"NP1 = P1, NP2 = P2. P1 e P2 - prova teórica no valor de 100 pontos.\" \"NP1 valor de 100 pontos. NP2 valor de 100 pontos.\" (regra padrão)"
+    },
+    {
+      "sigla": "F01",
+      "nome": "Física Newtoniana Clássica",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma B",
+      "composicao": "Teoria: NP1 = 75% da P1 + 15% da NSE (parte escrita do seminário) + 10% da EX1 (exercícios assíncronos); NP2 = 75% da P2 + 15% da NSA (apresentação do seminário) + 10% da EX2; NPT = (NP1 + NP2) ÷ 2. Laboratório: NPL = MR, a média dos relatórios práticos. Passa direto com NPT e NPL de 60 ou mais (NFA = 70% da NPT + 30% da NPL); com qualquer uma abaixo de 30, reprova. Senão faz a NP3, que entra nas duas: (NPT + NP3) ÷ 2 e (NPL + NP3) ÷ 2 precisam ser 50 ou mais. Seminário, exercícios assíncronos e relatórios não têm substitutiva.",
+      "formato": {
+        "id": "F01-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "P1",
+                "rotulo": "P1",
+                "fator": 0.75,
+                "descricao": "Prova, 75%"
+              },
+              {
+                "id": "NSE",
+                "rotulo": "NSE",
+                "fator": 0.15,
+                "descricao": "Seminário escrito, 15%"
+              },
+              {
+                "id": "EX1",
+                "rotulo": "EX1",
+                "fator": 0.1,
+                "descricao": "Exercícios assíncronos, 10%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "P2",
+                "rotulo": "P2",
+                "fator": 0.75,
+                "descricao": "Prova, 75%"
+              },
+              {
+                "id": "NSA",
+                "rotulo": "NSA",
+                "fator": 0.15,
+                "descricao": "Apresentação do seminário, 15%"
+              },
+              {
+                "id": "EX2",
+                "rotulo": "EX2",
+                "fator": 0.1,
+                "descricao": "Exercícios assíncronos, 10%"
+              }
+            ]
+          }
+        ],
+        "regra": "TEORIA_E_LABORATORIO",
+        "laboratorio": {
+          "rotulo": "NPL (laboratório)",
+          "itens": [
+            {
+              "id": "MR",
+              "rotulo": "MR",
+              "descricao": "Média dos relatórios"
+            }
+          ]
+        },
+        "pesoTeoria": 0.7,
+        "pesoLaboratorio": 0.3
+      },
+      "trecho": "\"NP1 = (0,75*P1)+(0,15*NSE)+(0,10*EX1)\", \"NP2 = (0,75*P2)+(0,15*NSA)+(0,10*EX2)\" (NSE: parte escrita do seminário; NSA: apresentação; EX: exercícios das atividades assíncronas); \"A média aritmética simples dos relatórios será designada por MR. NPL = MR\" (o plano não diz quantos relatórios: um campo só, a média). Regra de teoria e laboratório, teoria 70% e laboratório 30%."
+    },
+    {
+      "sigla": "G04",
+      "nome": "Fundamentos de Gestão de Projetos",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação, turma C",
+      "composicao": "Quatro dinâmicas (E1 a E4). NP1 = NP2 = média delas, então a NPA é essa média. Não tem NP3: aprova com NFA = NPA de 50 ou mais. O plano também pede 75% de frequência.",
+      "formato": {
+        "id": "G04-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1 = NP2",
+            "itens": [
+              {
+                "id": "E1",
+                "rotulo": "E1",
+                "fator": 0.25,
+                "descricao": "Dinâmica 1"
+              },
+              {
+                "id": "E2",
+                "rotulo": "E2",
+                "fator": 0.25,
+                "descricao": "Dinâmica 2"
+              },
+              {
+                "id": "E3",
+                "rotulo": "E3",
+                "fator": 0.25,
+                "descricao": "Dinâmica 3"
+              },
+              {
+                "id": "E4",
+                "rotulo": "E4",
+                "fator": 0.25,
+                "descricao": "Dinâmica 4"
+              }
+            ]
+          }
+        ],
+        "regra": "SEM_NP3"
+      },
+      "trecho": "\"NP1 = NP2 = (E1 + E2 + E3 + E4) / 4\", \"E1 = Nota da Dinâmica 1\" (...), \"NFA = NPA = (NP1 + NP2) / 2\", \"Se NFA >= 50 o aluno será considerado aprovado, caso contrário será reprovado.\" Sem NP3. O plano também pede \"frequência mínima de 75% na atividade\" (a frequência é acompanhada à parte, pelas faltas: Frequencia, 31.0 Beta)."
+    },
+    {
+      "sigla": "H01",
+      "nome": "Administração",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação, turma A",
+      "composicao": "NP1 = P1 e NP2 = P2, provas teóricas de 100 pontos."
+    },
+    {
+      "sigla": "H02",
+      "nome": "Economia",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação, turma A, e Engenharia de Software, turma B (o mesmo critério)",
+      "composicao": "NP1 = P1 (prova, até 70 pontos) + EP1 (exercícios avaliativos, até 30). NP2 = P2 + EP2, do mesmo jeito.",
+      "formato": {
+        "id": "H02-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "P1",
+                "rotulo": "P1",
+                "maximo": 70.0,
+                "descricao": "Prova"
+              },
+              {
+                "id": "EP1",
+                "rotulo": "EP1",
+                "maximo": 30.0,
+                "descricao": "Exercícios avaliativos"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "P2",
+                "rotulo": "P2",
+                "maximo": 70.0,
+                "descricao": "Prova"
+              },
+              {
+                "id": "EP2",
+                "rotulo": "EP2",
+                "maximo": 30.0,
+                "descricao": "Exercícios avaliativos"
+              }
+            ]
+          }
+        ]
+      },
+      "trecho": "\"Provas P1 e P2 com valor de 70 pontos e exercícios avaliativos EP1 e EP2 com valor de 30 pontos, completando os 100 pontos das notas NP1 e NP2.\" (o plano de Eng. Software, turma B, diz o mesmo)"
+    },
+    {
+      "sigla": "H03",
+      "nome": "Humanidades, Ciências Sociais e Cidadania",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação (igual ao de 2026/1, turma A)",
+      "composicao": "NP1 = 90% do Ti1 (artigo individual) + 10% do Exs1 (atividades no Moodle). NP2 = 70% do Vd2 (vídeo em equipe) + 30% do Pj2 (projeto em grupo). Cada nota de 0 a 100; essas avaliações não têm substitutiva.",
+      "formato": {
+        "id": "H03-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "Ti1",
+                "rotulo": "Ti1",
+                "fator": 0.9,
+                "descricao": "Artigo individual, 90%"
+              },
+              {
+                "id": "Exs1",
+                "rotulo": "Exs1",
+                "fator": 0.1,
+                "descricao": "Atividades no Moodle, 10%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "Vd2",
+                "rotulo": "Vd2",
+                "fator": 0.7,
+                "descricao": "Vídeo em equipe, 70%"
+              },
+              {
+                "id": "Pj2",
+                "rotulo": "Pj2",
+                "fator": 0.3,
+                "descricao": "Projeto em grupo, 30%"
+              }
+            ]
+          }
+        ]
+      },
+      "trecho": "\"Ti1 - Artigo Individual com peso de 90% da NP1; Exs1 - Conclusão das atividades disponíveis no Moodle com peso de 10% da NP1; Vd2 - Vídeo gravado em equipe com peso de 70% da NP2; Pj2 - Projeto em grupo com peso de 30% da NP2.\" Cada nota de 0 a 100, com o peso aplicado pelo app (decisão do dono do projeto)."
+    },
+    {
+      "sigla": "M01",
+      "nome": "Matemática Aplicada à Engenharia",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software e Engenharia de Controle e Automação, turma E",
+      "composicao": "Três provas de 100 pontos (P1, P2 e P3, sobre os módulos M1 a M9). NP1 = NP2 = média das três, então a NPA é essa média. A P3 não é a NP3.",
+      "formato": {
+        "id": "M01-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1 = NP2",
+            "itens": [
+              {
+                "id": "P1",
+                "rotulo": "P1",
+                "fator": 0.3333333333333333,
+                "descricao": "Prova"
+              },
+              {
+                "id": "P2",
+                "rotulo": "P2",
+                "fator": 0.3333333333333333,
+                "descricao": "Prova"
+              },
+              {
+                "id": "P3",
+                "rotulo": "P3",
+                "fator": 0.3333333333333333,
+                "descricao": "Prova (não é a NP3)"
+              }
+            ]
+          }
+        ]
+      },
+      "trecho": "\"Os alunos farão 3 provas (P1, P2 e P3) ... de valor 100 pontos cada. NP1=NP2=(P1+P2+P3)/3.\""
+    },
+    {
+      "sigla": "M02",
+      "nome": "Álgebra e Geometria Analítica",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma C",
+      "composicao": "NP1, NP2 e NP3: uma prova teórica de 100 pontos cada.",
+      "trecho": "\"A NP1 será formada por uma prova teórica, com valor de 100 pontos.\" (o mesmo para NP2 e NP3)"
+    },
+    {
+      "sigla": "Q01",
+      "nome": "Química e Ciências dos Materiais",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Controle e Automação, turma B",
+      "composicao": "Teoria: NP1 = média da AV1 e da AV2; NP2 = média das atividades AT1 a AT5 e do projeto; NPT = (NP1 + NP2) ÷ 2. Laboratório: NPL = média das 5 práticas. Passa direto com NPT e NPL de 60 ou mais (NFA = 70% da NPT + 30% da NPL); com qualquer uma abaixo de 30, reprova. Senão faz a NP3, que entra nas duas: (NPT + NP3) ÷ 2 e (NPL + NP3) ÷ 2 precisam ser 50 ou mais. As práticas não têm substitutiva.",
+      "formato": {
+        "id": "Q01-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "AV1",
+                "rotulo": "AV1",
+                "fator": 0.5,
+                "descricao": "Avaliação 1"
+              },
+              {
+                "id": "AV2",
+                "rotulo": "AV2",
+                "fator": 0.5,
+                "descricao": "Avaliação 2"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "AT1",
+                "rotulo": "AT1",
+                "fator": 0.16666666666666666,
+                "descricao": "Atividade"
+              },
+              {
+                "id": "AT2",
+                "rotulo": "AT2",
+                "fator": 0.16666666666666666,
+                "descricao": "Atividade"
+              },
+              {
+                "id": "AT3",
+                "rotulo": "AT3",
+                "fator": 0.16666666666666666,
+                "descricao": "Atividade"
+              },
+              {
+                "id": "AT4",
+                "rotulo": "AT4",
+                "fator": 0.16666666666666666,
+                "descricao": "Atividade"
+              },
+              {
+                "id": "AT5",
+                "rotulo": "AT5",
+                "fator": 0.16666666666666666,
+                "descricao": "Atividade"
+              },
+              {
+                "id": "PROJETO",
+                "rotulo": "Projeto",
+                "fator": 0.16666666666666666,
+                "descricao": "Projeto integrador"
+              }
+            ]
+          }
+        ],
+        "regra": "TEORIA_E_LABORATORIO",
+        "laboratorio": {
+          "rotulo": "NPL (laboratório)",
+          "itens": [
+            {
+              "id": "PR1",
+              "rotulo": "Prática 1",
+              "fator": 0.2,
+              "descricao": "Laudo"
+            },
+            {
+              "id": "PR2",
+              "rotulo": "Prática 2",
+              "fator": 0.2,
+              "descricao": "Laudo"
+            },
+            {
+              "id": "PR3",
+              "rotulo": "Prática 3",
+              "fator": 0.2,
+              "descricao": "Laudo"
+            },
+            {
+              "id": "PR4",
+              "rotulo": "Prática 4",
+              "fator": 0.2,
+              "descricao": "Laudo"
+            },
+            {
+              "id": "PR5",
+              "rotulo": "Prática 5",
+              "fator": 0.2,
+              "descricao": "Laudo"
+            }
+          ]
+        },
+        "pesoTeoria": 0.7,
+        "pesoLaboratorio": 0.3
+      },
+      "trecho": "\"NP1 = (AV1+AV2)/2\", \"NP2 = (AT1 + AT2 + AT3 + AT4 + AT5 + PROJETO)/6\", \"NPL = (Prática 1 + ... + Prática 5)/5\", \"NPT = (NP1 + NP2) / 2\"; \"Se NPT >= 60 e NPL >= 60, o aluno estará aprovado e NFA = (NPL . PL + NPT . PT)\"; \"Se NPT < 30 ou NPL < 30, o aluno estará reprovado e a NFA será a menor nota entre NPT e NPL\"; senão NP3: \"NPTA = (NPT+NP3) / 2\", \"NPLA = (NPL+NP3) / 2\", aprovado com as duas ≥ 50, NFA = (NPLA . PL + NPTA . PT); senão reprovado, NFA = a menor. Pesos: teoria 70%, laboratório 30%."
+    },
+    {
+      "sigla": "S05",
+      "nome": "Interação Homem Máquina",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma B",
+      "composicao": "Teoria: NP1 = 70% da PV1 (prova) + 30% dos exercícios práticos; NP2 = PV2 e exercícios, do mesmo jeito; NPT = (NP1 + NP2) ÷ 2. Laboratório: NPL = 50% dos relatórios práticos + 50% do projeto final. Passa direto com NPT e NPL de 60 ou mais (NFA = 70% da NPT + 30% da NPL); com qualquer uma abaixo de 30, reprova. Senão faz a NP3, que entra nas duas: (NPT + NP3) ÷ 2 e (NPL + NP3) ÷ 2 precisam ser 50 ou mais. Os exercícios práticos não têm substitutiva.",
+      "formato": {
+        "id": "S05-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "PV1",
+                "rotulo": "PV1",
+                "fator": 0.7,
+                "descricao": "Prova, 70%"
+              },
+              {
+                "id": "EX1",
+                "rotulo": "EX1",
+                "fator": 0.3,
+                "descricao": "Exercícios práticos, 30%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "PV2",
+                "rotulo": "PV2",
+                "fator": 0.7,
+                "descricao": "Prova, 70%"
+              },
+              {
+                "id": "EX2",
+                "rotulo": "EX2",
+                "fator": 0.3,
+                "descricao": "Exercícios práticos, 30%"
+              }
+            ]
+          }
+        ],
+        "regra": "TEORIA_E_LABORATORIO",
+        "laboratorio": {
+          "rotulo": "NPL (laboratório)",
+          "itens": [
+            {
+              "id": "RP",
+              "rotulo": "RP",
+              "fator": 0.5,
+              "descricao": "Relatórios práticos, 50%"
+            },
+            {
+              "id": "PF",
+              "rotulo": "PF",
+              "fator": 0.5,
+              "descricao": "Projeto final, 50%"
+            }
+          ]
+        },
+        "pesoTeoria": 0.7,
+        "pesoLaboratorio": 0.3
+      },
+      "trecho": "\"A NP1 será formada pela prova teórica PV1 com peso 70% e exercícios práticos com peso 30%.\" (NP2 igual, PV2); \"A NPL será formada por relatórios práticos RP com peso 50% ou um projeto final PF com peso 50%.\" O \"ou\" só fecha 100% como soma dos dois, então o app soma (como no C07, que diz \"e\"). Teoria 70%, laboratório 30%."
+    },
+    {
+      "sigla": "T03",
+      "nome": "Redes de Dados II",
+      "semestre": "2026/2",
+      "origem": "Engenharia de Software, turma B",
+      "composicao": "Teoria: NP1 = 80% da P1 + 20% da N1 (exercícios); NP2 = 80% da P2 + 20% da N2; NPT = (NP1 + NP2) ÷ 2. Laboratório: NPL = média da NPL1 (70% do projeto L1 + 30% do relatório R1) e da NPL2 (L2 e R2, do mesmo jeito). Passa direto com NPT e NPL de 60 ou mais (NFA = 70% da NPT + 30% da NPL); com qualquer uma abaixo de 30, reprova. Senão faz a NP3, uma prova de todo o conteúdo (não há NP3 só da parte prática), que entra nas duas: (NPT + NP3) ÷ 2 e (NPL + NP3) ÷ 2 precisam ser 50 ou mais.",
+      "formato": {
+        "id": "T03-2026/2",
+        "grupos": [
+          {
+            "rotulo": "NP1",
+            "itens": [
+              {
+                "id": "P1",
+                "rotulo": "P1",
+                "fator": 0.8,
+                "descricao": "Prova, 80%"
+              },
+              {
+                "id": "N1",
+                "rotulo": "N1",
+                "fator": 0.2,
+                "descricao": "Exercícios, 20%"
+              }
+            ]
+          },
+          {
+            "rotulo": "NP2",
+            "itens": [
+              {
+                "id": "P2",
+                "rotulo": "P2",
+                "fator": 0.8,
+                "descricao": "Prova, 80%"
+              },
+              {
+                "id": "N2",
+                "rotulo": "N2",
+                "fator": 0.2,
+                "descricao": "Exercícios, 20%"
+              }
+            ]
+          }
+        ],
+        "regra": "TEORIA_E_LABORATORIO",
+        "laboratorio": {
+          "rotulo": "NPL (laboratório)",
+          "itens": [
+            {
+              "id": "L1",
+              "rotulo": "L1",
+              "fator": 0.35,
+              "descricao": "Projeto integrador 1"
+            },
+            {
+              "id": "R1",
+              "rotulo": "R1",
+              "fator": 0.15,
+              "descricao": "Relatório 1"
+            },
+            {
+              "id": "L2",
+              "rotulo": "L2",
+              "fator": 0.35,
+              "descricao": "Projeto integrador 2"
+            },
+            {
+              "id": "R2",
+              "rotulo": "R2",
+              "fator": 0.15,
+              "descricao": "Relatório 2"
+            }
+          ]
+        },
+        "pesoTeoria": 0.7,
+        "pesoLaboratorio": 0.3
+      },
+      "trecho": "\"NP1 = 0,8*P1 + 0,2*N1\", \"NP2 = 0,8*P2 + 0,2*N2\" (N: exercícios); \"NPL1 = 0,7*L1 + 0,3*R1\", \"NPL2 = 0,7*L2 + 0,3*R2\" (L: projetos integradores; R: entregáveis do relatório), \"NPL = (NPL1 + NPL2) / 2\" → cada L entra com 35% da NPL e cada R com 15%. \"Não haverá NP3 da parte prática\": a NP3 é uma prova de todo o conteúdo, e a fórmula do plano a usa nas duas (NPTA e NPLA), como nos outros. Teoria 70%, laboratório 30%."
+    }
+  ]
+}

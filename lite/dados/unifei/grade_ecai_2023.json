@@ -1,0 +1,1305 @@
+{
+ "curso": "Engenharia de Controle e Automação (Itabira)",
+ "versao": "ECAI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0702023 (ENGENHARIA DE CONTROLE E AUTOMAÇÃO - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 96 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Atividade Acadêmica Específica: 175 h-a obrigatórias no SIGAA, sem componente na lista, sem aula, no último período. Carga a completar: 230 h-a que faltam para a carga mínima de 4021 h-a sem componente no SIGAA (confirmar com a coordenação), sem aula, no último período. Atividades Complementares: 65 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "ECAI2201",
+   "nome": "Introdução à Engenharia de Controle e Automação",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2202",
+   "nome": "Lógica de Programação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2203",
+   "nome": "Química Geral",
+   "creditos": 32,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "HUMI01",
+   "nome": "Ciência Tecnologia e Sociedade",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2204",
+   "nome": "Algoritmos e Estrutura de Dados I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "ECOI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2305",
+   "nome": "Álgebra Linear em Nível Intermediário",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2205",
+   "nome": "Programação Orientada a Objetos",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "ECOI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "EELI2204",
+   "nome": "Circuitos Elétricos I",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2240",
+   "nome": "Materiais Elétricos",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2202",
+   "nome": "Eletrônica Digital I",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "ELTI2203",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2203",
+   "nome": "Laboratório de Eletrônica Digital I",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "ELTI2202",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI06",
+   "nome": "Mecânica Estática",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2306",
+   "nome": "Cálculo III",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2202",
+   "nome": "Sinais e Sistemas",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2205",
+   "nome": "Circuitos Elétricos II",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EELI2206",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2206",
+   "nome": "Laboratório de Circuitos Elétricos",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EELI2205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EELI2207",
+   "nome": "Circuitos Magnéticos",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2204",
+   "nome": "Eletrônica Analógica I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2205",
+   "nome": "Laboratório de Eletrônica Analógica I",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI07",
+   "nome": "Fenômenos de Transporte",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2302",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI08",
+   "nome": "Laboratório de Fenômenos de Transporte",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2304",
+   "nome": "Fundamentos de Eletromagnetismo",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2308",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2203",
+   "nome": "Sistemas de Controle I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ECAI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2204",
+   "nome": "Laboratório de Sistemas de Controle I",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2203",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EELI2212",
+   "nome": "Conversão Eletromecânica de Energia",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EELI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EELI2213",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2213",
+   "nome": "Laboratório de Conversão Eletromecânica de Energia",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EELI2207",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EELI2212",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ELTI2206",
+   "nome": "Eletrônica Digital II",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ELTI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2207",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2207",
+   "nome": "Laboratório de Eletrônica Digital II",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ELTI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2206",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ELTI2208",
+   "nome": "Eletrônica Analógica II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2209",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2209",
+   "nome": "Laboratório de Eletrônica Analógica II",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2208",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EPRIB002",
+   "nome": "Introdução à Economia",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2305",
+   "nome": "Fundamentos de Óptica e Física Moderna",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2205",
+   "nome": "Instrumentação e Fundamentos de Medidas",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ELTI2208",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2206",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2206",
+   "nome": "Laboratório de Instrumentação e Fundamentos de Medidas",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ELTI2208",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ECAI2207",
+   "nome": "Sistemas de Controle II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ECAI2203",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ECAI2208",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2208",
+   "nome": "Laboratório de Sistemas de Controle II",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ECAI2203",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ECAI2207",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECOI2216",
+   "nome": "Redes de Computadores",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ECOI2204",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EELI2214",
+   "nome": "Instalações Elétricas Industriais",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EELI2212",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EELI2215",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2215",
+   "nome": "Laboratório de Instalações Elétricas Industriais",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EELI2212",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EELI2214",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "FISI2306",
+   "nome": "Laboratório de Física B",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FISI2305",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2209",
+   "nome": "Identificação de Sistemas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MATI2304",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2210",
+   "nome": "Laboratório de Identificação de Sistemas",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MATI2304",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2209",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECAI2211",
+   "nome": "Instrumentação Eletrohidráulica e Eletropneumática",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2205",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2212",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2212",
+   "nome": "Laboratório de Instrumentação Eletrohidráulica e Eletropneumática",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2205",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2211",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECAI2213",
+   "nome": "Controladores Programáveis Industriais",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2205",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2214",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2214",
+   "nome": "Laboratório de Controladores Programáveis Industriais",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2205",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2213",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ELTI2210",
+   "nome": "Microcontroladores",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ELTI2206",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2211",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2211",
+   "nome": "Laboratório de Microcontroladores",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ELTI2206",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ELTI2214",
+   "nome": "Eletrônica de Potência",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2205",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2215",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2215",
+   "nome": "Laboratório de Eletrônica de Potência",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EELI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2205",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2214",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ELTI2216",
+   "nome": "Processamento Digital de Sinais",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2217",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ELTI2217",
+   "nome": "Laboratório de Processamento Digital de Sinais",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ELTI2216",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECAI2215",
+   "nome": "Redes e Sistemas de Supervisão Industrial",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECOI2216",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2213",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2216",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2216",
+   "nome": "Laboratório de Redes e Sistemas de Supervisão Industrial",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECOI2216",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2213",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2215",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ECAI2217",
+   "nome": "Automação de Sistemas a Eventos Discretos",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2213",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2218",
+   "nome": "Manipuladores Robóticos",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ELTI2210",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2219",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2219",
+   "nome": "Laboratório de Manipuladores Robóticos",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ELTI2210",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2218",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECAI2220",
+   "nome": "Controle de Processos Industriais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2221",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2221",
+   "nome": "Laboratório de Controle de Processos Industriais",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2207",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2220",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "ECOI2217",
+   "nome": "Inteligência Artificial",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECOI2204",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI1001",
+   "nome": "Sistemas de Produção I",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI6002",
+   "nome": "Gestão de Projetos",
+   "creditos": 64,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI1101",
+   "nome": "Sistemas de Produção II",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EPRI1001",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIB001",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 16,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "TCC1ECAI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTECAI2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2ECAI2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 2",
+   "creditos": 32,
+   "periodo": 9
+  },
+  {
+   "sigla": "AAE",
+   "nome": "Atividade Acadêmica Específica",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "CARGA",
+   "nome": "Carga a completar",
+   "creditos": 230,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 65,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

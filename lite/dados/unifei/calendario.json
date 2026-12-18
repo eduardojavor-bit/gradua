@@ -1,0 +1,84 @@
+{
+  "fontes": [
+    "Calendário Didático da Graduação 2026 e 2027 da UNIFEI (prg.unifei.edu.br; cópias em docs/instituicoes/unifei/fontes)",
+    "Dias sem aula: os SED de todos os campi e os do campus Itajubá (Aniversário de Itajubá, N. Sra. da Piedade, Evento Integra com dispensa de todos os discentes de Itajubá, suspensão pelas eleições de 23 a 26/10/2026). Fora: suspensões parciais (jogos da Copa de 2026, só à noite ou a partir de um horário), dispensa só de ingressantes (08/03/2027) e as reposições de aula em outro dia da semana.",
+    "Último dia de desistência = data limite para trancamento de matrícula em disciplinas no SIGAA."
+  ],
+  "periodos": [
+    {
+      "semestre": "2026/1",
+      "inicioAulas": "2026-03-09",
+      "fimAulas": "2026-07-16",
+      "ultimoDiaDesistencia": "2026-05-22",
+      "diasSemAula": [
+        "2026-03-11",
+        "2026-03-19",
+        "2026-04-03",
+        "2026-04-20",
+        "2026-04-21",
+        "2026-05-01",
+        "2026-06-04",
+        "2026-06-05"
+      ]
+    },
+    {
+      "semestre": "2026/2",
+      "inicioAulas": "2026-08-03",
+      "fimAulas": "2026-12-22",
+      "ultimoDiaDesistencia": "2026-10-23",
+      "diasSemAula": [
+        "2026-08-15",
+        "2026-09-07",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-20"
+      ]
+    },
+    {
+      "semestre": "2027/1",
+      "inicioAulas": "2027-03-08",
+      "fimAulas": "2027-07-14",
+      "ultimoDiaDesistencia": "2027-05-21",
+      "diasSemAula": [
+        "2027-03-10",
+        "2027-03-19",
+        "2027-03-26",
+        "2027-04-21",
+        "2027-05-01",
+        "2027-05-27"
+      ]
+    },
+    {
+      "semestre": "2027/2",
+      "inicioAulas": "2027-08-09",
+      "fimAulas": "2027-12-17",
+      "ultimoDiaDesistencia": "2027-10-30",
+      "diasSemAula": [
+        "2027-08-15",
+        "2027-09-07",
+        "2027-10-11",
+        "2027-10-12",
+        "2027-10-13",
+        "2027-10-14",
+        "2027-10-15",
+        "2027-10-16",
+        "2027-11-02",
+        "2027-11-15",
+        "2027-11-20"
+      ]
+    }
+  ],
+  "diasSemAulaForaDasAulas": []
+}

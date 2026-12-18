@@ -1,0 +1,115 @@
+{
+  "fontes": [
+    "Regras da FETIN 01/2026 (Art. 4º, 11, 12, 25) e a página \"Etapas obrigatórias\" de inatel.br/fetin-alunos (2026)",
+    "Calendário escolar 2027 (FETIN Days e feira)"
+  ],
+  "roteiro": [
+    {
+      "id": "palestra",
+      "nome": "Palestra de abertura",
+      "tipo": "EVENTO",
+      "semestre": 1,
+      "como": "Inscrição pelo Sympla. Obrigatória para quem vai participar."
+    },
+    {
+      "id": "inscricao",
+      "nome": "Inscrição da equipe",
+      "tipo": "ENTREGA",
+      "semestre": 1,
+      "como": "No Portal do aluno, aba FETIN, feita pelo responsável, com o orientador e o título."
+    },
+    {
+      "id": "workshop",
+      "nome": "Workshop de Ideação",
+      "tipo": "EVENTO",
+      "semestre": 1,
+      "como": "Inscrição pelo Sympla; a equipe escolhe um dos dias."
+    },
+    {
+      "id": "fetin_day_1",
+      "nome": "FETIN Day",
+      "tipo": "EVENTO",
+      "semestre": 1,
+      "como": "Inscrição pelo Sympla."
+    },
+    {
+      "id": "banca_ideia",
+      "nome": "Banca de ideias",
+      "tipo": "BANCA",
+      "semestre": 1,
+      "como": "Com o orientador, a partir do Mapa do Sucesso.",
+      "diasNovaBanca": 7,
+      "reprovacoesQueDesclassificam": 2
+    },
+    {
+      "id": "mapa",
+      "nome": "Mapa do Sucesso",
+      "tipo": "ENTREGA",
+      "semestre": 1,
+      "como": "Pelo formulário (Microsoft Forms) divulgado pela Fetin."
+    },
+    {
+      "id": "banca_progresso",
+      "nome": "Banca de progresso",
+      "tipo": "BANCA",
+      "semestre": 1,
+      "como": "Banca \"Estou chegando\", agendada com o orientador.",
+      "meta": 50
+    },
+    {
+      "id": "fetin_day_2",
+      "nome": "FETIN Day",
+      "tipo": "EVENTO",
+      "semestre": 2,
+      "como": "Inscrição pelo Sympla."
+    },
+    {
+      "id": "formulario_mestre",
+      "nome": "Formulário Mestre",
+      "tipo": "ENTREGA",
+      "semestre": 2,
+      "como": "Pelo Microsoft Forms, respondido por um integrante; inclui a inscrição nas Arenas."
+    },
+    {
+      "id": "banca_conclusao",
+      "nome": "Banca de conclusão",
+      "tipo": "BANCA",
+      "semestre": 2,
+      "como": "Banca \"Estou quase lá\", com o orientador.",
+      "meta": 90,
+      "diasNovaBanca": 10
+    },
+    {
+      "id": "feira",
+      "nome": "Feira",
+      "tipo": "FEIRA",
+      "semestre": 2,
+      "como": "Presença à noite na quinta e na sexta e o sábado inteiro, com chamadas em horários aleatórios."
+    },
+    {
+      "id": "revista",
+      "nome": "Revista FETIN",
+      "tipo": "ENTREGA",
+      "semestre": 2,
+      "como": "Pelo Microsoft Forms; sem o envio, a Fetin da equipe pode ser invalidada."
+    }
+  ],
+  "edicoes": [
+    {
+      "ano": 2027,
+      "fonte": "Calendário escolar 2027",
+      "datas": {
+        "fetin_day_1": {
+          "inicio": "2027-05-15"
+        },
+        "fetin_day_2": {
+          "inicio": "2027-08-28"
+        },
+        "feira": {
+          "inicio": "2027-09-23",
+          "fim": "2027-09-25"
+        }
+      }
+    }
+  ]
+}

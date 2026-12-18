@@ -1,0 +1,476 @@
+{
+ "curso": "Design",
+ "versao": "DSG 2025",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1232025 (DESIGN - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2025.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 240 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 350 h-a, o que falta para a carga mínima de 3342 h-a (336 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 160 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "DES005",
+   "nome": "Desenho Técnico Básico",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "DSG001",
+   "nome": "Introdução ao Design",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG004",
+   "nome": "Empreendedorismo e Sustentabilidade",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG005",
+   "nome": "Design e Espaço: Cidades e Sociedade",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG020",
+   "nome": "Linguagem Visual",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG033",
+   "nome": "Processos Criativos",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG039",
+   "nome": "História da Arte",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG041",
+   "nome": "Expressão Gráfica I",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 32
+  },
+  {
+   "sigla": "IRN001",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 1
+  },
+  {
+   "sigla": "DSG002",
+   "nome": "Teoria e História do Design I",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG003",
+   "nome": "Metodologia do Projeto",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG009",
+   "nome": "Modelos e Protótipos",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG010",
+   "nome": "Antropologia e Design",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG013",
+   "nome": "Economia e Cultura",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG025",
+   "nome": "Teoria e Prática da Cor",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG026",
+   "nome": "Introdução à Ciência dos Materiais",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG028",
+   "nome": "Ilustração Digital",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 32
+  },
+  {
+   "sigla": "DSG052",
+   "nome": "Fundamentos de Programação",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DES006",
+   "nome": "Desenho Técnico Auxiliado por Computador",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "DES005",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "DSG006",
+   "nome": "Práticas Fotográficas Aplicadas ao Design I",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG007",
+   "nome": "Teoria e História do Design II",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG012",
+   "nome": "Design e Mobilidades",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG014",
+   "nome": "Ergonomia I",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG015",
+   "nome": "Ciência Tecnologia e Sociedade",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG021",
+   "nome": "Projeto de Sistemas Digitais",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG053",
+   "nome": "Estruturas e Propriedades dos Materiais",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG017",
+   "nome": "Projeto de Produto I",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 24,
+   "pratica": 24
+  },
+  {
+   "sigla": "DSG018",
+   "nome": "Design e Interação para Artefatos Digitais",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG019",
+   "nome": "Ergonomia II",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG022",
+   "nome": "Ecodesign",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG023",
+   "nome": "Semiótica",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG034",
+   "nome": "Projeto Gráfico I - Editorial",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 16,
+   "pratica": 32,
+   "extensao": 16
+  },
+  {
+   "sigla": "DSG040",
+   "nome": "Tipografia",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 16,
+   "pratica": 32
+  },
+  {
+   "sigla": "DSG044",
+   "nome": "Projeto Integrador I",
+   "creditos": 96,
+   "periodo": 4,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 96
+  },
+  {
+   "sigla": "DSG011",
+   "nome": "Economia Circular",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG031",
+   "nome": "Design e Tecnologias Assistivas",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "DSG035",
+   "nome": "Projeto Gráfico II - Branding",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 16,
+   "pratica": 32,
+   "extensao": 16
+  },
+  {
+   "sigla": "DSG037",
+   "nome": "Projeto de Produto II",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 24,
+   "pratica": 24
+  },
+  {
+   "sigla": "DSG038",
+   "nome": "Seleção de Materiais",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG042",
+   "nome": "Oficina de Materiais I",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 16,
+   "pratica": 32
+  },
+  {
+   "sigla": "DSG045",
+   "nome": "Projeto Integrador II",
+   "creditos": 96,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 96
+  },
+  {
+   "sigla": "DSG047",
+   "nome": "Processos de Fabricação",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG027",
+   "nome": "Expressão Gráfica - Fotografia de Produto",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG030",
+   "nome": "Marketing Estratégico",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG032",
+   "nome": "Biomimetismo e Bioinspiração",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG036",
+   "nome": "Projeto Gráfico III- Sinalização",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 16,
+   "pratica": 32,
+   "extensao": 16
+  },
+  {
+   "sigla": "DSG043",
+   "nome": "Oficina de Materiais II",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 16,
+   "pratica": 32
+  },
+  {
+   "sigla": "DSG046",
+   "nome": "Projeto Integrador III",
+   "creditos": 96,
+   "periodo": 6,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 96
+  },
+  {
+   "sigla": "DSG048",
+   "nome": "Seminário de Projetos em Design",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "DSG049",
+   "nome": "Planejamento Profissional",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1DSG2025",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 77,
+   "periodo": 7
+  },
+  {
+   "sigla": "ESTDSG2025",
+   "nome": "Estágio Supervisionado",
+   "creditos": 160,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2DSG2025",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 115,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "OPT3",
+   "nome": "Optativa 3",
+   "creditos": 64,
+   "periodo": 6
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 4",
+   "creditos": 48,
+   "periodo": 5
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 350,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 160,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "curso": "Ciências Atmosféricas",
+ "versao": "CAT 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0682023 (CIÊNCIAS ATMOSFÉRICAS - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 160 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 271 h-a, o que falta para a carga mínima de 3481 h-a (80 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 85 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "CAT201",
+   "nome": "Fundamentos para Estudos das Ciências Atmosféricas",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT202",
+   "nome": "Geometria Aplicada",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT203",
+   "nome": "Computação Aplicada às Ciências Atmosféricas I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "CAT204",
+   "nome": "Amigos do Clima",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT205",
+   "nome": "Instrumentos Meteorológicos e Métodos de Observação",
+   "creditos": 96,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "CAT206",
+   "nome": "Climatologia Física",
+   "creditos": 80,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 16
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN005",
+   "nome": "Estatística para Ciências Ambientais e Engenharia",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET014",
+   "nome": "Comunicação Oral para Fins Acadêmicos",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT207",
+   "nome": "Química da Atmosfera",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT208",
+   "nome": "Computação Aplicada a Ciências Atmosféricas II",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS310",
+   "nome": "Física II A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS320",
+   "nome": "Física II B",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN002",
+   "nome": "Ecologia Geral",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 56,
+   "pratica": 8
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "AST401",
+   "nome": "Princípios de Astronomia para Ciências Atmosféricas",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS310",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "CAT209",
+   "nome": "Termodinâmica da Atmosfera",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT218",
+   "nome": "Mecânica dos Fluidos na Atmosfera",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD109",
+   "nome": "Fundamentos de Oceanografia Física",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "FIS410",
+   "nome": "Física III",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00C",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT023",
+   "nome": "Laboratório de Fluidos Geofísicos",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "CAT218",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "CAT210",
+   "nome": "Radiação Atmosférica",
+   "creditos": 80,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 32
+  },
+  {
+   "sigla": "CAT211",
+   "nome": "Hidrometeorologia",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "CAT212",
+   "nome": "Microfísica de Nuvens e Eletricidade Atmosférica",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "CAT209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS510",
+   "nome": "Física IV A",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS410",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00E",
+   "nome": "Equações Diferenciais B",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT010",
+   "nome": "Aplicações dos Satélites em Ciências Atmosféricas",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "CAT210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT213",
+   "nome": "Computação Aplicada às Ciências Atmosféricas III",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "CAT203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "CAT214",
+   "nome": "Dinâmica da Atmosfera I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "CAT218",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT219",
+   "nome": "Agrometeorologia",
+   "creditos": 96,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "CAT220",
+   "nome": "Meteorologia Sinótica I",
+   "creditos": 96,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "CAT209",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "CAT016",
+   "nome": "Radares: Uso e Aplicações em Ciências Atmosféricas",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "CAT210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT215",
+   "nome": "Dinâmica da Atmosfera II",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "CAT214",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT221",
+   "nome": "Meteorologia Sinótica II",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "CAT220",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "CAT222",
+   "nome": "Climatologia Dinâmica",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "CAT206",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "TCC1CAT2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 48,
+   "periodo": 7
+  },
+  {
+   "sigla": "ADM083",
+   "nome": "Introdução ao Empreendedorismo",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "CAT216",
+   "nome": "Laboratório de Previsão de Tempo",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "CAT220",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "CAT221",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 16
+  },
+  {
+   "sigla": "CAT217",
+   "nome": "Modelagem Atmosférica",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "CAT220",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "CAT214",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "ESTCAT2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 197,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2CAT2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 80,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "TCC1CAT2023",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 3",
+   "creditos": 32,
+   "periodo": 6
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 271,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 85,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

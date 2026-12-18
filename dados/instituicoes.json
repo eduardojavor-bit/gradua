@@ -1,0 +1,16 @@
+{
+  "instituicoes": [
+    {
+      "id": "inatel",
+      "nome": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "visivel": true
+    },
+    {
+      "id": "unifei",
+      "nome": "UNIFEI",
+      "cidade": "Itajubá e Itabira",
+      "visivel": true
+    }
+  ]
+}

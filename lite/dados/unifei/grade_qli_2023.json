@@ -1,0 +1,665 @@
+{
+ "curso": "Química Licenciatura",
+ "versao": "QLI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1162023 (QUÍMICA LICENCIATURA - Itajubá - LICENCIATURA - Presencial - N), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 264 h-a, o que falta para a carga mínima de 3896 h-a (128 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 80 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "LET015",
+   "nome": "Língua Brasileira de Sinais",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI001",
+   "nome": "Prática de Ensino I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI016A",
+   "nome": "Química Geral",
+   "creditos": 96,
+   "periodo": 1,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI017",
+   "nome": "Química Geral Experimental",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI003",
+   "nome": "Prática de Ensino II",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI023",
+   "nome": "Química Inorgânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI024",
+   "nome": "Química Analítica Qualitativa",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI025",
+   "nome": "Química Analitica Qualitativa Experimental",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI024",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QLI004E",
+   "nome": "Prática de Ensino III",
+   "creditos": 96,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 64,
+   "extensao": 32
+  },
+  {
+   "sigla": "QLI016A",
+   "nome": "Filosofia da Ciência",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI026",
+   "nome": "Química Analítica Quantitativa",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI024",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI027",
+   "nome": "Química Analítica Quantitativa Experimental",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI025",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI026",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QUI035",
+   "nome": "Química Orgânica I",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI038",
+   "nome": "Química Orgânica Experimental",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS010",
+   "nome": "Física Geral",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS013",
+   "nome": "Física Geral Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS010",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "LET014",
+   "nome": "Comunicação Oral para Fins Acadêmicos",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI032",
+   "nome": "Físico-Química I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI036",
+   "nome": "Química Inorgânica II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI023",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI039",
+   "nome": "Química Inorgânica Experimental",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI023",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI036",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EDU006",
+   "nome": "Psicologia da Educação",
+   "creditos": 96,
+   "periodo": 5,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT013",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI014A",
+   "nome": "Instrumentação para o Ensino de Química I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QLI001",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QLI003",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QLI100",
+   "nome": "Estágio Supervisionado I",
+   "creditos": 112,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "QUI055",
+   "nome": "Química Orgânica II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI058",
+   "nome": "Química Orgânica Experimental II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI055",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EDU662",
+   "nome": "Didática",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU962",
+   "nome": "Filosofia da Educação",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS083",
+   "nome": "Tecnologias Educacionais",
+   "creditos": 64,
+   "periodo": 6
+  },
+  {
+   "sigla": "QLI015A",
+   "nome": "Instrumentação para o Ensino de Química II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QLI001",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QLI003",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "QLI200",
+   "nome": "Estágio Supervisionado II",
+   "creditos": 112,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "QUI052",
+   "nome": "Físico-Química II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI077",
+   "nome": "Fisico - Química Experimental",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI052",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU961",
+   "nome": "Estrutura e Funcionamento do Ensino",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU968",
+   "nome": "Diversidade e Inclusão I",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI012A",
+   "nome": "Pesquisa em Educação em Ciências",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "LET013",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI017E",
+   "nome": "Instrumentação para o Ensino de Química III",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QLI001",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QLI003",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "QLI021E",
+   "nome": "Experimentação para o Ensino de Físico-Química",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI052",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QLI004E",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "QLI300",
+   "nome": "Estágio Supervisionado III",
+   "creditos": 128,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "QUI073",
+   "nome": "Bioquímica",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI035",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1QLI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 80,
+   "periodo": 7
+  },
+  {
+   "sigla": "EDU969",
+   "nome": "Diversidade e Inclusão II",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EDU968",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QLI018E",
+   "nome": "Prática de Ensino IV",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "QLI001",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QLI003",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "QLI400",
+   "nome": "Estágio Supervisionado IV",
+   "creditos": 128,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "QUI016A",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "QUI071",
+   "nome": "Química Analítica Instrumental",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "QUI026",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI082",
+   "nome": "Química Ambiental",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "QUI026",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI083",
+   "nome": "Físico-Química III",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "QUI032",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC2QLI2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 112,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 264,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 80,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

@@ -1,0 +1,1204 @@
+{
+ "curso": "Engenharia de Materiais (Itajubá)",
+ "versao": "EMT 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0692023 (ENGENHARIA DE MATERIAIS - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 417 h-a, o que falta para a carga mínima de 4172 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 70 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "CCO016",
+   "nome": "Fundamentos de Programação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "DES005",
+   "nome": "Desenho Técnico Básico",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMT101",
+   "nome": "Introdução à Engenharia de Materiais",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT102",
+   "nome": "Quimica Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMT101",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG21",
+   "nome": "Ciências Humanas e Sociais",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "DES006",
+   "nome": "Desenho Técnico Auxiliado por Computador",
+   "creditos": 48,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "DES005",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EMT037P",
+   "nome": "Ciências dos Materiais I Experimental",
+   "creditos": 16,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT037T",
+   "nome": "Ciências dos Materiais I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "LET013",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT037P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT201",
+   "nome": "Química Inorgânica",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI212",
+   "nome": "Química Geral Experimental",
+   "creditos": 16,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EME303",
+   "nome": "Mecânica Vetorial-Estática",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT038",
+   "nome": "Ciência dos Materiais II",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT103",
+   "nome": "Físico-Química",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS310",
+   "nome": "Física II A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS320",
+   "nome": "Física II B",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI022",
+   "nome": "Química Orgânica",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME405T",
+   "nome": "Resistência dos Materiais",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME303",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "IEM405P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT039",
+   "nome": "Termodinâmica dos Materiais",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT070",
+   "nome": "Materiais e Ambiente",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS410",
+   "nome": "Física III",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00C",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM405P",
+   "nome": "Resistência dos Materiais Experimental",
+   "creditos": 8,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME405T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "MAT00E",
+   "nome": "Equações Diferenciais B",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT013",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI105",
+   "nome": "Química Analítica",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI115",
+   "nome": "Química Analítica Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMT102",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI105",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EME505T",
+   "nome": "Resistência dos Materiais II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEM405P",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EME405T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "IEM505P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT072",
+   "nome": "Produção de Ligas Ferrosas e Não Ferrosas",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT501",
+   "nome": "Metalurgia Física",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMT038",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT502P",
+   "nome": "Materiais Cerâmicos Experimental",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT502T",
+   "nome": "Materiais Cerâmicos",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMT038",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT502P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT503",
+   "nome": "Introdução aos Polímeros",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI022",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI212",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS510",
+   "nome": "Física IV A",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS410",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM002P",
+   "nome": "Laboratório de Fenômenos de Transporte II",
+   "creditos": 8,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEM002T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "IEM002T",
+   "nome": "Fenômenos de Transporte II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS320",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM505P",
+   "nome": "Resistência dos Materiais Experimental II",
+   "creditos": 8,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EME505T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EEB100",
+   "nome": "Eletricidade Básica I",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME605P",
+   "nome": "Transferência de Calor I - Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EME605T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EME605T",
+   "nome": "Transferência de Calor I",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT101",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EME605P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT047T",
+   "nome": "Estrutura e Propriedade dos Polímeros",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "QUI115",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00N",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT049P",
+   "nome": "Formulação de Materiais Cerâmicos Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT049T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT049T",
+   "nome": "Formulação de Materiais Cerâmicos",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT049P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT063",
+   "nome": "Reologia",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT069",
+   "nome": "Diagrama de Fase",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT039",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT071",
+   "nome": "Processos de Fabricação I",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT501",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT071P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT071P",
+   "nome": "Processos de Fabricação I - Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMT501",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT071",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT601T",
+   "nome": "Comportamento Mecânico dos Materiais",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EME505T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT024P",
+   "nome": "Processamento de Materiais Cerâmicos Experimental",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT024T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMT024T",
+   "nome": "Processamento de Materiais Cerâmicos",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT024P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT025T",
+   "nome": "Técnicas de Caracterização dos Materiais",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT038",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT030",
+   "nome": "Fundamentos da Oxidação e Corrosão dos Metais",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT038",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT103",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT045T",
+   "nome": "Síntese de Polímeros",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT066P",
+   "nome": "Tratamento Térmico - Prática",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT066T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT066T",
+   "nome": "Tratamento Térmico",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT037T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT069",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT125P",
+   "nome": "Técnicas de Caracterização dos Materiais Experimental",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT025T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMT147P",
+   "nome": "Estrutura e Propriedades dos Polimeros Experimental",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI212",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00N",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT701",
+   "nome": "Tecnologia em Compósitos",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI022",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT022T",
+   "nome": "Tratamento de Superfície Metálica",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT030",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT027T",
+   "nome": "Vidro e Vitrocerâmicos",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT042T",
+   "nome": "Processamento de Polímeros",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "DES006",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT063",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT047T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT142P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT045P",
+   "nome": "Síntese de Polímeros Experimental",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI022",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT045T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT046",
+   "nome": "Propriedades e Aplicações dos Materiais Cerâmicos",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT502T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT065T",
+   "nome": "Processos de Fabricação II",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT071",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT067",
+   "nome": "Seleção de Materiais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT072",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT025T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT142P",
+   "nome": "Processamento de Polímeros - Experimental",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT503",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "DES006",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT063",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT047T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT042T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMT801P",
+   "nome": "Processamento de Materiais Compósitos Experimental",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMT701",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EP7006",
+   "nome": "Higiene e Segurança do Trabalho",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMT068",
+   "nome": "Aditivação e Reciclagem de Polímeros",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMT042T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT045T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMT047T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 9
+  },
+  {
+   "sigla": "IEPG22",
+   "nome": "Administração Aplicada",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESTEMT2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 349,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC1EMT2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 10
+  },
+  {
+   "sigla": "TCC2EMT2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 417,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 70,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

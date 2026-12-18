@@ -1,0 +1,774 @@
+{
+ "curso": "Engenharia de Saúde e Segurança",
+ "versao": "ESS 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0752023 (ENGENHARIA DE SAÚDE E SEGURANÇA - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 441 h-a, o que falta para a carga mínima de 4389 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 65 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2270",
+   "nome": "Quimica Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2201",
+   "nome": "Introdução à Engenharia de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI2203",
+   "nome": "Desenho Auxiliado por Computador",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ESSI2202",
+   "nome": "Química Orgânica",
+   "creditos": 96,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2203",
+   "nome": "Princípios de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI01",
+   "nome": "Ciência Tecnologia e Sociedade",
+   "creditos": 16,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI06",
+   "nome": "Mecânica Estática",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2204",
+   "nome": "Métodos Instrumentais de Análise Química",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2205",
+   "nome": "Fisiologia Do/no Trabalho",
+   "creditos": 96,
+   "periodo": 3,
+   "semAula": true
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2306",
+   "nome": "Cálculo III",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2202",
+   "nome": "Eletricidade Aplicada I",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2219",
+   "nome": "Laboratório de Eletricidade Aplicada I",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI07",
+   "nome": "Fenômenos de Transporte",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2302",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI08",
+   "nome": "Laboratório de Fenômenos de Transporte",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EPRI02",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI04",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2209",
+   "nome": "Engenharia de Saúde e Segurança I",
+   "creditos": 64,
+   "periodo": 4,
+   "semAula": true
+  },
+  {
+   "sigla": "FISI2304",
+   "nome": "Fundamentos de Eletromagnetismo",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2308",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2203",
+   "nome": "Eletricidade Aplicada II",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2241",
+   "nome": "Resistência dos Materiais I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI06",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2206",
+   "nome": "Higiene Ocupacional I",
+   "creditos": 64,
+   "periodo": 5,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2207",
+   "nome": "Ergonomia I",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2208",
+   "nome": "Processos Industriais I",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2213",
+   "nome": "Engenharia de Saúde e Segurança II",
+   "creditos": 64,
+   "periodo": 5,
+   "semAula": true
+  },
+  {
+   "sigla": "FISI2305",
+   "nome": "Fundamentos de Óptica e Física Moderna",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2210",
+   "nome": "Higiene Ocupacional II",
+   "creditos": 64,
+   "periodo": 6,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2211",
+   "nome": "Ergonomia II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ESSI2207",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2212",
+   "nome": "Processos Industriais II",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2223",
+   "nome": "Epidemiologia Ocupacional",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2236",
+   "nome": "Modelos de Organização do Trabalho",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2237",
+   "nome": "Trabalho em Turnos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "ESSI2205",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2306",
+   "nome": "Laboratório de Física B",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FISI2305",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2214",
+   "nome": "Saúde e Segurança Ambientais",
+   "creditos": 64,
+   "periodo": 7,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2215",
+   "nome": "Saúde do Trabalhador I",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ESSI2205",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2216",
+   "nome": "Análise e Gestão de Risco I",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2218",
+   "nome": "Higiene Ocupacional III",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ESSI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ESSI2239",
+     "tipo": "CO"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2220",
+   "nome": "Segurança em Máquinas",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "ESSI2231",
+   "nome": "Gestão Financeira e Empreendedora",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2239",
+   "nome": "Toxicologia Ocupacional",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ESSI2203",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ESSI2205",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2219",
+   "nome": "Sistema Integrado de Gestão",
+   "creditos": 64,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2221",
+   "nome": "Saúde do Trabalhador II",
+   "creditos": 96,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ESSI2215",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2222",
+   "nome": "Engenharia de Incêndio I",
+   "creditos": 64,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2224",
+   "nome": "Métodos de Engenharia para Controle de Riscos I",
+   "creditos": 64,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2225",
+   "nome": "Análise e Gestão de Riscos II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ESSI2216",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2232",
+   "nome": "Perícias em Engenharia de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2238",
+   "nome": "Métodos de Pesquisa",
+   "creditos": 64,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2227",
+   "nome": "Aspectos Psicossociais do Trabalho",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "ESSI2215",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2228",
+   "nome": "Métodos de Engenharia para Controle de Riscos II",
+   "creditos": 64,
+   "periodo": 9,
+   "semAula": true
+  },
+  {
+   "sigla": "ESSI2229",
+   "nome": "Legislação e Políticas de Saúde do Trabalhador",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2240",
+   "nome": "Engenharia de Incêndio II",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ESSI2222",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "TCC1ESS2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTESS2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 219,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2ESS2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 441,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 65,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

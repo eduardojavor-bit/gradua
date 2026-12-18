@@ -1,0 +1,122 @@
+{
+  "fontes": [
+    "Calendários 2026 e 2027 (inatel.br/estudante/documentos/gerais), conferidos nas imagens dos PDFs em 2026-11-12",
+    "Informações de matrícula do 1º semestre de 2027 (troca de turmas)"
+  ],
+  "prazos": [
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2026/1",
+      "inicio": "2026-01-22",
+      "fim": "2026-01-24"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2026/1",
+      "inicio": "2026-02-20",
+      "fim": "2026-02-21"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2026/1",
+      "inicio": "2026-05-25"
+    },
+    {
+      "tipo": "RELATORIO_ESTAGIO",
+      "semestre": "2026/1",
+      "inicio": "2026-06-01"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2026/1",
+      "inicio": "2026-07-10"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2026/2",
+      "inicio": "2026-07-23",
+      "fim": "2026-07-25"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2026/2",
+      "inicio": "2026-08-07",
+      "fim": "2026-08-08"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2026/2",
+      "inicio": "2026-11-23"
+    },
+    {
+      "tipo": "RELATORIO_ESTAGIO",
+      "semestre": "2026/2",
+      "inicio": "2026-11-23"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2026/2",
+      "inicio": "2026-12-18"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2027/1",
+      "inicio": "2027-01-28",
+      "fim": "2027-01-30"
+    },
+    {
+      "tipo": "TROCA_TURMAS",
+      "semestre": "2027/1",
+      "inicio": "2027-02-01",
+      "fim": "2027-02-18"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2027/1",
+      "inicio": "2027-02-19",
+      "fim": "2027-02-20"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2027/1",
+      "inicio": "2027-05-31"
+    },
+    {
+      "tipo": "RELATORIO_ESTAGIO",
+      "semestre": "2027/1",
+      "inicio": "2027-06-07"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2027/1",
+      "inicio": "2027-07-09"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2027/2",
+      "inicio": "2027-07-22",
+      "fim": "2027-07-24"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2027/2",
+      "inicio": "2027-07-30",
+      "fim": "2027-07-31"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2027/2",
+      "inicio": "2027-11-22"
+    },
+    {
+      "tipo": "RELATORIO_ESTAGIO",
+      "semestre": "2027/2",
+      "inicio": "2027-11-22"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2027/2",
+      "inicio": "2027-12-17"
+    }
+  ]
+}

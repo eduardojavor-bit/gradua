@@ -1,0 +1,580 @@
+{
+ "curso": "Ciências Biológicas Licenciatura",
+ "versao": "BLI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1122023 (CIÊNCIAS BIOLÓGICAS LICENCIATURA - Itajubá - LICENCIATURA - Presencial - N), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Carga a completar: 278 h-a que faltam para a carga mínima de 3856 h-a sem componente no SIGAA (confirmar com a coordenação), sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "BIO008",
+   "nome": "Biologia Celular",
+   "creditos": 80,
+   "periodo": 1,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI010",
+   "nome": "Fundamentos de Sistemática",
+   "creditos": 64,
+   "periodo": 1,
+   "semAula": true
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET014",
+   "nome": "Comunicação Oral para Fins Acadêmicos",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI016",
+   "nome": "Química Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI113",
+   "nome": "Química Experimental",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "BLI002",
+   "nome": "Zoologia dos Invertebrados I",
+   "creditos": 80,
+   "periodo": 2,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI003",
+   "nome": "Sistemática de Criptogâmicos",
+   "creditos": 80,
+   "periodo": 2,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI004",
+   "nome": "Histologia Básica",
+   "creditos": 64,
+   "periodo": 2,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI200",
+   "nome": "Prática de Ensino II",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EDU962",
+   "nome": "Filosofia da Educação",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI021",
+   "nome": "Química Bio-Orgânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI005",
+   "nome": "Zoologia dos Invertebrados II",
+   "creditos": 80,
+   "periodo": 3,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI014",
+   "nome": "Embriologia Geral",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI037",
+   "nome": "Morfologia e Anatomia Vegetal",
+   "creditos": 80,
+   "periodo": 3,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI038",
+   "nome": "Bioquímica Geral",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI021",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI039",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI039",
+   "nome": "Laboratório de Bioquímica",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI021",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI038",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "BLI300",
+   "nome": "Prática de Ensino III",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EDU006",
+   "nome": "Psicologia da Educação",
+   "creditos": 96,
+   "periodo": 3,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "BIO010",
+   "nome": "Bioestatística",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI021",
+   "nome": "Zoologia dos Vertebrados",
+   "creditos": 80,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "BLI005",
+     "tipo": "PRE2"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "BLI040",
+   "nome": "Sistemática de Espermatófitas",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "BLI037",
+     "tipo": "PRE2"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EDU961",
+   "nome": "Estrutura e Funcionamento do Ensino",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS010",
+   "nome": "Física Geral",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS013",
+   "nome": "Física Geral Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS010",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "BLI016",
+   "nome": "Biofísica",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI017",
+   "nome": "Estágio Supervisionado I",
+   "creditos": 112,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "BLI500",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 112
+  },
+  {
+   "sigla": "BLI018",
+   "nome": "Fisiologia Vegetal",
+   "creditos": 80,
+   "periodo": 5,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI045",
+   "nome": "Genética Básica",
+   "creditos": 80,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "BIO008",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 80,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI500",
+   "nome": "Prática de Ensino IV",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "BLI017",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EDU662",
+   "nome": "Didática",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI024",
+   "nome": "Estágio Supervisionado II",
+   "creditos": 128,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "BLI017",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "BLI027",
+   "nome": "Biologia Molecular",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "BIO008",
+     "tipo": "PRE2"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "BLI030",
+   "nome": "Morfo-Fisiologia Animal",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "BLI021",
+     "tipo": "PRE2"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "BLI046",
+   "nome": "Educação Ambiental e Prática Pedagógica",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI600",
+   "nome": "Prática de Ensino V",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "IRN002",
+   "nome": "Ecologia Geral",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 56,
+   "pratica": 8
+  },
+  {
+   "sigla": "BIO005",
+   "nome": "Biologia da Conservação",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IRN002",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI023",
+   "nome": "Elementos de Anatomia e Fisiologia",
+   "creditos": 80,
+   "periodo": 7,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI029",
+   "nome": "Estágio Supervisionado III",
+   "creditos": 112,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "BLI500",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 112
+  },
+  {
+   "sigla": "BLI032",
+   "nome": "Instrumentação para o Ensino de Ciências",
+   "creditos": 80,
+   "periodo": 7,
+   "teorica": 0,
+   "pratica": 64,
+   "extensao": 16
+  },
+  {
+   "sigla": "BLI041",
+   "nome": "Microbiologia e Imunologia",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "BLI038",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI039",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI042",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI042",
+   "nome": "Laboratório de Microbiologia",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "BLI038",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI039",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "BLI041",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EDU968",
+   "nome": "Diversidade e Inclusão I",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1-BLI-94HA",
+   "nome": "Trabalho de Conclusão de Curso 1 - Bli",
+   "creditos": 94,
+   "periodo": 7
+  },
+  {
+   "sigla": "BLI025",
+   "nome": "Parasitologia",
+   "creditos": 48,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "BLI033",
+   "nome": "Estágio Supervisionado IV",
+   "creditos": 128,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "BLI029",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "BLI036",
+   "nome": "Instrumentação para o Ensino de Biologia",
+   "creditos": 80,
+   "periodo": 8
+  },
+  {
+   "sigla": "BLI043",
+   "nome": "Evolução",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "BLI045",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI044",
+   "nome": "Geologia Paleontologia",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "BLI021",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EDU969",
+   "nome": "Diversidade e Inclusão II",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EDU968",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET007",
+   "nome": "LIBRAS - Língua Brasileira de Sinais",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC2-BLI-140HA",
+   "nome": "Trabalho de Conclusão de Curso 2 - Bli",
+   "creditos": 140,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "TCC1-BLI-94HA",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "CARGA",
+   "nome": "Carga a completar",
+   "creditos": 278,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}
