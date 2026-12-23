@@ -1,0 +1,916 @@
+{
+ "curso": "Engenharia Química",
+ "versao": "EQI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1142023 (ENGENHARIA QUÍMICA - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 112 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 395 h-a, o que falta para a carga mínima de 3953 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 50 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EQI100",
+   "nome": "Introdução à Engenharia Química",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG21",
+   "nome": "Ciências Humanas e Sociais",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI016",
+   "nome": "Química Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI017",
+   "nome": "Química Geral Experimental",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "DES005",
+   "nome": "Desenho Técnico Básico",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EQI101",
+   "nome": "Fundamentos da Engenharia Química I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI023",
+   "nome": "Química Inorgânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI102",
+   "nome": "Processos Químicos Industriais",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI103",
+   "nome": "Fundamentos da Engenharia Química II",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EQI101",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI104",
+   "nome": "Fundamentos de Programação",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI022",
+   "nome": "Química Orgânica",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI068",
+   "nome": "Química Orgânica Experimental I",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EQI105",
+   "nome": "Termodinâmica para Engenharia Química I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EQI103",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI106",
+   "nome": "Ferramentas Computacionais na Engenharia Química",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EQI104",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "FIS410",
+   "nome": "Física III",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00C",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN005",
+   "nome": "Estatística para Ciências Ambientais e Engenharia",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00E",
+   "nome": "Equações Diferenciais B",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI105",
+   "nome": "Química Analítica",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI115",
+   "nome": "Química Analítica Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI105",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EBP020",
+   "nome": "Bioquímica e Microbiologia",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI022",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EEB100",
+   "nome": "Eletricidade Básica I",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME303",
+   "nome": "Mecânica Vetorial-Estática",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI004",
+   "nome": "Fenômenos de Transporte I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI103",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00E",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI107",
+   "nome": "Termodinâmica para Engenharia Química II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EQI105",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI108",
+   "nome": "Fundamentos de Instrumentação para Engenharia Química",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EQI109P",
+   "nome": "Cinética Química Aplicada Experimental",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EQI109T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EQI109T",
+   "nome": "Cinética Química Aplicada",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI103",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI107",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI012",
+   "nome": "Laboratório de Engenharia Química I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI105",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI108",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI113",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EQI013",
+   "nome": "Fenômenos de Transporte II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI110",
+   "nome": "Materiais para Industria Química",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI111P",
+   "nome": "Projeto de Reatores Químicos I - Experimental",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI111T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EQI111T",
+   "nome": "Projeto de Reatores Químicos I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI109T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00N",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI112",
+   "nome": "Modelagem e Simulação de Processos Químicos",
+   "creditos": 80,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "MAT00N",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 32
+  },
+  {
+   "sigla": "EQI113",
+   "nome": "Operações Unitárias da Indústria Química I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP119",
+   "nome": "Engenharia Bioquímica",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EBP020",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI111T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI021",
+   "nome": "Laboratório de Engenharia Química II",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI012",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI107",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI112",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI115",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EQI022",
+   "nome": "Fenômenos de Transporte III",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI013",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI114P",
+   "nome": "Projeto de Reatores Químicos II  Experimental",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI114T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EQI114T",
+   "nome": "Projeto de Reatores Químicos II",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI111T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI022",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI115",
+   "nome": "Operações Unitárias da Indústria Química II",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI013",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI116",
+   "nome": "Controle de Processos Químicos",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI112",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EQI024",
+   "nome": "Desenvolvimento de Processos Químicos",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI100",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI110",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI115",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG10",
+     "tipo": "CO"
+    },
+    {
+     "sigla": "EQI118",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI029",
+   "nome": "Laboratório de Engenharia Química III",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI021",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EQI116",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI118",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EQI054",
+   "nome": "Instalações na Indústria Química",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI115",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI117",
+   "nome": "Tecnologia e Aplicação dos Materiais",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI110",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI118",
+   "nome": "Operações Unitárias da Indústria Química III",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI022",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI119",
+   "nome": "Otimização de Processos Químicos",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI112",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 8
+  },
+  {
+   "sigla": "EQI120",
+   "nome": "Controle Ambiental e Tratamento de Resíduios na Industria Química",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EQI113",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI121",
+   "nome": "Síntese e Simuladores de Processos Químicos",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EQI112",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 16,
+   "pratica": 48
+  },
+  {
+   "sigla": "IEPG22",
+   "nome": "Administração Aplicada",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1EQI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTEQI2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 180,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EQI2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 2",
+   "creditos": 48,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 395,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 50,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

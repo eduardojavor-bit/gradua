@@ -1,0 +1,1375 @@
+{
+ "curso": "Engenharia Mecânica (Itabira)",
+ "versao": "EMEI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0712023 (ENGENHARIA MECÂNICA - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 443 h-a, o que falta para a carga mínima de 4395 h-a (16 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 65 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2201",
+   "nome": "Introdução à Engenharia Mecânica",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2270",
+   "nome": "Quimica Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI01",
+   "nome": "Ciência Tecnologia e Sociedade",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI2203",
+   "nome": "Desenho Auxiliado por Computador",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI2204",
+   "nome": "Metrologia",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2205",
+   "nome": "Laboratório de Metrologia",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2203",
+   "nome": "Língua Inglesa",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2202",
+   "nome": "Eletricidade Aplicada I",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2240",
+   "nome": "Mecânica Estática",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FISI2301",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2206",
+   "nome": "Termodinâmica I",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2207",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2207",
+   "nome": "Laboratório de Termodinâmica I",
+   "creditos": 8,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMEI2206",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2208",
+   "nome": "Materiais de Construção Mecânica I",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2209",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2209",
+   "nome": "Laboratório de Materiais de Construção Mecânica I",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMEI2208",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2306",
+   "nome": "Cálculo III",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2203",
+   "nome": "Eletricidade Aplicada II",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2211",
+   "nome": "Termodinâmica II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2206",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2212",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2212",
+   "nome": "Laboratório de Termodinâmica II",
+   "creditos": 8,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2211",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2213",
+   "nome": "Materiais de Construção Mecânica II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2208",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2214",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2214",
+   "nome": "Laboratório de Materiais de Construção Mecânica II",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2213",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2215",
+   "nome": "Tecnologia de Fabricação I",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2204",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2208",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2216",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2216",
+   "nome": "Laboratório de Tecnologia de Fabricação I",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2215",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2217",
+   "nome": "Dinâmica",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMBI2240",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2304",
+   "nome": "Fundamentos de Eletromagnetismo",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2308",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2241",
+   "nome": "Resistência dos Materiais I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMBI2240",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2218",
+   "nome": "Transferência de Calor I",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI2211",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2219",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2219",
+   "nome": "Laboratório de Transferência de Calor I",
+   "creditos": 8,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI2218",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2220",
+   "nome": "Tecnologia de Fabricação II",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI2215",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2221",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2221",
+   "nome": "Laboratório de Tecnologia de Fabricação II",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI2220",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2222",
+   "nome": "Mecanismos e Dinâmica de Máquinas",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMBI2240",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2217",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2223",
+   "nome": "Vibrações Mecânicas",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2217",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2224",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2224",
+   "nome": "Laboratório de Vibrações Mecânicas",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI2223",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EPRI04",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2305",
+   "nome": "Fundamentos de Óptica e Física Moderna",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2307",
+   "nome": "Eletromagnetismo Clássico",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MATI2306",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2236",
+   "nome": "Modelagem de Sistemas Dinâmicos",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2242",
+   "nome": "Resistência dos Materiais II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMBI2241",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2225",
+   "nome": "Mecânica dos Fluidos I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2206",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2226",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2226",
+   "nome": "Laboratório de Mecânica dos Fluidos I",
+   "creditos": 8,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2225",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2227",
+   "nome": "Transferência de Calor II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2218",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2228",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2228",
+   "nome": "Laboratório de Transferência de Calor II",
+   "creditos": 8,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2227",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2229",
+   "nome": "Sistemas Térmicos I",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2211",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2230",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2230",
+   "nome": "Laboratório de Sistemas Térmicos I",
+   "creditos": 8,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2229",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2231",
+   "nome": "Tecnologia de Fabricação III",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2220",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2232",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2232",
+   "nome": "Laboratório Tecnologia de Fabricação III",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI2231",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2306",
+   "nome": "Laboratório de Física B",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FISI2305",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ECAI2232",
+   "nome": "Eletrônica Básica e Instrumentação",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2237",
+   "nome": "Controle de Sistemas Dinâmicos",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2236",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2238",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2238",
+   "nome": "Laboratório de Modelagem e Controle de Sistemas",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "ECAI2236",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2237",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2234",
+   "nome": "Ventilação Industrial",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2235",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2235",
+   "nome": "Laboratório de Ventilação Industrial",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2234",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2236",
+   "nome": "Sistemas Térmicos II",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2229",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2237",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2237",
+   "nome": "Laboratório de Sistemas Térmicos II",
+   "creditos": 8,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2236",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2238",
+   "nome": "Mecânica dos Fluidos II",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2225",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2239",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2239",
+   "nome": "Laboratório de Mecânica dos Fluidos II",
+   "creditos": 8,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2238",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2240",
+   "nome": "Tecnologia de Fabricação IV",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2231",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2241",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2241",
+   "nome": "Laboratório de Tecnologia de Fabricação IV",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2240",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2242",
+   "nome": "Sistemas Hidropneumáticos",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2243",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2243",
+   "nome": "Laboratório de Sistemas Hidropneumáticos",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2242",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2244",
+   "nome": "Elementos de Máquinas I",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMEI2217",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2222",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2233",
+   "nome": "Introdução à Automação Industrial",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2232",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2234",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECAI2234",
+   "nome": "Laboratório de Automação Industrial",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "ECAI2232",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECAI2233",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2245",
+   "nome": "Custos e Contabilidade",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "MATI2304",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2246",
+   "nome": "Máquinas de Fluxo I",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2235",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2247",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2247",
+   "nome": "Laboratório de Máquinas de Fluxo I",
+   "creditos": 8,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2246",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EMEI2248",
+   "nome": "Refrigeração e Ar-Condicionado",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2249",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2249",
+   "nome": "Laboratório de Refrigeração e Ar-Condicionado",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2248",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2250",
+   "nome": "Elementos de Máquinas II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2244",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2251",
+   "nome": "Manutenção Industrial",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2240",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2252",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2252",
+   "nome": "Laboratório de Manutenção Industrial",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2251",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMEI2253",
+   "nome": "Desenho de Máquinas",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMEI2231",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2250",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "ESSI2203",
+   "nome": "Princípios de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2254",
+   "nome": "Máquinas de Fluxo II",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMEI2246",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2255",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2255",
+   "nome": "Laboratório de Máquinas de Fluxo II",
+   "creditos": 8,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMEI2247",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2254",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "EPRI7003",
+   "nome": "Engenharia Econômica e Financeira I",
+   "creditos": 64,
+   "periodo": 9,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIB001",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 16,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "TCC1EMEI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTEMEI2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EMEI2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 443,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 65,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

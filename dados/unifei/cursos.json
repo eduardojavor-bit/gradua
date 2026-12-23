@@ -1,0 +1,407 @@
+{
+  "fontes": [
+    "Projeto Pedagógico de Sistemas de Informação, IMC/UNIFEI, Itajubá, 2026 (docs/instituicoes/unifei/fontes/ppc_sin_itajuba_2026.pdf)",
+    "SIGAA público da UNIFEI (sigaa.unifei.edu.br/sigaa/public/curso/), estrutura curricular mais nova de cada curso presencial de Itajubá e Itabira, consultada em 2026-12-14 (docs/instituicoes/unifei/fontes/sigaa_unifei_2026-12-14.json)"
+  ],
+  "cursos": [
+    {
+      "id": "UNIFEI-SIN-2026",
+      "sigla": "SIN",
+      "nome": "Sistemas de Informação",
+      "versao": "2026",
+      "turno": "Noturno",
+      "grade": "grade_sin_2026.json",
+      "estado": "estado_unifei_sin_2026.json"
+    },
+    {
+      "id": "UNIFEI-EAMI-2023",
+      "sigla": "EAMI",
+      "nome": "Engenharia Ambiental (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eami_2023.json",
+      "estado": "estado_unifei_eami_2023.json",
+      "ementas": "ementas_eami_2023.json"
+    },
+    {
+      "id": "UNIFEI-ESS-2023",
+      "sigla": "ESS",
+      "nome": "Engenharia de Saúde e Segurança",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ess_2023.json",
+      "estado": "estado_unifei_ess_2023.json",
+      "ementas": "ementas_ess_2023.json"
+    },
+    {
+      "id": "UNIFEI-MTECI-2025",
+      "sigla": "MTECI",
+      "nome": "Matemática Tecnológica",
+      "versao": "2025",
+      "turno": "Integral",
+      "grade": "grade_mteci_2025.json",
+      "estado": "estado_unifei_mteci_2025.json",
+      "ementas": "ementas_mteci_2025.json"
+    },
+    {
+      "id": "UNIFEI-CCOI-2026",
+      "sigla": "CCOI",
+      "nome": "Ciência da Computação (Itabira)",
+      "versao": "2026",
+      "turno": "Noturno",
+      "grade": "grade_ccoi_2026.json",
+      "estado": "estado_unifei_ccoi_2026.json",
+      "ementas": "ementas_ccoi_2026.json"
+    },
+    {
+      "id": "UNIFEI-ECOI-2023",
+      "sigla": "ECOI",
+      "nome": "Engenharia de Computação (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ecoi_2023.json",
+      "estado": "estado_unifei_ecoi_2023.json",
+      "ementas": "ementas_ecoi_2023.json"
+    },
+    {
+      "id": "UNIFEI-ECAI-2023",
+      "sigla": "ECAI",
+      "nome": "Engenharia de Controle e Automação (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ecai_2023.json",
+      "estado": "estado_unifei_ecai_2023.json",
+      "ementas": "ementas_ecai_2023.json"
+    },
+    {
+      "id": "UNIFEI-EELI-2023",
+      "sigla": "EELI",
+      "nome": "Engenharia Elétrica (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eeli_2023.json",
+      "estado": "estado_unifei_eeli_2023.json",
+      "ementas": "ementas_eeli_2023.json"
+    },
+    {
+      "id": "UNIFEI-CIVI-2027",
+      "sigla": "CIVI",
+      "nome": "Engenharia Civil (Itabira)",
+      "versao": "2027",
+      "turno": "Noturno",
+      "grade": "grade_civi_2027.json",
+      "estado": "estado_unifei_civi_2027.json",
+      "ementas": "ementas_civi_2027.json"
+    },
+    {
+      "id": "UNIFEI-EMB-2023",
+      "sigla": "EMB",
+      "nome": "Engenharia da Mobilidade",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_emb_2023.json",
+      "estado": "estado_unifei_emb_2023.json",
+      "ementas": "ementas_emb_2023.json"
+    },
+    {
+      "id": "UNIFEI-EMTI-2023",
+      "sigla": "EMTI",
+      "nome": "Engenharia de Materiais (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_emti_2023.json",
+      "estado": "estado_unifei_emti_2023.json",
+      "ementas": "ementas_emti_2023.json"
+    },
+    {
+      "id": "UNIFEI-EPRI-2023",
+      "sigla": "EPRI",
+      "nome": "Engenharia de Produção (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_epri_2023.json",
+      "estado": "estado_unifei_epri_2023.json",
+      "ementas": "ementas_epri_2023.json"
+    },
+    {
+      "id": "UNIFEI-EMEI-2023",
+      "sigla": "EMEI",
+      "nome": "Engenharia Mecânica (Itabira)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_emei_2023.json",
+      "estado": "estado_unifei_emei_2023.json",
+      "ementas": "ementas_emei_2023.json"
+    },
+    {
+      "id": "UNIFEI-EEN-2023",
+      "sigla": "EEN",
+      "nome": "Engenharia de Energia",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_een_2023.json",
+      "estado": "estado_unifei_een_2023.json",
+      "ementas": "ementas_een_2023.json"
+    },
+    {
+      "id": "UNIFEI-EMT-2023",
+      "sigla": "EMT",
+      "nome": "Engenharia de Materiais (Itajubá)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_emt_2023.json",
+      "estado": "estado_unifei_emt_2023.json",
+      "ementas": "ementas_emt_2023.json"
+    },
+    {
+      "id": "UNIFEI-EME-2023",
+      "sigla": "EME",
+      "nome": "Engenharia Mecânica (Itajubá)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eme_2023.json",
+      "estado": "estado_unifei_eme_2023.json",
+      "ementas": "ementas_eme_2023.json"
+    },
+    {
+      "id": "UNIFEI-EMA-2023",
+      "sigla": "EMA",
+      "nome": "Engenharia Mecânica Aeronáutica",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ema_2023.json",
+      "estado": "estado_unifei_ema_2023.json",
+      "ementas": "ementas_ema_2023.json"
+    },
+    {
+      "id": "UNIFEI-ADM-2020",
+      "sigla": "ADM",
+      "nome": "Administração",
+      "versao": "2020",
+      "turno": "Noturno",
+      "grade": "grade_adm_2020.json",
+      "estado": "estado_unifei_adm_2020.json",
+      "ementas": "ementas_adm_2020.json"
+    },
+    {
+      "id": "UNIFEI-CDA-2026",
+      "sigla": "CDA",
+      "nome": "Ciência de Dados Aplicada",
+      "versao": "2026",
+      "turno": "Noturno",
+      "grade": "grade_cda_2026.json",
+      "estado": "estado_unifei_cda_2026.json",
+      "ementas": "ementas_cda_2026.json"
+    },
+    {
+      "id": "UNIFEI-DSG-2025",
+      "sigla": "DSG",
+      "nome": "Design",
+      "versao": "2025",
+      "turno": "Integral",
+      "grade": "grade_dsg_2025.json",
+      "estado": "estado_unifei_dsg_2025.json",
+      "ementas": "ementas_dsg_2025.json"
+    },
+    {
+      "id": "UNIFEI-EPR-2027",
+      "sigla": "EPR",
+      "nome": "Engenharia de Produção (Itajubá)",
+      "versao": "2027",
+      "turno": "Integral",
+      "grade": "grade_epr_2027.json",
+      "estado": "estado_unifei_epr_2027.json",
+      "ementas": "ementas_epr_2027.json"
+    },
+    {
+      "id": "UNIFEI-ECO-2026",
+      "sigla": "ECO",
+      "nome": "Engenharia de Computação (Itajubá)",
+      "versao": "2026",
+      "turno": "Integral",
+      "grade": "grade_eco_2026.json",
+      "estado": "estado_unifei_eco_2026.json",
+      "ementas": "ementas_eco_2026.json"
+    },
+    {
+      "id": "UNIFEI-ECA-2022",
+      "sigla": "ECA",
+      "nome": "Engenharia de Controle e Automação (Itajubá)",
+      "versao": "2022",
+      "turno": "Integral",
+      "grade": "grade_eca_2022.json",
+      "estado": "estado_unifei_eca_2022.json",
+      "ementas": "ementas_eca_2022.json"
+    },
+    {
+      "id": "UNIFEI-ELT-2026",
+      "sigla": "ELT",
+      "nome": "Engenharia Eletrônica",
+      "versao": "2026",
+      "turno": "Integral",
+      "grade": "grade_elt_2026.json",
+      "estado": "estado_unifei_elt_2026.json",
+      "ementas": "ementas_elt_2026.json"
+    },
+    {
+      "id": "UNIFEI-FBA-2023",
+      "sigla": "FBA",
+      "nome": "Física Bacharelado",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_fba_2023.json",
+      "estado": "estado_unifei_fba_2023.json",
+      "ementas": "ementas_fba_2023.json"
+    },
+    {
+      "id": "UNIFEI-FLI-2022",
+      "sigla": "FLI",
+      "nome": "Física Licenciatura",
+      "versao": "2022",
+      "turno": "Noturno",
+      "grade": "grade_fli_2022.json",
+      "estado": "estado_unifei_fli_2022.json",
+      "ementas": "ementas_fli_2022.json"
+    },
+    {
+      "id": "UNIFEI-QBA-2023",
+      "sigla": "QBA",
+      "nome": "Química Bacharelado",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_qba_2023.json",
+      "estado": "estado_unifei_qba_2023.json",
+      "ementas": "ementas_qba_2023.json"
+    },
+    {
+      "id": "UNIFEI-QLI-2023",
+      "sigla": "QLI",
+      "nome": "Química Licenciatura",
+      "versao": "2023",
+      "turno": "Noturno",
+      "grade": "grade_qli_2023.json",
+      "estado": "estado_unifei_qli_2023.json",
+      "ementas": "ementas_qli_2023.json"
+    },
+    {
+      "id": "UNIFEI-CTCO-2022",
+      "sigla": "CTCO",
+      "nome": "Ciência da Computação (Itajubá)",
+      "versao": "2022",
+      "turno": "Integral",
+      "grade": "grade_ctco_2022.json",
+      "estado": "estado_unifei_ctco_2022.json",
+      "ementas": "ementas_ctco_2022.json"
+    },
+    {
+      "id": "UNIFEI-MAT-2021",
+      "sigla": "MAT",
+      "nome": "Matemática Bacharelado",
+      "versao": "2021",
+      "turno": "Integral",
+      "grade": "grade_mat_2021.json",
+      "estado": "estado_unifei_mat_2021.json",
+      "ementas": "ementas_mat_2021.json"
+    },
+    {
+      "id": "UNIFEI-MLI-2023",
+      "sigla": "MLI",
+      "nome": "Matemática Licenciatura",
+      "versao": "2023",
+      "turno": "Noturno",
+      "grade": "grade_mli_2023.json",
+      "estado": "estado_unifei_mli_2023.json",
+      "ementas": "ementas_mli_2023.json"
+    },
+    {
+      "id": "UNIFEI-SIN-2022",
+      "sigla": "SIN",
+      "nome": "Sistemas de Informação",
+      "versao": "2022",
+      "turno": "Noturno",
+      "grade": "grade_sin_2022.json",
+      "estado": "estado_unifei_sin_2022.json",
+      "ementas": "ementas_sin_2022.json"
+    },
+    {
+      "id": "UNIFEI-CAT-2023",
+      "sigla": "CAT",
+      "nome": "Ciências Atmosféricas",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_cat_2023.json",
+      "estado": "estado_unifei_cat_2023.json",
+      "ementas": "ementas_cat_2023.json"
+    },
+    {
+      "id": "UNIFEI-BLI-2023",
+      "sigla": "BLI",
+      "nome": "Ciências Biológicas Licenciatura",
+      "versao": "2023",
+      "turno": "Noturno",
+      "grade": "grade_bli_2023.json",
+      "estado": "estado_unifei_bli_2023.json",
+      "ementas": "ementas_bli_2023.json"
+    },
+    {
+      "id": "UNIFEI-EAM-2023",
+      "sigla": "EAM",
+      "nome": "Engenharia Ambiental (Itajubá)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eam_2023.json",
+      "estado": "estado_unifei_eam_2023.json",
+      "ementas": "ementas_eam_2023.json"
+    },
+    {
+      "id": "UNIFEI-ECI-2023",
+      "sigla": "ECI",
+      "nome": "Engenharia Civil (Itajubá)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eci_2023.json",
+      "estado": "estado_unifei_eci_2023.json",
+      "ementas": "ementas_eci_2023.json"
+    },
+    {
+      "id": "UNIFEI-EBP-2023",
+      "sigla": "EBP",
+      "nome": "Engenharia de Bioprocessos",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ebp_2023.json",
+      "estado": "estado_unifei_ebp_2023.json",
+      "ementas": "ementas_ebp_2023.json"
+    },
+    {
+      "id": "UNIFEI-EHD-2023",
+      "sigla": "EHD",
+      "nome": "Engenharia Hídrica",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_ehd_2023.json",
+      "estado": "estado_unifei_ehd_2023.json",
+      "ementas": "ementas_ehd_2023.json"
+    },
+    {
+      "id": "UNIFEI-EQI-2023",
+      "sigla": "EQI",
+      "nome": "Engenharia Química",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eqi_2023.json",
+      "estado": "estado_unifei_eqi_2023.json",
+      "ementas": "ementas_eqi_2023.json"
+    },
+    {
+      "id": "UNIFEI-EEL-2023",
+      "sigla": "EEL",
+      "nome": "Engenharia Elétrica (Itajubá)",
+      "versao": "2023",
+      "turno": "Integral",
+      "grade": "grade_eel_2023.json",
+      "estado": "estado_unifei_eel_2023.json",
+      "ementas": "ementas_eel_2023.json"
+    }
+  ]
+}

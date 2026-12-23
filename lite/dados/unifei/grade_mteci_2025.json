@@ -1,0 +1,462 @@
+{
+ "curso": "Matemática Tecnológica",
+ "versao": "MTECI 2025",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1222025 (MATEMÁTICA TECNOLÓGICA - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2025.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 96 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 173 h-a, o que falta para a carga mínima de 2685 h-a (96 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Máximo de 480 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2501",
+   "nome": "Cálculo em uma Variável",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2502",
+   "nome": "Geometria Analítica e Matrizes",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2503",
+   "nome": "Fundamentos de Matemática",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2504",
+   "nome": "Introdução a Modelagem Matemática",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2507",
+   "nome": "Projeto de Extensão Interdisciplinar I",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MTECI2501",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2508",
+   "nome": "Cálculo em Várias Variáveis",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2510",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2511",
+   "nome": "Análise Combinatória e Probabilidade",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2512",
+   "nome": "Modelagem e Implementação de Banco de Dados",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "ECOI2222",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "MTECI2514",
+   "nome": "Projeto de Extensão Interdisciplinar II",
+   "creditos": 16,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "ECOI2223",
+   "nome": "Desenvolvimento de Sistemas Web",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "ECOI2222",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "HUMI2203",
+   "nome": "Língua Inglesa",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MTECI2515",
+   "nome": "Cálculo em Campos Vetoriais",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2516",
+   "nome": "Álgebra Linear",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2517",
+   "nome": "Fundamentos de Álgebra",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2518",
+   "nome": "Introdução a Estatística",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2521",
+   "nome": "Projeto de Extensão Interdisciplinar III",
+   "creditos": 16,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "FISI2304",
+   "nome": "Fundamentos de Eletromagnetismo",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2519",
+   "nome": "Programação para Ciência de Dados",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "MTECI2522",
+   "nome": "Introdução à Topologia no Rⁿ",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2523",
+   "nome": "Equações Diferenciais",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2524",
+   "nome": "Álgebra Linear Numérica",
+   "creditos": 48,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2528",
+   "nome": "Projeto de Extensão Interdisciplinar IV",
+   "creditos": 16,
+   "periodo": 4,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "FISI2305",
+   "nome": "Fundamentos de Óptica e Física Moderna",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FISI2304",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2529",
+   "nome": "Análise Real",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MTECI2522",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2530",
+   "nome": "Variável Complexa",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2531",
+   "nome": "Programação Linear",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2532",
+   "nome": "Inferencia Estatística",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2533",
+   "nome": "Inteligencia Artificial I",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "MTECI2535",
+   "nome": "Projeto de Extensão Interdisciplinar V",
+   "creditos": 16,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2536",
+   "nome": "Análise Diferencial no Rⁿ",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2537",
+   "nome": "Equações Diferenciais Parciais",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2538",
+   "nome": "Análise de Regressão",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2539",
+   "nome": "Inteligencia Artificial Avançada",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "MTECI2541",
+   "nome": "Projeto de Extensão Interdisciplinar VI",
+   "creditos": 16,
+   "periodo": 6,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 16
+  },
+  {
+   "sigla": "MTECI2542",
+   "nome": "Estruturas Algébricas",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "MTECI2517",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2543",
+   "nome": "Métodos Numéricos para EDPs",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2544",
+   "nome": "Análise de Séries Temporais",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MTECI2545",
+   "nome": "Computacao Quântica",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1MTECI25",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 7
+  },
+  {
+   "sigla": "MTECI2548",
+   "nome": "Curvas e Superfícies",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC2MTECI25",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 2",
+   "creditos": 32,
+   "periodo": 7
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 173,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

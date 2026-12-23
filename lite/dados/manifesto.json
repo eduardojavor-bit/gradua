@@ -1,0 +1,895 @@
+{
+ "formato": 1,
+ "minVersionCode": 0,
+ "publicadoEm": "2026-12-21T13:57:31Z",
+ "arquivos": [
+  {
+   "caminho": "inatel/calendario.json",
+   "tipo": "calendario",
+   "bytes": 1854,
+   "sha256": "039888b67712916fef058e15b1f587cc5e223718c6eb82962975683cd7d5a4c3"
+  },
+  {
+   "caminho": "inatel/cursos.json",
+   "tipo": "cursos",
+   "bytes": 7723,
+   "sha256": "d761eeca44fe383e0bdb69feff1ce75c9bad0681acd1538f9f310762bd547c57"
+  },
+  {
+   "caminho": "inatel/ementas_gea_4_1.json",
+   "tipo": "ementas",
+   "bytes": 12316,
+   "sha256": "e8e500ff1be095c100c89a09998b7f04a5ca3a1d6758bae7d6dc150d4c679a70"
+  },
+  {
+   "caminho": "inatel/ementas_gea_4_2.json",
+   "tipo": "ementas",
+   "bytes": 12316,
+   "sha256": "da87ecdf88d65a45f8bb169a957693801cd8411f71c1971885cdf6f2bdd62777"
+  },
+  {
+   "caminho": "inatel/ementas_gea_5_1.json",
+   "tipo": "ementas",
+   "bytes": 13509,
+   "sha256": "fdba7e54c46f10648235c7940d002d85ee17630b18d55cabd3fe81563f8fda9b"
+  },
+  {
+   "caminho": "inatel/ementas_geb_6_2.json",
+   "tipo": "ementas",
+   "bytes": 12699,
+   "sha256": "e961bfdd1033213c5eb68e6be49a465ea23e19b4d7b09abfbdfaad677234956e"
+  },
+  {
+   "caminho": "inatel/ementas_geb_8_1.json",
+   "tipo": "ementas",
+   "bytes": 14075,
+   "sha256": "b5e3387c6221345da6e37d95bdd23ad1ef191f9e9efd1e786913cc101ebb0ddb"
+  },
+  {
+   "caminho": "inatel/ementas_geb_8_2.json",
+   "tipo": "ementas",
+   "bytes": 14075,
+   "sha256": "b5e3387c6221345da6e37d95bdd23ad1ef191f9e9efd1e786913cc101ebb0ddb"
+  },
+  {
+   "caminho": "inatel/ementas_gec_7_1.json",
+   "tipo": "ementas",
+   "bytes": 10677,
+   "sha256": "77d4d91c358f8eaa92e028a1d22a840fabc43ab5eaa9a55d54e9c5994b01693a"
+  },
+  {
+   "caminho": "inatel/ementas_gec_7_2.json",
+   "tipo": "ementas",
+   "bytes": 10634,
+   "sha256": "5510e42057d266d03d0407727f138a6ef7cc1552d22c8891ef7561556ad026e8"
+  },
+  {
+   "caminho": "inatel/ementas_gec_9_1.json",
+   "tipo": "ementas",
+   "bytes": 7928,
+   "sha256": "dae8b7a66d0eed274a2a3b4d0d5a0dea96d0562301e8f0404dad2334c9bac06b"
+  },
+  {
+   "caminho": "inatel/ementas_gec_9_2.json",
+   "tipo": "ementas",
+   "bytes": 7928,
+   "sha256": "dae8b7a66d0eed274a2a3b4d0d5a0dea96d0562301e8f0404dad2334c9bac06b"
+  },
+  {
+   "caminho": "inatel/ementas_gel_1_1.json",
+   "tipo": "ementas",
+   "bytes": 13691,
+   "sha256": "9e68c6a3ba0bd726c259404722060d1e18408850307c08d7419a17969ccbce75"
+  },
+  {
+   "caminho": "inatel/ementas_gel_1_2.json",
+   "tipo": "ementas",
+   "bytes": 13691,
+   "sha256": "9e68c6a3ba0bd726c259404722060d1e18408850307c08d7419a17969ccbce75"
+  },
+  {
+   "caminho": "inatel/ementas_gel_2_1.json",
+   "tipo": "ementas",
+   "bytes": 14569,
+   "sha256": "3ebfc565b7542004d588aaf931a9f29c70d6ac32e800952411a08a0e3717f05e"
+  },
+  {
+   "caminho": "inatel/ementas_gel_2_2.json",
+   "tipo": "ementas",
+   "bytes": 14569,
+   "sha256": "3ebfc565b7542004d588aaf931a9f29c70d6ac32e800952411a08a0e3717f05e"
+  },
+  {
+   "caminho": "inatel/ementas_gep_1_1.json",
+   "tipo": "ementas",
+   "bytes": 16321,
+   "sha256": "d7cd92da5ca2e777c6d1947785f8777a323a39f8bbaf7d2d34d6b2e9538b405d"
+  },
+  {
+   "caminho": "inatel/ementas_gep_1_2.json",
+   "tipo": "ementas",
+   "bytes": 16321,
+   "sha256": "d7cd92da5ca2e777c6d1947785f8777a323a39f8bbaf7d2d34d6b2e9538b405d"
+  },
+  {
+   "caminho": "inatel/ementas_gep_3_1.json",
+   "tipo": "ementas",
+   "bytes": 18796,
+   "sha256": "5ada1944b9784776eff80647e5ded21558ff5817ccd5642d9ee6bdc6b97f2106"
+  },
+  {
+   "caminho": "inatel/ementas_gep_3_2.json",
+   "tipo": "ementas",
+   "bytes": 18796,
+   "sha256": "5ada1944b9784776eff80647e5ded21558ff5817ccd5642d9ee6bdc6b97f2106"
+  },
+  {
+   "caminho": "inatel/ementas_ges_1_1.json",
+   "tipo": "ementas",
+   "bytes": 10232,
+   "sha256": "4663c61ab84c605fcbf5641b4104f05bea48cae34825231b31d90c21545726be"
+  },
+  {
+   "caminho": "inatel/ementas_ges_1_2.json",
+   "tipo": "ementas",
+   "bytes": 10232,
+   "sha256": "4663c61ab84c605fcbf5641b4104f05bea48cae34825231b31d90c21545726be"
+  },
+  {
+   "caminho": "inatel/ementas_ges_3_1.json",
+   "tipo": "ementas",
+   "bytes": 10984,
+   "sha256": "f0cdf310f425941b81babea83c2d94d367d53ddefcfabdb885e52f03cc656c5b"
+  },
+  {
+   "caminho": "inatel/ementas_ges_3_2.json",
+   "tipo": "ementas",
+   "bytes": 10971,
+   "sha256": "d42fd2f8a44320d2e170186bb8885df0a628cc774576dc61187c2e069a73640f"
+  },
+  {
+   "caminho": "inatel/ementas_get_12_1.json",
+   "tipo": "ementas",
+   "bytes": 11541,
+   "sha256": "8942eeb3479939753843b56684e9c2cdb65f44e8d35e60c105fa39b4eacf331b"
+  },
+  {
+   "caminho": "inatel/ementas_get_12_2.json",
+   "tipo": "ementas",
+   "bytes": 11541,
+   "sha256": "8942eeb3479939753843b56684e9c2cdb65f44e8d35e60c105fa39b4eacf331b"
+  },
+  {
+   "caminho": "inatel/ementas_get_9_1.json",
+   "tipo": "ementas",
+   "bytes": 12097,
+   "sha256": "8acc63a77f503a2cd03accce67f0a98af9c1295b0bc03371b8a21269d8d67f60"
+  },
+  {
+   "caminho": "inatel/ementas_get_9_2.json",
+   "tipo": "ementas",
+   "bytes": 12097,
+   "sha256": "9ccd865d9dd5738ea9e15d47dd4b0e29366c11b5632a71d82a432d0e9f776053"
+  },
+  {
+   "caminho": "inatel/fetin.json",
+   "tipo": "fetin",
+   "bytes": 3013,
+   "sha256": "3ce8a2644cb83a8eebc349760514d3b6a9226ea7c2c90ccb0ba9c6ec4117e275"
+  },
+  {
+   "caminho": "inatel/grade_gea_4_1.json",
+   "tipo": "grade",
+   "bytes": 14579,
+   "sha256": "018ff70247b7dcd21b0b90c418494b3f126f3c3c4bec920ea7600ecc1e92637c"
+  },
+  {
+   "caminho": "inatel/grade_gea_4_2.json",
+   "tipo": "grade",
+   "bytes": 14580,
+   "sha256": "11409dd941f3790a726b6dbe45156c11d0a14e38c5dee059f2cd50c71fc8ecfb"
+  },
+  {
+   "caminho": "inatel/grade_gea_5_1.json",
+   "tipo": "grade",
+   "bytes": 17432,
+   "sha256": "dd2c8689ea8788b1ddb75044a8bfd62013dd478301def493d291186e55628ae7"
+  },
+  {
+   "caminho": "inatel/grade_geb_6_2.json",
+   "tipo": "grade",
+   "bytes": 16480,
+   "sha256": "a674f74c284aa4defc644a09ef53a4d225994c7418ad0caad91a021599c7636b"
+  },
+  {
+   "caminho": "inatel/grade_geb_8_1.json",
+   "tipo": "grade",
+   "bytes": 19180,
+   "sha256": "c7280870539092c52e18c7dc27f695c85e636e22786ffec5561b0e6eee216848"
+  },
+  {
+   "caminho": "inatel/grade_geb_8_2.json",
+   "tipo": "grade",
+   "bytes": 19049,
+   "sha256": "ddf91e450538343809dbb5ab37f3858aa40f77c66f171d5d1ac7e080fc01c5bd"
+  },
+  {
+   "caminho": "inatel/grade_gec_7_1.json",
+   "tipo": "grade",
+   "bytes": 14362,
+   "sha256": "a11de90b4824e25c40e4f28b1a104924d8b626390b79e4855793a3885706d999"
+  },
+  {
+   "caminho": "inatel/grade_gec_7_2.json",
+   "tipo": "grade",
+   "bytes": 13869,
+   "sha256": "73897ea1c7acf287ead9b78679e0601fe36b3164202a3b051949f041c342efbb"
+  },
+  {
+   "caminho": "inatel/grade_gec_9_1.json",
+   "tipo": "grade",
+   "bytes": 15410,
+   "sha256": "be52bb16baab13a771d6944039fda93846d6e1b47d64a9a422c7b374d879edd9"
+  },
+  {
+   "caminho": "inatel/grade_gec_9_2.json",
+   "tipo": "grade",
+   "bytes": 15408,
+   "sha256": "6ac78033575bae263acd038804f7bb244115d6a4d097d37ffd7dbe96057f43a7"
+  },
+  {
+   "caminho": "inatel/grade_gel_1_1.json",
+   "tipo": "grade",
+   "bytes": 15444,
+   "sha256": "ba5e12d6bb27294caa5556ba4d8e88fbf2f4086cabb6c26a5acac1c56e4575d0"
+  },
+  {
+   "caminho": "inatel/grade_gel_1_2.json",
+   "tipo": "grade",
+   "bytes": 15443,
+   "sha256": "30cca9961792e761d2b4d23f07939038c975b4534a5f3f0135502fc21ace4321"
+  },
+  {
+   "caminho": "inatel/grade_gel_2_1.json",
+   "tipo": "grade",
+   "bytes": 17506,
+   "sha256": "4c341cda03526aad1c752981c30e564cd7f2f9c9a0105daa706423f786f90919"
+  },
+  {
+   "caminho": "inatel/grade_gel_2_2.json",
+   "tipo": "grade",
+   "bytes": 17505,
+   "sha256": "7356931459ea1005a860b92882cce873f4c91673974623bf891c487116419d64"
+  },
+  {
+   "caminho": "inatel/grade_gep_1_1.json",
+   "tipo": "grade",
+   "bytes": 13899,
+   "sha256": "1ec764c26aab914bef332afcfab27f3f1e9b31d40024bad55ca11e4e061984eb"
+  },
+  {
+   "caminho": "inatel/grade_gep_1_2.json",
+   "tipo": "grade",
+   "bytes": 13898,
+   "sha256": "44b5c6c8e8bac58029d3bd51b590747512727496d7fce32162fcb0190b4bb912"
+  },
+  {
+   "caminho": "inatel/grade_gep_3_1.json",
+   "tipo": "grade",
+   "bytes": 16415,
+   "sha256": "678acdc487bca2400468d2c4df35742235d88d372b4f0b65df7c4d8076ebae11"
+  },
+  {
+   "caminho": "inatel/grade_gep_3_2.json",
+   "tipo": "grade",
+   "bytes": 16551,
+   "sha256": "da34035ad977c9a86bbd299f70a10e297557c2e2af437bc6b1f5eb3eca113bea"
+  },
+  {
+   "caminho": "inatel/grade_ges_1_1.json",
+   "tipo": "grade",
+   "bytes": 13048,
+   "sha256": "392f817b52636d2cb8ba73d43a682a77a87d5e3d54756618dd8b1d2806dbb332"
+  },
+  {
+   "caminho": "inatel/grade_ges_1_2.json",
+   "tipo": "grade",
+   "bytes": 13047,
+   "sha256": "7db5f6bcc699322060e642726c8fdcdd2bd830e41a547950095cc5183afb3071"
+  },
+  {
+   "caminho": "inatel/grade_ges_3_1.json",
+   "tipo": "grade",
+   "bytes": 15287,
+   "sha256": "9a366b357f7c0481109fb35561eb9b1705e94d343899a0dfc420948a2502b2f8"
+  },
+  {
+   "caminho": "inatel/grade_ges_3_2.json",
+   "tipo": "grade",
+   "bytes": 11994,
+   "sha256": "7c51c36d58d6b844a404511ed1526ba5ecbbf06b3123788ebf6534a8810e7e0d"
+  },
+  {
+   "caminho": "inatel/grade_get_12_1.json",
+   "tipo": "grade",
+   "bytes": 18258,
+   "sha256": "f6299da243d8ea077280cdc984593830ca778141725e07c612c8598a9c23a0f5"
+  },
+  {
+   "caminho": "inatel/grade_get_12_2.json",
+   "tipo": "grade",
+   "bytes": 18257,
+   "sha256": "581c51e98e101d69fd24f43f8f02998a1a1ceb03a02ca739c745e7d747bb85db"
+  },
+  {
+   "caminho": "inatel/grade_get_9_1.json",
+   "tipo": "grade",
+   "bytes": 16270,
+   "sha256": "9ab21e48582f52af9171d70dd6ccea8363e1316c33a8cd90fbbc4d75a60f8f2c"
+  },
+  {
+   "caminho": "inatel/grade_get_9_2.json",
+   "tipo": "grade",
+   "bytes": 16268,
+   "sha256": "d29157b5ee1284c0a089546ad87418570b16442a2e50318fad246908fa3f4e26"
+  },
+  {
+   "caminho": "inatel/horarios_2026_2.json",
+   "tipo": "horarios",
+   "bytes": 153489,
+   "sha256": "908138d1e2d725f8f7013c8774f4c2651a17aa6da9c99ac148fe2f5af25cedec"
+  },
+  {
+   "caminho": "inatel/horarios_2027_1.json",
+   "tipo": "horarios",
+   "bytes": 154777,
+   "sha256": "64d06db9133ccea12dbb93ccb14613007493e0e00168b6a4ca4609692f97b112"
+  },
+  {
+   "caminho": "inatel/planos_de_ensino.json",
+   "tipo": "planos_de_ensino",
+   "bytes": 25954,
+   "sha256": "61d54c13aaf1e7775c939a3f5fee260fbd9a3e4c9ac5b4743e78038e6d3a0f68"
+  },
+  {
+   "caminho": "inatel/prazos.json",
+   "tipo": "prazos",
+   "bytes": 2542,
+   "sha256": "b670672dae89072cbb0f06c405dc3aa8e677a09758e54c277dae51701ca71e44"
+  },
+  {
+   "caminho": "inatel/pre_eletivas_2026.json",
+   "tipo": "pre_eletivas",
+   "bytes": 145847,
+   "sha256": "0bf7dc1ac79c1b8688df71a72baa4f0de78869acd5a38a6b6cbb8983a1a57598"
+  },
+  {
+   "caminho": "inatel/siglas.json",
+   "tipo": "siglas",
+   "bytes": 1629,
+   "sha256": "99d3759bc1f6ec10ee8a6e54cdbc46c728f2328caef5aec46e8fbb8383fcf8f7"
+  },
+  {
+   "caminho": "instituicoes.json",
+   "tipo": "instituicoes",
+   "bytes": 269,
+   "sha256": "847a4a7e91559d4a25489ef11d261db1d2f530501f7fd357183d8b3dcd322659"
+  },
+  {
+   "caminho": "unifei/calendario.json",
+   "tipo": "calendario",
+   "bytes": 2376,
+   "sha256": "6af42b6c8c8f1b05c803f8a82f939ef1cb0fd6b1643d97ef609823173357f034"
+  },
+  {
+   "caminho": "unifei/cursos.json",
+   "tipo": "cursos",
+   "bytes": 11978,
+   "sha256": "e0fc48685851f74eb49378adb74b4aa4fe86176efed8cd28c3b70df7943b4918"
+  },
+  {
+   "caminho": "unifei/ementas_adm_2020.json",
+   "tipo": "ementas",
+   "bytes": 16635,
+   "sha256": "e2c7b58a8afd1a15d0eac9b1b02fa8f479a87e4f58e26e028b1adef94d1f9d4e"
+  },
+  {
+   "caminho": "unifei/ementas_bli_2023.json",
+   "tipo": "ementas",
+   "bytes": 13422,
+   "sha256": "df73b87958e4afb8645403369aec43d3137c9ccae3367de667b6c64b90d0b45e"
+  },
+  {
+   "caminho": "unifei/ementas_cat_2023.json",
+   "tipo": "ementas",
+   "bytes": 14751,
+   "sha256": "e1f19569243183f6558a06f4653dda7c169ea66b439ae4e54201f8589d4d178f"
+  },
+  {
+   "caminho": "unifei/ementas_ccoi_2026.json",
+   "tipo": "ementas",
+   "bytes": 11350,
+   "sha256": "c97600627388924874fcf66a6d320d78a6aa6457cc0e6714949033334e57944e"
+  },
+  {
+   "caminho": "unifei/ementas_cda_2026.json",
+   "tipo": "ementas",
+   "bytes": 15718,
+   "sha256": "49aeed1550c7534126b68a3bd323fe37f165de0274e5bd9d94b6ad4edbe753a2"
+  },
+  {
+   "caminho": "unifei/ementas_civi_2027.json",
+   "tipo": "ementas",
+   "bytes": 16594,
+   "sha256": "6042fc48b1bf13b0febafaf6d7c2010966bb43d0d50da5511b6289957c56ff5b"
+  },
+  {
+   "caminho": "unifei/ementas_ctco_2022.json",
+   "tipo": "ementas",
+   "bytes": 10835,
+   "sha256": "761104746cbe60e6b1d4e451edece2d90a1f02bc7b4830103b546806218a8365"
+  },
+  {
+   "caminho": "unifei/ementas_dsg_2025.json",
+   "tipo": "ementas",
+   "bytes": 17662,
+   "sha256": "240ce4f781acb52e100b5ab49eab2d64ad283d3361e97e19da0c6c57911ba7b0"
+  },
+  {
+   "caminho": "unifei/ementas_eam_2023.json",
+   "tipo": "ementas",
+   "bytes": 26559,
+   "sha256": "b6c63c662294198cd9801b24034b0f644024d3b2a638025dc1541cc91c36e696"
+  },
+  {
+   "caminho": "unifei/ementas_eami_2023.json",
+   "tipo": "ementas",
+   "bytes": 37192,
+   "sha256": "473593e6826ce2304f31c8ac72319c3a662efe69e4acfc994db16c5c8c3e480a"
+  },
+  {
+   "caminho": "unifei/ementas_ebp_2023.json",
+   "tipo": "ementas",
+   "bytes": 18706,
+   "sha256": "ad57bff1159293120eca6dc43114ff0b093ee9c9770eddce66ad945e3b464b89"
+  },
+  {
+   "caminho": "unifei/ementas_eca_2022.json",
+   "tipo": "ementas",
+   "bytes": 18157,
+   "sha256": "5506956b95729a5ed2a3d9a8d91e06af0999f7d308cc1a23d3a43ca79c17f9eb"
+  },
+  {
+   "caminho": "unifei/ementas_ecai_2023.json",
+   "tipo": "ementas",
+   "bytes": 27288,
+   "sha256": "50a7c1165a990d84a3b153ce22fe491297a33b14f9a5be20e1cd56fdc85eccff"
+  },
+  {
+   "caminho": "unifei/ementas_eci_2023.json",
+   "tipo": "ementas",
+   "bytes": 24455,
+   "sha256": "027db97a62ae9d1e6c96437744a04600bc76534c8cb62341c18c00f411f3e048"
+  },
+  {
+   "caminho": "unifei/ementas_eco_2026.json",
+   "tipo": "ementas",
+   "bytes": 16682,
+   "sha256": "cb4f79aac7b5dc405eb3021a0995f74f418288c3159152beabd2a3dad207946b"
+  },
+  {
+   "caminho": "unifei/ementas_ecoi_2023.json",
+   "tipo": "ementas",
+   "bytes": 23475,
+   "sha256": "711554921ee75110d7c5b45a40955100b39a8237da4d83705043e4ef810ff528"
+  },
+  {
+   "caminho": "unifei/ementas_eel_2023.json",
+   "tipo": "ementas",
+   "bytes": 29404,
+   "sha256": "234ae6e24d7395c0ba9f6d032cdc4d040bbc03215e10aeb15da6ccba9c241026"
+  },
+  {
+   "caminho": "unifei/ementas_eeli_2023.json",
+   "tipo": "ementas",
+   "bytes": 24252,
+   "sha256": "09325fe4ec037cf68d2d38c2e2009a24ae07331df532aaedf83216e7fe4958aa"
+  },
+  {
+   "caminho": "unifei/ementas_een_2023.json",
+   "tipo": "ementas",
+   "bytes": 21090,
+   "sha256": "483d22924046970156e910c517614bf58aa242c8892fffafdae68eac3c31b80c"
+  },
+  {
+   "caminho": "unifei/ementas_ehd_2023.json",
+   "tipo": "ementas",
+   "bytes": 32142,
+   "sha256": "84771acb08b1039898e640eca749019a85ae98852545eac6646b62e91303d906"
+  },
+  {
+   "caminho": "unifei/ementas_elt_2026.json",
+   "tipo": "ementas",
+   "bytes": 16177,
+   "sha256": "e75b3a507de12d2e4ca8cf83012b1633fe2ea72904e07ab77f0378647f6f3481"
+  },
+  {
+   "caminho": "unifei/ementas_ema_2023.json",
+   "tipo": "ementas",
+   "bytes": 23546,
+   "sha256": "56b927866412650d6634b5bdbe5c15a93a7c8936d5365d7cfaffc68f47a535df"
+  },
+  {
+   "caminho": "unifei/ementas_emb_2023.json",
+   "tipo": "ementas",
+   "bytes": 18464,
+   "sha256": "df12ddd684734a15a6df83480d8d3e375ad58d0494777da16b7f78f8deeea529"
+  },
+  {
+   "caminho": "unifei/ementas_eme_2023.json",
+   "tipo": "ementas",
+   "bytes": 25873,
+   "sha256": "67865aea7d9aaa859c906ba8e36fc427ef4e54927018ec23307b50b1caa21fb9"
+  },
+  {
+   "caminho": "unifei/ementas_emei_2023.json",
+   "tipo": "ementas",
+   "bytes": 26076,
+   "sha256": "139ecb07b1879d59cc23aeb6a0b4e1da94833563f9b1746c0c985d3a4ca3eabf"
+  },
+  {
+   "caminho": "unifei/ementas_emt_2023.json",
+   "tipo": "ementas",
+   "bytes": 20549,
+   "sha256": "111bb4c5d21c14696da11be2faa115a3808c29635e52c7b5312977050e8e7fc7"
+  },
+  {
+   "caminho": "unifei/ementas_emti_2023.json",
+   "tipo": "ementas",
+   "bytes": 22076,
+   "sha256": "8e92c891dbcdffd26f065700a5d0fe39b5a00c202113b64db9100d533b161834"
+  },
+  {
+   "caminho": "unifei/ementas_epr_2027.json",
+   "tipo": "ementas",
+   "bytes": 28670,
+   "sha256": "5374a242243e19aa3c5a5386d584efb57f6b328e2d73d90f9d7c9458e1825f7b"
+  },
+  {
+   "caminho": "unifei/ementas_epri_2023.json",
+   "tipo": "ementas",
+   "bytes": 25919,
+   "sha256": "15c87e9c70f5447cd2a0aab963b1f233b48c3fe705767d7d6407e87d18695d50"
+  },
+  {
+   "caminho": "unifei/ementas_eqi_2023.json",
+   "tipo": "ementas",
+   "bytes": 15209,
+   "sha256": "411926a67be8e4084e57a5dbeefa91e7ea1cc3c8da9abee7929c15e83b5976f2"
+  },
+  {
+   "caminho": "unifei/ementas_ess_2023.json",
+   "tipo": "ementas",
+   "bytes": 14690,
+   "sha256": "e7c74322e5d6eff108d4a046a6ae5ab7fcd760a241fc02eb1d30e12de6c60492"
+  },
+  {
+   "caminho": "unifei/ementas_fba_2023.json",
+   "tipo": "ementas",
+   "bytes": 7163,
+   "sha256": "3cb8fbcd8a651aa7e855c961096184e7363a0134275a36b1110a01fc77d55fbd"
+  },
+  {
+   "caminho": "unifei/ementas_fli_2022.json",
+   "tipo": "ementas",
+   "bytes": 11592,
+   "sha256": "d69dc53183165ba1b14329abdd64df9b2d3b04063169772ff53dc0d22d5caf5b"
+  },
+  {
+   "caminho": "unifei/ementas_mat_2021.json",
+   "tipo": "ementas",
+   "bytes": 10400,
+   "sha256": "2e2e60d4ca50374556e12d0174e029b15963b0e724cc2579b4a202837511e41a"
+  },
+  {
+   "caminho": "unifei/ementas_mli_2023.json",
+   "tipo": "ementas",
+   "bytes": 13637,
+   "sha256": "942da14ba4f8b97ca6bb93dacd8df20b4dabe2980a91952a9b82107dd808ac0b"
+  },
+  {
+   "caminho": "unifei/ementas_mteci_2025.json",
+   "tipo": "ementas",
+   "bytes": 11434,
+   "sha256": "99c798a0c2af033306f74fc8a217387a669ccb89d224effdaff923cc6cc10a90"
+  },
+  {
+   "caminho": "unifei/ementas_qba_2023.json",
+   "tipo": "ementas",
+   "bytes": 9247,
+   "sha256": "8b97ce08f92a9c8397a75178152c2bf2021bef6ed1e94d8cebf54a684c1fba99"
+  },
+  {
+   "caminho": "unifei/ementas_qli_2023.json",
+   "tipo": "ementas",
+   "bytes": 12338,
+   "sha256": "02843dbc1524c17c61c25022375921c496ffffbdc5fea6379f4e92460053f13a"
+  },
+  {
+   "caminho": "unifei/ementas_sin_2022.json",
+   "tipo": "ementas",
+   "bytes": 12826,
+   "sha256": "457ae04db04f76bd9b3dcb9b7ede72fac5f7b154b3f5fd05b8eeae2e04fc7958"
+  },
+  {
+   "caminho": "unifei/fetin.json",
+   "tipo": "fetin",
+   "bytes": 87,
+   "sha256": "bfc9893572fc07d8d8b85aa1c0f785ace5b259e4aa0d05e233e79aaeaa6abf27"
+  },
+  {
+   "caminho": "unifei/grade_adm_2020.json",
+   "tipo": "grade",
+   "bytes": 11035,
+   "sha256": "4bb56ce39fc8bf8d7c62cae5c20864d91d8dd23a52c973cf2ca57174fe25cb98"
+  },
+  {
+   "caminho": "unifei/grade_bli_2023.json",
+   "tipo": "grade",
+   "bytes": 10282,
+   "sha256": "7ee3da1e1e8b45b166da03d2c71b83daa8e2665ec434716f7e6f2e1d1cfcefb3"
+  },
+  {
+   "caminho": "unifei/grade_cat_2023.json",
+   "tipo": "grade",
+   "bytes": 10464,
+   "sha256": "2a60f170fb15a2fff1c4b64dea3a5ebee392fa675f8f2359157f1847312efb09"
+  },
+  {
+   "caminho": "unifei/grade_ccoi_2026.json",
+   "tipo": "grade",
+   "bytes": 7552,
+   "sha256": "d801786036d84379e5c7301566f582d88294aeb23a3f7310dc0b6f37572e1b42"
+  },
+  {
+   "caminho": "unifei/grade_cda_2026.json",
+   "tipo": "grade",
+   "bytes": 5694,
+   "sha256": "e11ac0c0f160d6349955a88054299647b6ad55e1303cfa5b42cfff4f583fdf59"
+  },
+  {
+   "caminho": "unifei/grade_civi_2027.json",
+   "tipo": "grade",
+   "bytes": 13693,
+   "sha256": "a6e043c8b6dbade67d64ced7dfd3c78072da697a58e2f08ce333c6c8e190da8a"
+  },
+  {
+   "caminho": "unifei/grade_ctco_2022.json",
+   "tipo": "grade",
+   "bytes": 9236,
+   "sha256": "0fadeeb5244d91a971032a9c5de1413c2e98953a95a91524ee23f601ae2735b9"
+  },
+  {
+   "caminho": "unifei/grade_dsg_2025.json",
+   "tipo": "grade",
+   "bytes": 9178,
+   "sha256": "8abb1d2469fef7c7203f444a1c2b5af7035176680e4d9f7706a9edfcf5ea3173"
+  },
+  {
+   "caminho": "unifei/grade_eam_2023.json",
+   "tipo": "grade",
+   "bytes": 18181,
+   "sha256": "4811345f9570e1f8e3ef045353b12c73211c5a0bae81ad7028a68e5ca321479b"
+  },
+  {
+   "caminho": "unifei/grade_eami_2023.json",
+   "tipo": "grade",
+   "bytes": 25182,
+   "sha256": "051650cb181567d1f7db6a0de1fb7db4b3fab119b444a1772c5a5270032f5d33"
+  },
+  {
+   "caminho": "unifei/grade_ebp_2023.json",
+   "tipo": "grade",
+   "bytes": 15907,
+   "sha256": "5037893a4dd73bd0829778f2fe78b5cb6ecdb776432b3b01241fb4449f8aa2f9"
+  },
+  {
+   "caminho": "unifei/grade_eca_2022.json",
+   "tipo": "grade",
+   "bytes": 16974,
+   "sha256": "cdc13e1c3f0a018aeeb9661285c915bf11097defebc885e69da989b96ab82f8b"
+  },
+  {
+   "caminho": "unifei/grade_ecai_2023.json",
+   "tipo": "grade",
+   "bytes": 22517,
+   "sha256": "65f0af117b374a4498c6130f3a8c4dfa832b939d7661703e11f09905465e7f9a"
+  },
+  {
+   "caminho": "unifei/grade_eci_2023.json",
+   "tipo": "grade",
+   "bytes": 16334,
+   "sha256": "ee154e1c77f1de3910a0d0ecee4be0894cb849f4a7c97fd4b1f982efcbe2bd01"
+  },
+  {
+   "caminho": "unifei/grade_eco_2026.json",
+   "tipo": "grade",
+   "bytes": 17472,
+   "sha256": "8a6df399d4ff715cad459aabac905c61daedf86e78eb8c5389f2974faed1ba43"
+  },
+  {
+   "caminho": "unifei/grade_ecoi_2023.json",
+   "tipo": "grade",
+   "bytes": 19154,
+   "sha256": "30b52f764e376b07e7ddf238bb6a472d6bbba588e0422aedffc40114acece527"
+  },
+  {
+   "caminho": "unifei/grade_eel_2023.json",
+   "tipo": "grade",
+   "bytes": 20925,
+   "sha256": "d37b245ad261a786b5c24ae39c985c00d1c93fe3ba59a3e11d29bf7ee54b4e8b"
+  },
+  {
+   "caminho": "unifei/grade_eeli_2023.json",
+   "tipo": "grade",
+   "bytes": 21223,
+   "sha256": "7af6b5c3c56759c3fb33d09d7c1064e2b9b23641ca917cee637934c9c876701c"
+  },
+  {
+   "caminho": "unifei/grade_een_2023.json",
+   "tipo": "grade",
+   "bytes": 16077,
+   "sha256": "d634fa9311f1f27e225af8314aa006e2e64423df1e8ff7dedbe1367c7bb1b5a0"
+  },
+  {
+   "caminho": "unifei/grade_ehd_2023.json",
+   "tipo": "grade",
+   "bytes": 19519,
+   "sha256": "1bfb04224c4ef408c634dccf9359b178804d712609ad3c5c13c71f7bf04b9e1b"
+  },
+  {
+   "caminho": "unifei/grade_elt_2026.json",
+   "tipo": "grade",
+   "bytes": 16644,
+   "sha256": "b52bc3df4b9275bc35c1fb306919139ec499982bab10d31e0ab09b41ac47d4c2"
+  },
+  {
+   "caminho": "unifei/grade_ema_2023.json",
+   "tipo": "grade",
+   "bytes": 23180,
+   "sha256": "5c4f3ffdc25da0068cc6760369147625ea799f6c5217b2bc731d11e656de3898"
+  },
+  {
+   "caminho": "unifei/grade_emb_2023.json",
+   "tipo": "grade",
+   "bytes": 16497,
+   "sha256": "9afa056ac2b14d28c902bc1b918a6c22cc4561838aec1022ab925df1297199ef"
+  },
+  {
+   "caminho": "unifei/grade_eme_2023.json",
+   "tipo": "grade",
+   "bytes": 24032,
+   "sha256": "0049810c6bd414249b2f2022259ecb09fc334ff4b08679db3844499fa5830034"
+  },
+  {
+   "caminho": "unifei/grade_emei_2023.json",
+   "tipo": "grade",
+   "bytes": 23455,
+   "sha256": "ff60394e661cdbac85fb0d6c7e362f6770ef00838ec86fd8bb02f766d6dc0a05"
+  },
+  {
+   "caminho": "unifei/grade_emt_2023.json",
+   "tipo": "grade",
+   "bytes": 20283,
+   "sha256": "cd6d80b29c63b32dfe9ef24bb8ec66a34178f0c0cba07957bf3bc60cf795c38e"
+  },
+  {
+   "caminho": "unifei/grade_emti_2023.json",
+   "tipo": "grade",
+   "bytes": 17731,
+   "sha256": "e615e1154c22a48dac058efe780bc014355ced14420aa9756875f78ca8b6d497"
+  },
+  {
+   "caminho": "unifei/grade_epr_2027.json",
+   "tipo": "grade",
+   "bytes": 18256,
+   "sha256": "863894b38d7f9b0db6c12e4561a23ac0e03c164bd4006d6308e8e6d94af3e5af"
+  },
+  {
+   "caminho": "unifei/grade_epri_2023.json",
+   "tipo": "grade",
+   "bytes": 17059,
+   "sha256": "0a15fe4b2745bf1bc70efb4d368107cf6559f3e920caba3a9938bfea1e749876"
+  },
+  {
+   "caminho": "unifei/grade_eqi_2023.json",
+   "tipo": "grade",
+   "bytes": 15833,
+   "sha256": "2740e19c99b7018cd739bdcd8042999f536cdc98472bf438bcc1c8eb2bfbcea4"
+  },
+  {
+   "caminho": "unifei/grade_ess_2023.json",
+   "tipo": "grade",
+   "bytes": 14052,
+   "sha256": "f9a86deeec4550f9b80006ce4984c5ba500a93fedc0964e88f6fd457248c2b7e"
+  },
+  {
+   "caminho": "unifei/grade_fba_2023.json",
+   "tipo": "grade",
+   "bytes": 7445,
+   "sha256": "650c5a6ab3d01866f0f51ee8c411ee9c5cd7a75cf69ee8b10e079b5094b903df"
+  },
+  {
+   "caminho": "unifei/grade_fli_2022.json",
+   "tipo": "grade",
+   "bytes": 9491,
+   "sha256": "e676f6701861cfa299ae1aa654cae04729ab464450ccbfc5205b6be370dbc515"
+  },
+  {
+   "caminho": "unifei/grade_mat_2021.json",
+   "tipo": "grade",
+   "bytes": 9109,
+   "sha256": "5a61b844bb23992c67a612f911b43f1bbd2bce6f0b0f127a3a520e1a68ee6802"
+  },
+  {
+   "caminho": "unifei/grade_mli_2023.json",
+   "tipo": "grade",
+   "bytes": 10711,
+   "sha256": "272a04f49a68bf53afd62ebb8b749c0264b404b099989d503a65e8223c84dd27"
+  },
+  {
+   "caminho": "unifei/grade_mteci_2025.json",
+   "tipo": "grade",
+   "bytes": 9031,
+   "sha256": "e70ab3276660cd67d07b77e87560684661881ff00b17018e7d02a568b9195578"
+  },
+  {
+   "caminho": "unifei/grade_qba_2023.json",
+   "tipo": "grade",
+   "bytes": 9291,
+   "sha256": "74539ba92d3eeb4222809e45dc37f21b9cfd011ec9cfb8931c3e0a68461344ec"
+  },
+  {
+   "caminho": "unifei/grade_qli_2023.json",
+   "tipo": "grade",
+   "bytes": 11742,
+   "sha256": "2529bd1eb29835368a5342c497899153d66c85fe570a132328ef426c2ae8199a"
+  },
+  {
+   "caminho": "unifei/grade_sin_2022.json",
+   "tipo": "grade",
+   "bytes": 9319,
+   "sha256": "6b1c0bf5fe3a7b4a38282977ed97c78d1edbd4935b997451433fdb2847a8e7e7"
+  },
+  {
+   "caminho": "unifei/grade_sin_2026.json",
+   "tipo": "grade",
+   "bytes": 10773,
+   "sha256": "b671d9727f2b1ff39ce1bd110058ee7bb6c385d4c195b7f001ce69f455bc44bd"
+  },
+  {
+   "caminho": "unifei/planos_de_ensino.json",
+   "tipo": "planos_de_ensino",
+   "bytes": 19,
+   "sha256": "5eff31f467a94e00cab3674287b7b7d9696fd16590f14357df51c5980a75cfff"
+  },
+  {
+   "caminho": "unifei/prazos.json",
+   "tipo": "prazos",
+   "bytes": 2059,
+   "sha256": "238e57b9c12b73538c754326a5fbf077ffd7d4881af7ed1e62852f5b3b3eb71b"
+  },
+  {
+   "caminho": "unifei/siglas.json",
+   "tipo": "siglas",
+   "bytes": 120,
+   "sha256": "1ba531760d031ae44bed3757688ec0def50165bc1c804cd1e3004da62dc7af0c"
+  },
+  {
+   "caminho": "unifei/turmas_2027_1.json",
+   "tipo": "outro",
+   "bytes": 150964,
+   "sha256": "baa5a081d1ede72bc98a16b4179a0aa3a0812a501971268b3d2290e3c01db66a"
+  }
+ ]
+}

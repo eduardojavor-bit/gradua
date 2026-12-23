@@ -1,0 +1,1489 @@
+{
+ "curso": "Engenharia Ambiental (Itabira)",
+ "versao": "EAMI 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0732023 (ENGENHARIA AMBIENTAL - Itabira - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 192 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 324 h-a, o que falta para a carga mínima de 4184 h-a (96 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 45 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EAMI2390",
+   "nome": "Extensão I: Transformações Socioambientais e Culturais de Caráter Extensionista",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "EAMI31",
+   "nome": "Introdução à Engenharia Ambiental",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI32P",
+   "nome": "Biologia (Prática)",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EAMI32T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI32T",
+   "nome": "Biologia Teórica",
+   "creditos": 32,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EAMI32P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2270",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMTI2270",
+   "nome": "Quimica Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI01",
+   "nome": "Ciência Tecnologia e Sociedade",
+   "creditos": 16,
+   "periodo": 1,
+   "teorica": 16,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI33P",
+   "nome": "Ecologia Prática",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EAMI33T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI33T",
+   "nome": "Ecologia",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EAMI33P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMEI2203",
+   "nome": "Desenho Auxiliado por Computador",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2203",
+   "nome": "Língua Inglesa",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2230P",
+   "nome": "Legislação Ambiental Aplicada (Prática)",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI2230T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI2230T",
+   "nome": "Legislação Ambiental Aplicada",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI2230P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2300",
+   "nome": "Inova Engenharia I: Tecnologia Social e Negócios de Impacto",
+   "creditos": 32,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI231P",
+   "nome": "Microbiologia Ambiental (Prática)",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI231T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI231T",
+   "nome": "Microbiologia Ambiental",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI231P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI35P",
+   "nome": "Geologia e Pedologia Prática",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI35T",
+   "nome": "Geologia e Pedologia Teórica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI35P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI36P",
+   "nome": "Fundamentos de Química Ambiental I (Prática)",
+   "creditos": 16,
+   "periodo": 3,
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI36T",
+   "nome": "Fundamentos de Química Ambiental I (Teórica)",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EAMI36P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI06",
+   "nome": "Mecânica Estática",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2391",
+   "nome": "Extensão 2: Incubadora de Negócios de Impacto: Desenho do Modelo Conceitual e de Gestão",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "EAMI37P",
+   "nome": "Geomática Prática",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2203",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI37T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EAMI37T",
+   "nome": "Geomática",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI2203",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI37P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI39P",
+   "nome": "Manejo e Conservação do Solo Prática",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EAMI39T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EAMI39T",
+   "nome": "Manejo e Conservação do Solo",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EAMI39P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI40P",
+   "nome": "Fundamentos de Química Ambiental II Experimental",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EAMI40T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI40T",
+   "nome": "Fundamentos de Química Ambiental II",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EAMI40P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI07",
+   "nome": "Fenômenos de Transporte",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2302",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI08",
+   "nome": "Laboratório de Fenômenos de Transporte",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "MATI2308",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI09P",
+   "nome": "Geoprocessamento Prática",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EAMI37T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI37P",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EAMI09T",
+   "nome": "Geoprocessamento",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EAMI37T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI09P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI10P",
+   "nome": "Hidráulica Prática",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI10T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI10T",
+   "nome": "Hidráulica",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI10P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2301",
+   "nome": "Inova Engenharia II: Trilha de Apoio ao Empreendedor (Sensibilização e Ideação)",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI41",
+   "nome": "Energias Não Renováveis",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI42P",
+   "nome": "Gestão e Gerenciamento de Resíduos Sólidos Prática",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EAMI42T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI42T",
+   "nome": "Gestão e Gerenciamento de Resíduos Sólidos",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EAMI42P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI04",
+   "nome": "Eletricidade Aplicada I",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI18P",
+   "nome": "Avaliação de Impactos Ambientais Prática",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI18T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI18T",
+   "nome": "Avaliação de Impactos Ambientais",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI18P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI232P",
+   "nome": "Energia de Biomassa (Prática)",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI232T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI232T",
+   "nome": "Energia de Biomassa",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI232P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2343P",
+   "nome": "Mecânica dos Solos Prática",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI2343T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI2343T",
+   "nome": "Mecânica dos Solos Teórica",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI2343P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI38P",
+   "nome": "Fundamentos de Meteorologia Prática",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI38T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI38T",
+   "nome": "Fundamentos de Meteorologia",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI38P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI44P",
+   "nome": "Limnologia Prática",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI44T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI44T",
+   "nome": "Limnologia",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI44P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI45P",
+   "nome": "Energia Solar Prática",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI45T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI45T",
+   "nome": "Energia Solar",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EAMI45P",
+     "tipo": "CO"
+    },
+    {
+     "sigla": "EAMI38T",
+     "tipo": "CO"
+    },
+    {
+     "sigla": "EAMI38P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIB002",
+   "nome": "Introdução à Economia",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2313P",
+   "nome": "Hidrologia Prática",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI2313T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EAMI2313T",
+   "nome": "Hidrologia Teórica",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI2313P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2349P",
+   "nome": "Recuperação de Áreas Degradadas Prática",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI33T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI33P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI39T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI39P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EAMI2349T",
+   "nome": "Recuperação de Áreas Degradadas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI33T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI33P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI39T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI39P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI47",
+   "nome": "Geotecnia Ambiental",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI2343T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2343P",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI48P",
+   "nome": "Sistemas de Tratamento de Águas Residuárias Prática",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI48T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI48T",
+   "nome": "Sistemas de Tratamento de Águas Residuárias",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI48P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI50P",
+   "nome": "Energia Eólica Prática",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI50T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI50T",
+   "nome": "Energia Eólica",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EAMI50P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESSI2203",
+   "nome": "Princípios de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI21P",
+   "nome": "Efluentes Gasosos Prática",
+   "creditos": 16,
+   "periodo": 8,
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI21T",
+   "nome": "Efluentes Gasosos",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI233",
+   "nome": "Geração de Energia Hidráulica e Transmissão de Energia",
+   "creditos": 64,
+   "periodo": 8,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2392",
+   "nome": "Extensão 3: Projeto Integrador Extensionista",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 0,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "EAMI51P",
+   "nome": "Gestão Ambiental Prática",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI2230T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2230P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI51T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI51T",
+   "nome": "Gestão Ambiental",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI2230T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2230P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI18P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI51P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI52P",
+   "nome": "Hidrogeologia Prática",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI35T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI35P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI52T",
+   "nome": "Hidrogeologia",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI35T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI35P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI54P",
+   "nome": "Sistemas de Tratamento de Água Prática",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI54T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAMI54T",
+   "nome": "Sistemas de Tratamento de Água",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EAMI54P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI02",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI2356P",
+   "nome": "Manejo de Bacias Hidrográficas Prática",
+   "creditos": 48,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EAMI2349T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2313T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2313P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI09T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI09P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI38T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI38P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2356T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EAMI2356T",
+   "nome": "Manejo de Bacias Hidrográficas",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EAMI2349T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2313T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2313P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI09T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI09P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI38T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI38P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2356P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAMI55P",
+   "nome": "Engenharia Ambiental Aplicada à Mineração Prática",
+   "creditos": 16,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EAMI35T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI35P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2343T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2343P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI47",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI55T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAMI55T",
+   "nome": "Engenharia Ambiental Aplicada à Mineração",
+   "creditos": 48,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EAMI35T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI35P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2343T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2343P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI47",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI52P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EAMI2349P",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1EAMI2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 16,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTEAMI2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EAMI20231",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 24,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "OPT3",
+   "nome": "Optativa 3",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 324,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 45,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

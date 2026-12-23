@@ -1,0 +1,522 @@
+{
+ "curso": "Física Licenciatura",
+ "versao": "FLI 2022",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0142022 (FÍSICA LICENCIATURA - Itajubá - LICENCIATURA - Presencial - N), em vigor desde 2022.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 14 semestres (médio 8). Optativas: 144 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 322 h-a, o que falta para a carga mínima de 3857 h-a (96 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 40 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 14,
+ "disciplinas": [
+  {
+   "sigla": "AST001",
+   "nome": "Conceitos de Astronomia",
+   "creditos": 96,
+   "periodo": 1
+  },
+  {
+   "sigla": "FIS004",
+   "nome": "Introdução à Física Experimental",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS091",
+   "nome": "Fundamentos de Física",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS121",
+   "nome": "Introdução ao Ensino de Física",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS092",
+   "nome": "Mecânica",
+   "creditos": 160,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS004",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 96,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS122",
+   "nome": "Laboratório Remoto de Física",
+   "creditos": 64,
+   "periodo": 2
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU962",
+   "nome": "Filosofia da Educação",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS093",
+   "nome": "Fluidos e Termodinâmica",
+   "creditos": 96,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "FIS123",
+   "nome": "Concepções e Problemas no Ensino de Física",
+   "creditos": 64,
+   "periodo": 3
+  },
+  {
+   "sigla": "LET007",
+   "nome": "LIBRAS - Língua Brasileira de Sinais",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS083",
+   "nome": "Tecnologias Educacionais",
+   "creditos": 64,
+   "periodo": 4
+  },
+  {
+   "sigla": "FIS094",
+   "nome": "Eletromagnetismo",
+   "creditos": 96,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "FIS124",
+   "nome": "Práticas Pedagógicas Interdisciplinares",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FIS091",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "QUI016",
+   "nome": "Química Geral",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI113",
+   "nome": "Química Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EDU006",
+   "nome": "Psicologia da Educação",
+   "creditos": 96,
+   "periodo": 5,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU968",
+   "nome": "Diversidade e Inclusão I",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS095",
+   "nome": "Ondulatória",
+   "creditos": 96,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FIS093",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "FIS125",
+   "nome": "Materiais Didáticos de Física",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "FIS381",
+   "nome": "Estágio Supervisionado I",
+   "creditos": 128,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "EDU662",
+   "nome": "Didática",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU961",
+   "nome": "Estrutura e Funcionamento do Ensino",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EDU969",
+   "nome": "Diversidade e Inclusão II",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EDU968",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS096",
+   "nome": "Ondas Eletromagnéticas e Relatividade",
+   "creditos": 96,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FIS094",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 32
+  },
+  {
+   "sigla": "FIS126",
+   "nome": "Projetos de Ensino de Física e Teorias de Aprendizagem",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "FIS481",
+   "nome": "Estágio Supervisionado II",
+   "creditos": 128,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "FIS005",
+   "nome": "Introdução à Pesquisa em Ensino de Ciências",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "FIS006",
+   "nome": "Laboratório de Física Moderna",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FIS097",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS097",
+   "nome": "Física Moderna I",
+   "creditos": 96,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FIS096",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS127",
+   "nome": "Questões Sociais e Ambientais e Ensino de Física",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FIS092",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 32
+  },
+  {
+   "sigla": "FIS129",
+   "nome": "Projetos Temáticos I",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FIS126",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "FIS781",
+   "nome": "Estágio Supervisionado III",
+   "creditos": 128,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "FIS381",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "TCC1-FLI-93HA",
+   "nome": "Trabalho de Conclusão de Curso 1 - Fli",
+   "creditos": 93,
+   "periodo": 7
+  },
+  {
+   "sigla": "FIS098",
+   "nome": "Física Moderna II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "FIS096",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS128",
+   "nome": "Física Moderna e Contemporânea no Ensino Médio",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "FIS097",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "FIS130",
+   "nome": "Projetos Temáticos II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "FIS129",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0,
+   "extensao": 32
+  },
+  {
+   "sigla": "FIS881",
+   "nome": "Estágio Supervisionado IV",
+   "creditos": 128,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "FIS481",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 128
+  },
+  {
+   "sigla": "FIS964",
+   "nome": "História da Física",
+   "creditos": 96,
+   "periodo": 8,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC2-FLI-138HA",
+   "nome": "Trabalho de Conclusão de Curso 2 - Fli",
+   "creditos": 138,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 3",
+   "creditos": 16,
+   "periodo": 6
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 322,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 40,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "curso": "Engenharia de Bioprocessos",
+ "versao": "EBP 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1132023 (ENGENHARIA DE BIOPROCESSOS - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 96 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 420 h-a, o que falta para a carga mínima de 4040 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 69 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "ADM51H",
+   "nome": "Ciências, Tecnologia e Organizações",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "CCO016",
+   "nome": "Fundamentos de Programação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP101",
+   "nome": "Introdução à Engenharia de Bioprocessos",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP102",
+   "nome": "Fundamentos de Biologia Celular",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI016",
+   "nome": "Química Geral",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI113",
+   "nome": "Química Experimental",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "DES005",
+   "nome": "Desenho Técnico Básico",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI021",
+   "nome": "Química Bio-Orgânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "DES006",
+   "nome": "Desenho Técnico Auxiliado por Computador",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "DES005",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "EBP103",
+   "nome": "Bioquímica I",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EBP101",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI021",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP104",
+   "nome": "Princípios e Cálculos Elementares da Engenharia de Bioprocessos",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EBP101",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EEB100",
+   "nome": "Eletricidade Básica I",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME311",
+   "nome": "Mecânica dos Sólidos",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "BLI027",
+   "nome": "Biologia Molecular",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EBP103",
+     "tipo": "PRE2"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EBP105",
+   "nome": "Bioquímica II",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EBP103",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP106",
+   "nome": "Bioquímica Experimental",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EBP103",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EQI105",
+   "nome": "Termodinâmica para Engenharia Química I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EBP104",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00E",
+   "nome": "Equações Diferenciais B",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT013",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI105",
+   "nome": "Química Analítica",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI115",
+   "nome": "Química Analítica Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "QUI016",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI105",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EBP107",
+   "nome": "Microbiologia Geral",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EBP105",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP108",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP108",
+   "nome": "Microbiologia Geral Experimental",
+   "creditos": 32,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EBP105",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP107",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EBP109",
+   "nome": "Atividade da Água em Bioprocessos",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EBP101",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "QUI105",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP110",
+   "nome": "Bioinformática",
+   "creditos": 80,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EBP101",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "CCO016",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "BLI027",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 48
+  },
+  {
+   "sigla": "EQI004",
+   "nome": "Fenômenos de Transporte I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP104",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00E",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI107",
+   "nome": "Termodinâmica para Engenharia Química II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EQI105",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 5
+  },
+  {
+   "sigla": "IRN001",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 5
+  },
+  {
+   "sigla": "EBP111",
+   "nome": "Biosegurança e Bioética",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EBP107",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP112",
+   "nome": "Cinética Química e Projeto de Reatores para Bioprocessos",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EBP104",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP113",
+   "nome": "Cultura de Células",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EBP107",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP114",
+   "nome": "Engenharia Genética",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EBP110",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP7006",
+   "nome": "Higiene e Segurança do Trabalho",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI013",
+   "nome": "Fenômenos de Transporte II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI110",
+   "nome": "Materiais para Industria Química",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EBP101",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI113",
+   "nome": "Operações Unitárias da Indústria Química I",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP115",
+   "nome": "Separação e Purificação de Biomoléculas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EBP103",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI113",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP116",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP116",
+   "nome": "Separação e Purificação de Biomoléculas Experimental",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EBP103",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI113",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP115",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EBP117",
+   "nome": "Laboratório de Engenharia de Bioprocessos I",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EBP118",
+   "nome": "Tecnologia Enzimática",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EBP107",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP119",
+   "nome": "Engenharia Bioquímica",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EBP107",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP112",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI022",
+   "nome": "Fenômenos de Transporte III",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI013",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI115",
+   "nome": "Operações Unitárias da Indústria Química II",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EQI013",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG20",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP120",
+   "nome": "Modelagem e Simulação de Bioprocessos",
+   "creditos": 80,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 16
+  },
+  {
+   "sigla": "EBP121",
+   "nome": "Laboratório de Engenharia de Bioprocessos II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EBP117",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EQI022",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 64
+  },
+  {
+   "sigla": "EBP122",
+   "nome": "Microbiologia Industrial",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP123",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP123",
+   "nome": "Microbiologia Industrial Experimental",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EBP122",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EBP124",
+   "nome": "Tratamento de Resíduos",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI004",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI054",
+   "nome": "Instalações na Indústria Química",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI115",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EQI118",
+   "nome": "Operações Unitárias da Indústria Química III",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EQI022",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP125",
+   "nome": "Instrumentação e Controle de Bioprocessos",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EBP120",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EBP126",
+   "nome": "Projetos em Bioprocessos",
+   "creditos": 48,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EBP119",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1EBP2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 51,
+   "periodo": 9
+  },
+  {
+   "sigla": "ESTEBP2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EBP2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 77,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "TCC1EBP2023",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 2",
+   "creditos": 32,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 420,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 69,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

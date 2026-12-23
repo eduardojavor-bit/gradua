@@ -1,0 +1,103 @@
+{
+  "fontes": [
+    "Horários oficiais de aula do 2º semestre de 2026 (28 PDFs em inatel.br/estudante/documentos/cursos), lidos em 2026-11-10",
+    "I-26: \"Local : I-26\" no horário dos professores do mesmo semestre"
+  ],
+  "turmasTeoricas": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "turmasPraticas": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6",
+    "L7",
+    "L8",
+    "L9",
+    "L10"
+  ],
+  "locais": [
+    {
+      "nome": "Prédio I",
+      "locais": [
+        "I-2",
+        "I-3",
+        "I-4",
+        "I-5",
+        "I-6",
+        "I-7",
+        "I-8",
+        "I-9",
+        "I-10",
+        "I-11",
+        "I-12",
+        "I-13",
+        "I-14",
+        "I-15",
+        "I-16",
+        "I-17",
+        "I-18",
+        "I-19",
+        "I-20",
+        "I-22",
+        "I-23",
+        "I-24",
+        "I-25",
+        "I-26",
+        "I-29"
+      ]
+    },
+    {
+      "nome": "Prédio II",
+      "locais": [
+        "II-1",
+        "II-2",
+        "II-3",
+        "II-4",
+        "II-5"
+      ]
+    },
+    {
+      "nome": "Prédio III",
+      "locais": [
+        "III-1",
+        "III-2",
+        "III-3",
+        "III-4",
+        "III-5",
+        "III-6",
+        "III-7"
+      ]
+    },
+    {
+      "nome": "Prédio IV",
+      "locais": [
+        "IV-00",
+        "IV-12",
+        "IV-14",
+        "IV-16"
+      ]
+    },
+    {
+      "nome": "Prédio VI",
+      "locais": [
+        "1.1 (Prédio VI)",
+        "1.2 (Prédio VI)",
+        "1.3 (Prédio VI)",
+        "1.4 (Prédio VI)"
+      ]
+    },
+    {
+      "nome": "A distância",
+      "locais": [
+        "Teams"
+      ]
+    }
+  ]
+}

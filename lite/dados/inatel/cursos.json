@@ -1,0 +1,283 @@
+{
+  "fontes": [
+    "Currículo Escolar Digital, grade curricular, ementário e PPC de cada curso (inatel.br/estudante/documentos/cursos); GES 3.2 e GEC 7.1 pelo Portal do Aluno"
+  ],
+  "cursos": [
+    {
+      "id": "GEB-8.1",
+      "sigla": "GEB",
+      "nome": "Engenharia Biomédica",
+      "versao": "8.1",
+      "turno": "Integral",
+      "grade": "grade_geb_8_1.json",
+      "estado": "estado_geb_8_1.json",
+      "ementas": "ementas_geb_8_1.json"
+    },
+    {
+      "id": "GEB-8.2",
+      "sigla": "GEB",
+      "nome": "Engenharia Biomédica",
+      "versao": "8.2",
+      "turno": "Noturno",
+      "grade": "grade_geb_8_2.json",
+      "estado": "estado_geb_8_2.json",
+      "ementas": "ementas_geb_8_2.json"
+    },
+    {
+      "id": "GEB-6.2",
+      "sigla": "GEB",
+      "nome": "Engenharia Biomédica",
+      "versao": "6.2",
+      "turno": "Noturno",
+      "grade": "grade_geb_6_2.json",
+      "estado": "estado_geb_6_2.json",
+      "ementas": "ementas_geb_6_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEC-9.1",
+      "sigla": "GEC",
+      "nome": "Engenharia de Computação",
+      "versao": "9.1",
+      "turno": "Integral",
+      "grade": "grade_gec_9_1.json",
+      "estado": "estado_gec_9_1.json",
+      "ementas": "ementas_gec_9_1.json"
+    },
+    {
+      "id": "GEC-9.2",
+      "sigla": "GEC",
+      "nome": "Engenharia de Computação",
+      "versao": "9.2",
+      "turno": "Noturno",
+      "grade": "grade_gec_9_2.json",
+      "estado": "estado_gec_9_2.json",
+      "ementas": "ementas_gec_9_2.json"
+    },
+    {
+      "id": "GEC-7.1",
+      "sigla": "GEC",
+      "nome": "Engenharia de Computação",
+      "versao": "7.1",
+      "turno": "Integral",
+      "grade": "grade_gec_7_1.json",
+      "estado": "estado_gec.json",
+      "ementas": "ementas_gec_7_1.json"
+    },
+    {
+      "id": "GEC-7.2",
+      "sigla": "GEC",
+      "nome": "Engenharia de Computação",
+      "versao": "7.2",
+      "turno": "Noturno",
+      "grade": "grade_gec_7_2.json",
+      "estado": "estado_gec_7_2.json",
+      "ementas": "ementas_gec_7_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEA-5.1",
+      "sigla": "GEA",
+      "nome": "Engenharia de Controle e Automação",
+      "versao": "5.1",
+      "turno": "Integral",
+      "grade": "grade_gea_5_1.json",
+      "estado": "estado_gea_5_1.json",
+      "ementas": "ementas_gea_5_1.json"
+    },
+    {
+      "id": "GEA-4.1",
+      "sigla": "GEA",
+      "nome": "Engenharia de Controle e Automação",
+      "versao": "4.1",
+      "turno": "Integral",
+      "grade": "grade_gea_4_1.json",
+      "estado": "estado_gea_4_1.json",
+      "ementas": "ementas_gea_4_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEA-4.2",
+      "sigla": "GEA",
+      "nome": "Engenharia de Controle e Automação",
+      "versao": "4.2",
+      "turno": "Noturno",
+      "grade": "grade_gea_4_2.json",
+      "estado": "estado_gea_4_2.json",
+      "ementas": "ementas_gea_4_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEL-2.1",
+      "sigla": "GEL",
+      "nome": "Engenharia Elétrica",
+      "versao": "2.1",
+      "turno": "Integral",
+      "grade": "grade_gel_2_1.json",
+      "estado": "estado_gel_2_1.json",
+      "ementas": "ementas_gel_2_1.json"
+    },
+    {
+      "id": "GEL-2.2",
+      "sigla": "GEL",
+      "nome": "Engenharia Elétrica",
+      "versao": "2.2",
+      "turno": "Noturno",
+      "grade": "grade_gel_2_2.json",
+      "estado": "estado_gel_2_2.json",
+      "ementas": "ementas_gel_2_2.json"
+    },
+    {
+      "id": "GEL-1.1",
+      "sigla": "GEL",
+      "nome": "Engenharia Elétrica",
+      "versao": "1.1",
+      "turno": "Integral",
+      "grade": "grade_gel_1_1.json",
+      "estado": "estado_gel_1_1.json",
+      "ementas": "ementas_gel_1_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEL-1.2",
+      "sigla": "GEL",
+      "nome": "Engenharia Elétrica",
+      "versao": "1.2",
+      "turno": "Noturno",
+      "grade": "grade_gel_1_2.json",
+      "estado": "estado_gel_1_2.json",
+      "ementas": "ementas_gel_1_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEP-3.1",
+      "sigla": "GEP",
+      "nome": "Engenharia de Produção",
+      "versao": "3.1",
+      "turno": "Integral",
+      "grade": "grade_gep_3_1.json",
+      "estado": "estado_gep_3_1.json",
+      "ementas": "ementas_gep_3_1.json"
+    },
+    {
+      "id": "GEP-3.2",
+      "sigla": "GEP",
+      "nome": "Engenharia de Produção",
+      "versao": "3.2",
+      "turno": "Noturno",
+      "grade": "grade_gep_3_2.json",
+      "estado": "estado_gep_3_2.json",
+      "ementas": "ementas_gep_3_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEP-1.1",
+      "sigla": "GEP",
+      "nome": "Engenharia de Produção",
+      "versao": "1.1",
+      "turno": "Integral",
+      "grade": "grade_gep_1_1.json",
+      "estado": "estado_gep_1_1.json",
+      "ementas": "ementas_gep_1_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GEP-1.2",
+      "sigla": "GEP",
+      "nome": "Engenharia de Produção",
+      "versao": "1.2",
+      "turno": "Noturno",
+      "grade": "grade_gep_1_2.json",
+      "estado": "estado_gep_1_2.json",
+      "ementas": "ementas_gep_1_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GES-3.1",
+      "sigla": "GES",
+      "nome": "Engenharia de Software",
+      "versao": "3.1",
+      "turno": "Integral",
+      "grade": "grade_ges_3_1.json",
+      "estado": "estado_ges_3_1.json",
+      "ementas": "ementas_ges_3_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GES-3.2",
+      "sigla": "GES",
+      "nome": "Engenharia de Software",
+      "versao": "3.2",
+      "turno": "Noturno",
+      "grade": "grade_ges_3_2.json",
+      "estado": "estado.json",
+      "ementas": "ementas_ges_3_2.json"
+    },
+    {
+      "id": "GES-1.1",
+      "sigla": "GES",
+      "nome": "Engenharia de Software",
+      "versao": "1.1",
+      "turno": "Integral",
+      "grade": "grade_ges_1_1.json",
+      "estado": "estado_ges_1_1.json",
+      "ementas": "ementas_ges_1_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GES-1.2",
+      "sigla": "GES",
+      "nome": "Engenharia de Software",
+      "versao": "1.2",
+      "turno": "Noturno",
+      "grade": "grade_ges_1_2.json",
+      "estado": "estado_ges_1_2.json",
+      "ementas": "ementas_ges_1_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GET-12.1",
+      "sigla": "GET",
+      "nome": "Engenharia de Telecomunicações",
+      "versao": "12.1",
+      "turno": "Integral",
+      "grade": "grade_get_12_1.json",
+      "estado": "estado_get_12_1.json",
+      "ementas": "ementas_get_12_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GET-12.2",
+      "sigla": "GET",
+      "nome": "Engenharia de Telecomunicações",
+      "versao": "12.2",
+      "turno": "Noturno",
+      "grade": "grade_get_12_2.json",
+      "estado": "estado_get_12_2.json",
+      "ementas": "ementas_get_12_2.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GET-9.1",
+      "sigla": "GET",
+      "nome": "Engenharia de Telecomunicações",
+      "versao": "9.1",
+      "turno": "Integral",
+      "grade": "grade_get_9_1.json",
+      "estado": "estado_get_9_1.json",
+      "ementas": "ementas_get_9_1.json",
+      "requisitosCompletos": false
+    },
+    {
+      "id": "GET-9.2",
+      "sigla": "GET",
+      "nome": "Engenharia de Telecomunicações",
+      "versao": "9.2",
+      "turno": "Noturno",
+      "grade": "grade_get_9_2.json",
+      "estado": "estado_get_9_2.json",
+      "ementas": "ementas_get_9_2.json",
+      "requisitosCompletos": false
+    }
+  ]
+}

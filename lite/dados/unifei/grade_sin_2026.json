@@ -1,0 +1,622 @@
+{
+ "curso": "Sistemas de Informação",
+ "versao": "SIN 2026",
+ "observacao": "PPC de Sistemas de Informação (IMC/UNIFEI, Itajubá, 2026): mínimo de 8 semestres e máximo de 16, sem contar até 4 trancados (seção 2); Tabela 4.2 (obrigatórias, pré-requisitos totais), Figura 4.1 (matriz por período) e ementário (horas teóricas/práticas). Valores em horas-aula de 50 min. Optativas como vagas da matriz (Figura 4.1). Extensão (338 h-a a cumprir; 22 já dentro das obrigatórias) e Atividades Complementares (326 h-a) pela Tabela 4.1, sem aula e sem período na matriz: postas no último período. SAHC04 com 32 h-a: Figura 4.1, ementário e o total de 1.968 h-a; a Tabela 4.2 diz 64. TCC1 com XAHC03 como co-requisito (texto da seção 4.2). TCC1 a partir do 8º período, com todas as disciplinas do 1º ao 5º período cumpridas (seção 4.2): os itens do 1º ao 5º viram pré-requisito do TCC1.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 16,
+ "tccAPartirDoPeriodo": 8,
+ "disciplinas": [
+  {
+   "sigla": "XDES01",
+   "nome": "Fundamentos de Programação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "SAHC04",
+   "nome": "Projeto Integrado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "SAHC05",
+   "nome": "Fundamentos de Sistemas de Informação",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG01",
+   "nome": "Empreendedorismo e Inovação",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "IEPG22",
+   "nome": "Administração Aplicada",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "XDES02",
+   "nome": "Programação Orientada a Objetos",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XDES01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "XDES04",
+   "nome": "Engenharia de Software I",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 48
+  },
+  {
+   "sigla": "STCO01",
+   "nome": "Algoritmos e Programação I",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XDES01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "XMAC01",
+   "nome": "Matemática Discreta",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEPG04",
+   "nome": "Mapeamento de Processos",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 26,
+   "pratica": 0,
+   "extensao": 6
+  },
+  {
+   "sigla": "XDES03",
+   "nome": "Programação Web",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 16,
+   "pratica": 48,
+   "requisitos": [
+    {
+     "sigla": "XDES02",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "SDES05",
+   "nome": "Engenharia de Software II",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XDES04",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "STCO02",
+   "nome": "Algoritmos e Programação II",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "STCO01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "SRSC03",
+   "nome": "Organização e Arquitetura de Computadores",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "IEPG20",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 3,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "XPAD01",
+   "nome": "Banco de Dados I",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "STCO02",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "XMAC02",
+   "nome": "Métodos Matemáticos para Análise de Dados",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XMAC01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "STCO01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "SMAC03",
+   "nome": "Grafos",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "STCO01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "SRSC02",
+   "nome": "Sistemas Operacionais",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 48,
+   "pratica": 16,
+   "requisitos": [
+    {
+     "sigla": "STCO01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SRSC03",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "IEPG14",
+   "nome": "Comportamento Organizacional I",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "SPAD02",
+   "nome": "Banco de Dados II",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XPAD01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "SPAD03",
+   "nome": "Introdução à Análise de Dados",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XMAC02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XPAD01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPTAHC",
+   "nome": "Optativa de Aspectos Humanos em Computação",
+   "creditos": 32,
+   "periodo": 5
+  },
+  {
+   "sigla": "XRSC01",
+   "nome": "Redes de Computadores",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "SRSC02",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "ADM51E",
+   "nome": "Gestão do Conhecimento",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 32,
+   "extensao": 16
+  },
+  {
+   "sigla": "SDES06",
+   "nome": "Gerência de Projetos de Software",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 16,
+   "pratica": 48,
+   "requisitos": [
+    {
+     "sigla": "XDES04",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "XMCO01",
+   "nome": "Inteligência Artificial",
+   "creditos": 64,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 32,
+   "requisitos": [
+    {
+     "sigla": "XMAC02",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 6
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 6
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "SDES07",
+   "nome": "Desenvolvimento de Sistemas Web",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 16,
+   "pratica": 48,
+   "requisitos": [
+    {
+     "sigla": "XDES03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XDES04",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XPAD01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "XAHC02",
+   "nome": "Interação Humano-Computador",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 16,
+   "requisitos": [
+    {
+     "sigla": "XDES03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XDES04",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT3",
+   "nome": "Optativa 3",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "OPT4",
+   "nome": "Optativa 4",
+   "creditos": 64,
+   "periodo": 7
+  },
+  {
+   "sigla": "XAHC01",
+   "nome": "Computação e Sociedade",
+   "creditos": 64,
+   "periodo": 8,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "XAHC03",
+   "nome": "Metodologia Científica",
+   "creditos": 64,
+   "periodo": 8,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ADM03E",
+   "nome": "Empreendedorismo Tecnológico",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 16,
+   "requisitos": [
+    {
+     "sigla": "IEPG01",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT5",
+   "nome": "Optativa 5",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPT6",
+   "nome": "Optativa 6",
+   "creditos": 64,
+   "periodo": 8
+  },
+  {
+   "sigla": "TCC1",
+   "nome": "Trabalho de Conclusão de Curso 1",
+   "creditos": 144,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "XDES01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SAHC04",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SAHC05",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG22",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XDES02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XDES04",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "STCO01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XMAC01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG04",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XDES03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SDES05",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "STCO02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SRSC03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG20",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XPAD01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XMAC02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SMAC03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SRSC02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IEPG14",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SPAD02",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "SPAD03",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "OPTAHC",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XRSC01",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "ADM51E",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "XAHC03",
+     "tipo": "CO"
+    }
+   ]
+  },
+  {
+   "sigla": "SADG01",
+   "nome": "Gestão e Governança de TI",
+   "creditos": 64,
+   "periodo": 9,
+   "teorica": 64,
+   "pratica": 0,
+   "requisitos": [
+    {
+     "sigla": "IEPG22",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT7",
+   "nome": "Optativa 7",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "OPT8",
+   "nome": "Optativa 8",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "OPT9",
+   "nome": "Optativa 9",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "TCC2",
+   "nome": "Trabalho de Conclusão de Curso 2",
+   "creditos": 216,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "TCC1",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 338,
+   "periodo": 9,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 326,
+   "periodo": 9,
+   "semAula": true
+  }
+ ]
+}

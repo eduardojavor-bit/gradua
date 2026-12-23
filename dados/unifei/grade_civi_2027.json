@@ -1,0 +1,790 @@
+{
+ "curso": "Engenharia Civil (Itabira)",
+ "versao": "CIVI 2027",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 1382027 (ENGENHARIA CIVIL - Itabira - BACHARELADO - Presencial - N), em vigor desde 2027.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 128 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 480 h-a, o que falta para a carga mínima de 3804 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "EAMI30",
+   "nome": "Ciências do Ambiente",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI2202",
+   "nome": "Desenho Aplicado",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "ESSI2203",
+   "nome": "Princípios de Saúde e Segurança",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI02",
+   "nome": "Língua Portuguesa I",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2204",
+   "nome": "Cidadania e Responsabilidade Social",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2301",
+   "nome": "Cálculo I",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2302",
+   "nome": "Geometria Analítica e Álgebra Linear",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2720",
+   "nome": "Topografia",
+   "creditos": 96,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EMEI2203",
+   "nome": "Desenho Auxiliado por Computador",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMEI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMTI2203",
+   "nome": "Química Geral",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMTI2204",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMTI2204",
+   "nome": "Laboratório de Química Geral",
+   "creditos": 16,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "EMTI2203",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "FISI2301",
+   "nome": "Fundamentos de Mecânica",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2303",
+   "nome": "Cálculo II",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2304",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CIVI2701",
+   "nome": "Desenho Arquitetônico e de Instalações",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "EMEI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2224",
+   "nome": "Introdução à Geomática para Engenharia",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMBI2240",
+   "nome": "Mecânica Estática",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2301",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FISI2301",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2302",
+   "nome": "Fundamentos de Mecânica Ondulatória e Termodinâmica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FISI2303",
+   "nome": "Laboratório de Física A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FISI2301",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "FISI2302",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MATI2306",
+   "nome": "Cálculo III",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MATI2307",
+   "nome": "Equações Diferenciais Ordinárias",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MATI2302",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "MATI2303",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2241",
+   "nome": "Resistência dos Materiais I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMBI2240",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2260",
+   "nome": "Materiais de Construção Civil I",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMBI2270",
+     "tipo": "CO"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EMBI2270",
+   "nome": "Geologia",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI07",
+   "nome": "Fenômenos de Transporte",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "FISI2302",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EMEI08",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMEI08",
+   "nome": "Laboratório de Fenômenos de Transporte",
+   "creditos": 16,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "MATI2308",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MATI2307",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CIVI2702",
+   "nome": "Condutos Forçados",
+   "creditos": 64,
+   "periodo": 5,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2202",
+   "nome": "Eletricidade Aplicada I",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2219",
+   "nome": "Laboratório de Eletricidade Aplicada I",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMBI2242",
+   "nome": "Resistência dos Materiais II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMBI2241",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2261",
+   "nome": "Materiais de Construção Civil II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMBI2270",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EMBI2271",
+   "nome": "Mecânica dos Solos I",
+   "creditos": 96,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EMBI2270",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2241",
+     "tipo": "CO"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "CIVI2703",
+   "nome": "Instalações Hidrosanitárias",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EELI2203",
+   "nome": "Eletricidade Aplicada II",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EELI2202",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2222",
+   "nome": "Projeto Geométrico de Vias",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMBI2720",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMBI2243",
+   "nome": "Teoria das Estruturas",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMBI2241",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2272",
+   "nome": "Mecânica dos Solos II",
+   "creditos": 80,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMBI2271",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2242",
+     "tipo": "CO"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EMBI2280",
+   "nome": "Hidráulica Aplicada",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EMEI07",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CIVI2704",
+   "nome": "Obras de Terra",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMBI2272",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECOI2222",
+   "nome": "Fundamentos de Lógica de Programação",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EMBI2246",
+   "nome": "Concreto Armado",
+   "creditos": 64,
+   "periodo": 7,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2262",
+   "nome": "Técnicas Construtivas",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMBI2260",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2261",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2281",
+   "nome": "Hidrologia",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EMBI2280",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CIVI2705",
+   "nome": "Concreto Armado II",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2243",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CIVI2706",
+   "nome": "Sistemas de Esgotamento Sanitário",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "CIVI2702",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2234",
+   "nome": "Pavimentação I",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2271",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2262",
+     "tipo": "PRE1"
+    }
+   ],
+   "semAula": true
+  },
+  {
+   "sigla": "EMBI2244",
+   "nome": "Estruturas de Aço",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2243",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2245",
+   "nome": "Projeto de Estruturas de Aço",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2243",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2244",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EMBI2282",
+   "nome": "Drenagem",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2281",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2283",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2283",
+   "nome": "Projetos de Drenagem",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EMBI2281",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EMBI2282",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "CIVI2707",
+   "nome": "Instalações Elétricas Prediais para Engenharia Civil",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EELI2203",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "CIVI2708",
+   "nome": "Sistemas de Abastecimento de Água",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "CIVI2702",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EMBI2273",
+   "nome": "Geotecnia de Fundações",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EMBI2272",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRI02",
+   "nome": "Administração",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EPRIB002",
+   "nome": "Introdução à Economia",
+   "creditos": 32,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "HUMI2206",
+   "nome": "Metodologia Científica",
+   "creditos": 32,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "HUMI02",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1ECI2027",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 120,
+   "periodo": 9
+  },
+  {
+   "sigla": "TCC2ECI2027",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 180,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "OPT2",
+   "nome": "Optativa 2",
+   "creditos": 64,
+   "periodo": 9
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 480,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "fontes": [
+    "Calendário Didático da Graduação 2026 e 2027 da UNIFEI. Matrícula = matrícula em disciplinas no SIGAA; alteração = rematrícula no SIGAA; desistência = trancamento de matrícula em disciplinas; notas = fechamento de todas as notas do semestre."
+  ],
+  "prazos": [
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2026/1",
+      "inicio": "2026-02-03",
+      "fim": "2026-02-08"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2026/1",
+      "inicio": "2026-02-10",
+      "fim": "2026-02-12"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2026/1",
+      "inicio": "2026-05-22"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2026/1",
+      "inicio": "2026-07-17"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2026/2",
+      "inicio": "2026-07-20",
+      "fim": "2026-07-22"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2026/2",
+      "inicio": "2026-07-24",
+      "fim": "2026-07-27"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2026/2",
+      "inicio": "2026-10-23"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2026/2",
+      "inicio": "2026-12-31"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2027/1",
+      "inicio": "2027-02-04",
+      "fim": "2027-02-09"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2027/1",
+      "inicio": "2027-02-11",
+      "fim": "2027-02-15"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2027/1",
+      "inicio": "2027-05-21"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2027/1",
+      "inicio": "2027-07-16"
+    },
+    {
+      "tipo": "MATRICULA",
+      "semestre": "2027/2",
+      "inicio": "2027-07-19",
+      "fim": "2027-07-21"
+    },
+    {
+      "tipo": "ALTERACAO",
+      "semestre": "2027/2",
+      "inicio": "2027-07-23",
+      "fim": "2027-07-26"
+    },
+    {
+      "tipo": "DESISTENCIA",
+      "semestre": "2027/2",
+      "inicio": "2027-10-30"
+    },
+    {
+      "tipo": "NOTAS",
+      "semestre": "2027/2",
+      "inicio": "2027-12-21"
+    }
+  ]
+}

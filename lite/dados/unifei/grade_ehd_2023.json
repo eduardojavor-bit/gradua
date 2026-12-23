@@ -1,0 +1,1134 @@
+{
+ "curso": "Engenharia Hídrica",
+ "versao": "EHD 2023",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 0092023 (ENGENHARIA HÍDRICA - Itajubá - BACHARELADO - Presencial - MTN), em vigor desde 2023.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 10 a 18 semestres (médio 10). Optativas: 64 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 466 h-a, o que falta para a carga mínima de 4631 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 65 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 10,
+ "semestresMaximo": 18,
+ "disciplinas": [
+  {
+   "sigla": "ADM51H",
+   "nome": "Ciências, Tecnologia e Organizações",
+   "creditos": 48,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EAM11P",
+   "nome": "Geologia e Pedologia - Prática",
+   "creditos": 32,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EAM11T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EAM11T",
+   "nome": "Geologia e Pedologia - Teórica",
+   "creditos": 48,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EAM11P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD002P",
+   "nome": "Biologia Sanitária (Prática)",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "EHD002T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD002T",
+   "nome": "Biologia Sanitária (Teórica)",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD100",
+   "nome": "Introdução à Engenharia Hídrica",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN003",
+   "nome": "Desenho",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI205",
+   "nome": "Química Geral",
+   "creditos": 32,
+   "periodo": 1,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI212",
+   "nome": "Química Geral Experimental",
+   "creditos": 16,
+   "periodo": 1,
+   "requisitos": [
+    {
+     "sigla": "QUI205",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "CCO016",
+   "nome": "Fundamentos de Programação",
+   "creditos": 64,
+   "periodo": 2,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS210",
+   "nome": "Física I",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS212",
+   "nome": "Física Experimental I",
+   "creditos": 32,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "IEPG20",
+   "nome": "Introdução à Economia",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN004",
+   "nome": "Desenho Computacional",
+   "creditos": 48,
+   "periodo": 2,
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "LET013",
+   "nome": "Escrita Acadêmico-Científica",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00D",
+   "nome": "Equações Diferenciais A",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EME303",
+   "nome": "Mecânica Vetorial-Estática",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS310",
+   "nome": "Física II A",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "FIS312",
+   "nome": "Física Experimental II A",
+   "creditos": 16,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "FIS210",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "FIS310",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "IEM001T",
+   "nome": "Fenômenos de Transporte I",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN002",
+   "nome": "Ecologia Geral",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 56,
+   "pratica": 8
+  },
+  {
+   "sigla": "IRN011P",
+   "nome": "Geomática I - Prática",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "IRN011T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "IRN011T",
+   "nome": "Geomática I - Teórica",
+   "creditos": 32,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "IRN011P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00C",
+   "nome": "Cálculo C",
+   "creditos": 64,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI206",
+   "nome": "Química da Água",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI205",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "QUI216",
+   "nome": "Laboratório de Química da Água",
+   "creditos": 48,
+   "periodo": 3,
+   "requisitos": [
+    {
+     "sigla": "QUI212",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI206",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "ECI001G",
+   "nome": "Mecânica dos Solos I - Teórica",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECI002G",
+   "nome": "Mecânica dos Solos I - Experimental",
+   "creditos": 32,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "ECI001G",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EME405T",
+   "nome": "Resistência dos Materiais",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME303",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "IEM405P",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM002T",
+   "nome": "Fenômenos de Transporte II",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "IEM001T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "MAT00B",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IEM405P",
+   "nome": "Resistência dos Materiais Experimental",
+   "creditos": 8,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "EME405T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 8
+  },
+  {
+   "sigla": "IRN005",
+   "nome": "Estatística para Ciências Ambientais e Engenharia",
+   "creditos": 64,
+   "periodo": 4,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN009",
+   "nome": "Limnologia",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "IRN002",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "QUI206",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "IRN012",
+   "nome": "Geoprocessamento",
+   "creditos": 48,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "IRN011T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "IRN011P",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 48
+  },
+  {
+   "sigla": "MAT00N",
+   "nome": "Cálculo Numérico",
+   "creditos": 64,
+   "periodo": 4,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "ECI003G",
+   "nome": "Mecânica dos Solos II",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "ECI001G",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EEB100",
+   "nome": "Eletricidade Básica I",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD028P",
+   "nome": "Materiais de Construção (Prática)",
+   "creditos": 16,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD028T",
+   "nome": "Materiais de Construção",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD105",
+   "nome": "Hidrologia I",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEM001T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD150",
+   "nome": "Projetos de Engenharia",
+   "creditos": 32,
+   "periodo": 5,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EHD515P",
+   "nome": "Hidráulica Geral I - Prática",
+   "creditos": 16,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD515T",
+   "nome": "Hidráulica Geral I",
+   "creditos": 48,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "IEM001T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN010",
+   "nome": "Fundamentos de Meteorologia",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "MAT00E",
+   "nome": "Equações Diferenciais B",
+   "creditos": 64,
+   "periodo": 5,
+   "requisitos": [
+    {
+     "sigla": "MAT00D",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD025P",
+   "nome": "Hidráulica Geral II - Prática",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD515P",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EHD025T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD025T",
+   "nome": "Hidráulica Geral II",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD029P",
+   "nome": "Métodos de Construção e Montagens (Prática)",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD029T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD029T",
+   "nome": "Métodos de Construção e Montagens",
+   "creditos": 32,
+   "periodo": 6,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD106",
+   "nome": "Hidrologia II",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD105",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD107",
+   "nome": "Geomática Aplicada aos Recursos Hídricos",
+   "creditos": 32,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IRN012",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EHD108",
+   "nome": "Componentes Hidromecânicos",
+   "creditos": 48,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EME405T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "IRN016P",
+   "nome": "Sistema de Tratamento de Água - Prática",
+   "creditos": 16,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "IRN016T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "IRN016T",
+   "nome": "Sistema de Tratamento de Água",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN018",
+   "nome": "Sistemas de Abastecimento de Água",
+   "creditos": 64,
+   "periodo": 6,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EHD030",
+   "nome": "Hidrometria",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "EHD109",
+   "nome": "Fundamentos de Oceanografia Física",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD110",
+   "nome": "Máquinas Hidráulicas",
+   "creditos": 64,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD112",
+   "nome": "Instrumentação e Processamento de Sinais",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EEB100",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD114",
+   "nome": "Geopolítica Aplicada aos Recursos Hídricos",
+   "creditos": 32,
+   "periodo": 7,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD221P",
+   "nome": "Instalações de Bombeamento",
+   "creditos": 32,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 32
+  },
+  {
+   "sigla": "IRN017P",
+   "nome": "Sistema de Tratamento de Águas Residuárias - Prática",
+   "creditos": 16,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "IRN017T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "IRN017T",
+   "nome": "Sistemas de Tratamento de Águas Residuárias",
+   "creditos": 48,
+   "periodo": 7,
+   "requisitos": [
+    {
+     "sigla": "QUI206",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "IRN019",
+   "nome": "Sistemas de Esgotamento Sanitário",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EAM053",
+   "nome": "Tópicos Especiais em Licenciamento Ambiental",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD031",
+   "nome": "Engenharia Econômica Aplicada a Projetos Hídricos",
+   "creditos": 48,
+   "periodo": 8,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD113",
+   "nome": "Hidrodinâmica Fluvial e Lacustre",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EHD106",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD115",
+   "nome": "Processos Litorâneos e Estuarinos",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD109",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD116",
+   "nome": "Obras Hidráulicas",
+   "creditos": 64,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD703P",
+   "nome": "Técnicas de Irrigação -Prática",
+   "creditos": 16,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD703T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD703T",
+   "nome": "Técnicas de Irrigação",
+   "creditos": 32,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD515T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD803",
+   "nome": "Sistemas de Drenagem",
+   "creditos": 48,
+   "periodo": 8,
+   "requisitos": [
+    {
+     "sigla": "EHD106",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD090",
+   "nome": "Sistemas Hídricos Industriais e Comerciais",
+   "creditos": 48,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD117",
+   "nome": "Direito do Ambiente e dos Recursos Hídricos",
+   "creditos": 48,
+   "periodo": 9,
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD118",
+   "nome": "Portos e Hidrovias",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EHD025T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD119",
+   "nome": "Aproveitamento Hidrelétrico",
+   "creditos": 64,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EHD108",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EHD110",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EHD116",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 32
+  },
+  {
+   "sigla": "EHD120",
+   "nome": "Engenharia Costeira",
+   "creditos": 48,
+   "periodo": 9,
+   "requisitos": [
+    {
+     "sigla": "EHD115",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 32,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD500",
+   "nome": "Gestão de Recursos Hídricos",
+   "creditos": 48,
+   "periodo": 9,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD907",
+   "nome": "Técnicas de Tomadas de Decisão",
+   "creditos": 48,
+   "periodo": 9,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "TCC1EHD2023",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 45,
+   "periodo": 9
+  },
+  {
+   "sigla": "EHD121",
+   "nome": "Gestão de Sistemas Hídricos Artificiais",
+   "creditos": 48,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "EHD090",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD122",
+   "nome": "Tópicos Sobre Segurança de Barragens",
+   "creditos": 64,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "EHD116",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "ECI003G",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EAM11T",
+     "tipo": "PRE2"
+    },
+    {
+     "sigla": "EAM11P",
+     "tipo": "PRE2"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "EHD506P",
+   "nome": "Águas Subterrâneas - Prática",
+   "creditos": 16,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "EAM11P",
+     "tipo": "PRE1"
+    },
+    {
+     "sigla": "EHD506T",
+     "tipo": "CO"
+    }
+   ],
+   "teorica": 0,
+   "pratica": 16
+  },
+  {
+   "sigla": "EHD506T",
+   "nome": "Águas Subterrâneas - Teórica",
+   "creditos": 48,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "EAM11T",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "ESTEHD2023",
+   "nome": "Estágio Supervisionado",
+   "creditos": 175,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2EHD2023",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 64,
+   "periodo": 10,
+   "requisitos": [
+    {
+     "sigla": "TCC1EHD2023",
+     "tipo": "PRE1"
+    }
+   ]
+  },
+  {
+   "sigla": "OPT1",
+   "nome": "Optativa 1",
+   "creditos": 64,
+   "periodo": 10
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 466,
+   "periodo": 10,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 65,
+   "periodo": 10,
+   "semAula": true
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "curso": "Ciência de Dados Aplicada",
+ "versao": "CDA 2026",
+ "observacao": "SIGAA público da UNIFEI, estrutura curricular 12526 (CIÊNCIA DE DADOS APLICADA - Itajubá - BACHARELADO - Presencial - N), em vigor desde 2026.1, consultada em 2026-12-14. Valores em horas-aula. Disciplinas obrigatórias por nível, com pré-requisitos, pré-requisitos parciais (como Pré II) e co-requisitos do SIGAA; quando a expressão aceita outra disciplina, vale o caminho desta estrutura. Prazo de 8 a 15 semestres (médio 8). Optativas: 48 h-a no SIGAA, sem período; postas aqui em vagas de 64 h-a, uma por período a partir do último (escolha de apresentação do Gradua, não da UNIFEI). Extensão: 488 h-a, o que falta para a carga mínima de 3246 h-a (0 h-a de extensão já dentro das obrigatórias), sem aula, no último período. Atividades Complementares: 400 h-a, sem aula, no último período. Máximo de 544 h-a por período.",
+ "semestresMinimo": 8,
+ "semestresMaximo": 15,
+ "disciplinas": [
+  {
+   "sigla": "CDA011",
+   "nome": "Introdução à Ciência de Dados",
+   "creditos": 48,
+   "periodo": 1
+  },
+  {
+   "sigla": "CDA012",
+   "nome": "Probabilidade e Estatística",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA013",
+   "nome": "Programação 1",
+   "creditos": 48,
+   "periodo": 1
+  },
+  {
+   "sigla": "CDA014",
+   "nome": "Engenharia da Transformação Digital",
+   "creditos": 48,
+   "periodo": 1
+  },
+  {
+   "sigla": "MAT00A",
+   "nome": "Cálculo A",
+   "creditos": 64,
+   "periodo": 1,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA005",
+   "nome": "Álgebra Linear Computacional",
+   "creditos": 48,
+   "periodo": 2
+  },
+  {
+   "sigla": "CDA006",
+   "nome": "Programação 2",
+   "creditos": 48,
+   "periodo": 2
+  },
+  {
+   "sigla": "CDA007",
+   "nome": "Estrutura de Dados e Algoritmos",
+   "creditos": 48,
+   "periodo": 2
+  },
+  {
+   "sigla": "CDA008",
+   "nome": "Inferência Estatística",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA010",
+   "nome": "Visualização de Dados",
+   "creditos": 48,
+   "periodo": 2
+  },
+  {
+   "sigla": "EPOP10",
+   "nome": "Gestão Ágil de Projetos",
+   "creditos": 32,
+   "periodo": 2,
+   "teorica": 16,
+   "pratica": 16
+  },
+  {
+   "sigla": "MAT00B",
+   "nome": "Cálculo B",
+   "creditos": 64,
+   "periodo": 2,
+   "requisitos": [
+    {
+     "sigla": "MAT00A",
+     "tipo": "PRE1"
+    }
+   ],
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA031",
+   "nome": "Otimização 1",
+   "creditos": 48,
+   "periodo": 3
+  },
+  {
+   "sigla": "CDA032",
+   "nome": "Modelos de Regressão",
+   "creditos": 64,
+   "periodo": 3,
+   "teorica": 64,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA033",
+   "nome": "Amostragem",
+   "creditos": 48,
+   "periodo": 3
+  },
+  {
+   "sigla": "CDA034",
+   "nome": "Banco de Dados",
+   "creditos": 48,
+   "periodo": 3
+  },
+  {
+   "sigla": "CDA035",
+   "nome": "Desenvolvimento de Software para Ciência de Dados",
+   "creditos": 48,
+   "periodo": 3
+  },
+  {
+   "sigla": "EPOP11",
+   "nome": "Indústria 4.0: Conceitos e Fundamentos",
+   "creditos": 32,
+   "periodo": 4,
+   "teorica": 32,
+   "pratica": 0
+  },
+  {
+   "sigla": "PI1CDA",
+   "nome": "Projeto Integrador 1",
+   "creditos": 96,
+   "periodo": 4,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA018",
+   "nome": "Estatística Multivariada",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA020",
+   "nome": "Big Data e Processamento Distribuido",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA022",
+   "nome": "Análise e Processamento de Sinais 2",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA023",
+   "nome": "Ética e Governança de Dados",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP6004",
+   "nome": "Engenharia da Qualidade",
+   "creditos": 48,
+   "periodo": 5,
+   "teorica": 39,
+   "pratica": 9
+  },
+  {
+   "sigla": "CDA024",
+   "nome": "Metaheuristicas",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA025",
+   "nome": "Visão Computacional",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP7001",
+   "nome": "Projeto e Análise de Experimentos",
+   "creditos": 48,
+   "periodo": 6,
+   "teorica": 39,
+   "pratica": 9
+  },
+  {
+   "sigla": "IEPG10",
+   "nome": "Engenharia Econômica",
+   "creditos": 48,
+   "periodo": 6
+  },
+  {
+   "sigla": "PI2CDA",
+   "nome": "Projeto Integrador 2",
+   "creditos": 96,
+   "periodo": 6,
+   "teorica": 96,
+   "pratica": 0
+  },
+  {
+   "sigla": "CDA026",
+   "nome": "Agentes de Inteligência Artificial",
+   "creditos": 48,
+   "periodo": 7,
+   "teorica": 48,
+   "pratica": 0
+  },
+  {
+   "sigla": "EP7002",
+   "nome": "Criação de Negócios",
+   "creditos": 48,
+   "periodo": 7
+  },
+  {
+   "sigla": "TCC1CDA26",
+   "nome": "Trabalho de Conclusão de Curso I",
+   "creditos": 120,
+   "periodo": 7
+  },
+  {
+   "sigla": "ESTCDA26",
+   "nome": "Estágio Supervisionado",
+   "creditos": 350,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "TCC2CDA26",
+   "nome": "Trabalho de Conclusão de Curso II",
+   "creditos": 240,
+   "periodo": 8
+  },
+  {
+   "sigla": "OPTREST",
+   "nome": "Optativa 1",
+   "creditos": 48,
+   "periodo": 8
+  },
+  {
+   "sigla": "AEXT",
+   "nome": "Atividades de Extensão",
+   "creditos": 488,
+   "periodo": 8,
+   "semAula": true
+  },
+  {
+   "sigla": "ACOMP",
+   "nome": "Atividades Complementares",
+   "creditos": 400,
+   "periodo": 8,
+   "semAula": true
+  }
+ ]
+}
